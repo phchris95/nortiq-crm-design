@@ -290,6 +290,7 @@ O banco recusa estas ações; as telas precisam explicar o motivo e mostrar o ca
 - Permissões personalizadas por funcionário.
 - Configurações da plataforma no painel Nortiq (dias de tolerância do atraso) e cadastro de cupons.
 - **Tour guiado no primeiro acesso** (sugestão de 26/09): balões apontando cada parte da tela ("1 de 16"), com Próximo, Voltar e Pular; um tour para o dono e outro para funcionário e técnico; ajustado ao celular; aparece uma vez por usuário e pode ser revisto pelo menu da conta. Também serve para mostrar novidades.
+- **Temas de datas especiais nos sites de clientes** (ideia de 02/12): para cada data (Natal, Páscoa, Dia das Mães e as outras), ter **3 opções de decoração** para o cliente escolher. A decoração entra por cima do design, sem mudar o site, e liga e desliga sozinha na época (como o tema de Natal da Salure: `css/natal.css` e `js/natal.js` no salure-nails-design). Cortesia nos 6 primeiros meses depois da compra do site; depois, entra no plano de manutenção.
 
 ## O que já estava certo
 
