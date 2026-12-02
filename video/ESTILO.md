@@ -14,6 +14,7 @@ Este é o estilo aprovado em 03/10/2026 para os vídeos de apresentação do Nor
 | `portfolio-salure-9x16/` | Vídeo de site entregue para cliente (Salure), com a gravação do site numa janela de navegador. |
 | `portfolio-salure-curto-9x16/` | A versão curta desse vídeo (13,3 s), para Reels curto e destaques. |
 | `captura/` | Gravador de sites quadro a quadro (computador e celular), para os vídeos de portfólio. |
+| `natal-salure-9x16/` | Vídeo do tema de Natal no site da Salure (22,8 s): o site decorado na janela, as cortesias da Nortiq (datas especiais por 6 meses a partir da compra, domínio e hospedagem no 1º ano) e o WhatsApp. A gravação sai do `gravar.cjs`. |
 
 ## Identidade (não mudar)
 
