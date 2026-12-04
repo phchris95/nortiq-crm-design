@@ -8,7 +8,9 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - Uma busca (`vidiq_instagram_tiktok_outlier_search`) custa 5.
    - Cada vídeo assistido (`vidiq_watch_shortform_content`) custa 10.
    - Com menos de 25 créditos, faça a busca e assista a um vídeo só. Com menos de 15, só a busca, e avise.
-2. **Busca:** Reels e TikToks em português (`descriptionLanguage: ["pt"]`), últimos 30 dias, público de donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Troque o ângulo a cada semana: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
+2. **Busca:** Reels e TikToks em português (`descriptionLanguage: ["pt"]`), últimos 30 dias. Alterne o assunto a cada semana:
+   - **Site:** donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Ângulos: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
+   - **CRM:** donos de loja que vendem, instalam e fazem manutenção (aquecedores, hidráulica, bombas, aquecimento solar) e quem vende sistema para lojas. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
 3. **Escolha** 2 ou 3 vídeos que tenham muito mais views que a média do perfil e que o Paulo consiga fazer: falando para a câmera, tela gravada ou voz por cima de animação. Não repita os perfis da lista abaixo.
 4. **Roteiros:** escreva dois.
    - Um com o Paulo falando para a câmera.
@@ -21,16 +23,27 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
 
 ## O que a Nortiq oferece (só fale disso)
 
+O perfil @nort.iq vende os dois serviços abaixo. Mais para frente entram automações e agentes de IA; até lá, não fale deles.
+
+### Site
+
 - Site para pequenos negócios, com os trabalhos, os serviços e o botão do WhatsApp. Exemplo real: salurenail.com.br, da Salure Nails Design (@salurenail).
 - **Datas especiais:** decoração de cortesia nos 6 primeiros meses, contados da compra do site.
 - **Domínio e hospedagem:** por nossa conta no primeiro ano; depois, o domínio fica por conta do cliente.
 - **Contato:** WhatsApp (11) 93472-7720 e o direct do @nort.iq.
 - O preço (R$600) não vai no vídeo; o Paulo passa no direct ou no WhatsApp.
-- **Não prometa:**
+- **Não prometa (site):**
   - primeiro lugar no Google;
   - prazo de entrega;
   - agendamento online;
   - resultados de clientes.
+
+### Nortiq CRM
+- Sistema por assinatura para **lojas de aquecedores e hidráulica**: orçamentos do pedido à instalação, clientes com manutenção e garantia (avisa e deixa a mensagem pronta para o WhatsApp), agenda dos técnicos no Google Agenda, estoque com a planilha que a loja já usa, faturamento, metas e relatórios.
+- Abre no navegador e no celular, até sem internet. Cada loja vê só os próprios dados.
+- **Como vende:** a pessoa chama no WhatsApp e o Paulo mostra o sistema funcionando. O site é nortiqtec.com.br.
+- O preço não vai no vídeo.
+- **Não prometa:** aumento de vendas, resultados de clientes, integração com outros sistemas nem funções que o site não lista.
 
 ## Perfis já usados
 
