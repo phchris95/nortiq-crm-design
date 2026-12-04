@@ -1,0 +1,342 @@
+<title>Roteiros da semana</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* VOICE work: roteiro de gravação para o dono da Nortiq ler no celular ou no tablet
+   IDEA o roteiro técnico de vídeo em duas colunas (na tela | você fala), com a régua de tempo do corte
+   PICTURE a régua de tempo de cada vídeo em escala real, uma faixa por cena
+   COLOUR identidade Nortiq: fundo #f7f8fa, azul #0e2a47 e tons, verde do WhatsApp #157347
+   TYPE Space Grotesk 700 nos títulos e números + IBM Plex Sans no texto
+   LAYOUT faixa azul com título e números; cada roteiro com régua e tabela; no celular as colunas empilham */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f8fa,#0b1520);--card:light-dark(#ffffff,#122133);--ink:light-dark(#0a1826,#e6edf5);--mute:light-dark(#4b5563,#a3b2c4);
+--azul:light-dark(#0e2a47,#8faac8);--faixa:#0e2a47;--faixa-ink:#ffffff;--faixa-mute:#b9c9dc;
+--t1:#0e2a47;--t2:#1c4770;--t3:#38689b;--t4:#5b86b5;--t5:#8faac8;--t6:#b7c9de;
+--linha:light-dark(#dce4ee,#24364b);--verde:light-dark(#157347,#4cc38a);--realce:light-dark(#eef3f9,#16283d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:grid;gap:28px}
+.topo{background:var(--faixa);color:var(--faixa-ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.topo .wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+.topo h1{font-size:clamp(34px,5vw,52px)}
+.topo p{color:var(--faixa-mute);margin:12px 0 0;max-width:60ch}
+.numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid #38689b;padding-top:14px}
+.numeros .num{font-size:30px;display:block;white-space:nowrap}
+.numeros span{color:var(--faixa-mute);font-size:13px;line-height:1.35;display:block}
+.roteiro{display:grid;gap:18px}
+.cab{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.cab h2{font-size:clamp(28px,3.4vw,38px)}
+.cab .sub{color:var(--mute);margin:6px 0 0;max-width:62ch}
+.btn{font:600 15px/1 "IBM Plex Sans",system-ui,sans-serif;border:1px solid var(--azul);background:var(--azul);color:var(--bg);border-radius:10px;padding:12px 16px;min-height:44px;cursor:pointer}
+.btn.claro{background:transparent;color:var(--azul)}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible{outline:3px solid var(--t5);outline-offset:2px}
+.regua{display:grid;gap:6px}
+.faixas{display:flex;height:58px;border-radius:12px;overflow:hidden;gap:2px;background:var(--linha)}
+.faixas a{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#fff;text-decoration:none;font-size:13px;line-height:1.2;overflow:hidden}
+.faixas b{font:700 15px "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+.faixas small{white-space:nowrap;opacity:.85}
+.faixas a:nth-child(1){background:var(--t1)}.faixas a:nth-child(2){background:var(--t2)}.faixas a:nth-child(3){background:var(--t3)}
+.faixas a:nth-child(4){background:var(--t4)}.faixas a:nth-child(5){background:var(--t5);color:#0a1826}.faixas a:nth-child(6){background:var(--t6);color:#0a1826}
+.escala{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.tabela{background:var(--card);border:1px solid var(--linha);border-radius:14px;overflow:hidden}
+.linha{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.35fr);border-top:1px solid var(--linha)}
+.linha:first-child{border-top:0}
+.linha>div{padding:16px 18px}
+.linha.th>div{font-size:13px;font-weight:600;color:var(--mute);padding-block:10px;background:var(--realce)}
+.tempo .num{font-size:22px;display:block;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tempo span{font-size:13px;color:var(--mute)}
+.tela{color:var(--mute);font-size:15px}
+.tela .txt{display:inline-block;margin-top:8px;font:700 13px/1.3 "Space Grotesk",system-ui,sans-serif;background:var(--realce);color:var(--azul);padding:5px 8px;border-radius:6px}
+.fala{font-size:19px;line-height:1.45;font-weight:500}
+.legenda{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.legenda pre{margin:0;white-space:pre-wrap;font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+.legenda h3{font-size:18px;margin-bottom:8px}
+.nota{font-size:15px;color:var(--mute);margin:0}
+.nota b{color:var(--ink)}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bloco{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:18px 20px;display:grid;gap:10px;align-content:start}
+.bloco h3{font-size:20px}
+.bloco ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.dado{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mute)}
+.dado b{font:700 17px "Space Grotesk",system-ui,sans-serif;color:var(--ink);white-space:nowrap}
+a{color:var(--azul)}
+hr{border:0;border-top:1px solid var(--linha);margin:0}
+.secao h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.prompter{position:fixed;inset:0;z-index:10;background:#0a1826;color:#fff;display:grid;grid-template-rows:auto 1fr auto;padding:calc(16px + env(safe-area-inset-top,0px)) max(5vw,16px) calc(16px + env(safe-area-inset-bottom,0px))}
+.prompter[hidden]{display:none}
+.prompter .p-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#b9c9dc;font-size:15px}
+.prompter .p-texto{align-self:center;font:600 clamp(28px,5.4vw,54px)/1.3 "IBM Plex Sans",system-ui,sans-serif;max-width:26ch;margin:0 auto;text-wrap:pretty}
+.prompter .p-tela{color:#8faac8;font-size:16px;text-align:center;margin-top:18px}
+.prompter .p-botoes{display:flex;gap:12px;justify-content:center}
+.prompter .btn{background:#fff;color:#0a1826;border-color:#fff}
+.prompter .btn.claro{background:transparent;color:#fff}
+@media(max-width:860px){.topo .wrap{grid-template-columns:1fr}.duas{grid-template-columns:1fr}}
+@media(max-width:700px){.faixas small{display:none}.faixas a{padding:0 6px;align-items:center}.faixas .nome{display:none}}
+@media(max-width:640px){.linha{grid-template-columns:1fr}.linha.th{display:none}.linha>div{padding:12px 16px 0}.linha>div:last-child{padding-bottom:16px}.tempo{display:flex;gap:10px;align-items:baseline}.legenda{grid-template-columns:1fr}.numeros .num{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){.faixas a{transition:filter .2s}.faixas a:hover{filter:brightness(1.15)}}
+</style>
+
+<header class="band topo">
+  <div class="wrap">
+    <div>
+      <h1>Roteiros da semana</h1>
+      <p>Teste de 04/12/2026. Dois roteiros montados a partir de vídeos que viralizaram falando com donos de pequenos negócios. Você grava, eu monto e edito no padrão Nortiq, e só posto depois do seu "sim".</p>
+    </div>
+    <div class="numeros">
+      <div><b class="num">2</b><span>roteiros prontos para gravar</span></div>
+      <div><b class="num">25</b><span>créditos da vidIQ usados (de 150 no mês)</span></div>
+      <div><b class="num">seg</b><span>roteiros novos toda segunda de manhã</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="roteiro1">
+  <div class="wrap roteiro" data-roteiro="Roteiro 1 · O teste do Google">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 1 · O teste do Google</h2>
+        <p class="sub">35 segundos. Você falando para a câmera, com a gravação do site da Salure no meio. Inspirado no vídeo de <a href="https://www.tiktok.com/@oto.alvarenga/video/7691278073597054209">@oto.alvarenga</a>: 41,3 mil visualizações, 139 vezes a média dele.</p>
+      </div>
+      <button class="btn" data-ler="roteiro1" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 1">
+      <div class="faixas">
+        <a href="#r1-1" style="flex:3"><b>1</b><small class="nome">Gancho</small></a>
+        <a href="#r1-2" style="flex:7"><b>2<span class="nome"> Problema</span></b><small>3 a 10 s</small></a>
+        <a href="#r1-3" style="flex:10"><b>3<span class="nome"> Prova: a Salure</span></b><small>10 a 20 s</small></a>
+        <a href="#r1-4" style="flex:10"><b>4<span class="nome"> Oferta</span></b><small>20 a 30 s</small></a>
+        <a href="#r1-5" style="flex:5"><b>5<span class="nome"> Chamada</span></b><small>30 a 35 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>10 s</span><span>20 s</span><span>30 s</span><span>35 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r1-1"><div class="tempo"><b class="num">0–3 s</b><span>Gancho</span></div><div class="tela">Você olhando para a câmera, com o celular na mão mostrando a busca do Google.<br><span class="txt">FAZ ESSE TESTE AGORA</span></div><div class="fala">Faz esse teste agora: pesquisa o nome do seu negócio no Google.</div></div>
+      <div class="linha" id="r1-2"><div class="tempo"><b class="num">3–10 s</b><span>Problema</span></div><div class="tela">Você falando. O texto troca no meio da frase.<br><span class="txt">SÓ O INSTAGRAM?</span> <span class="txt">OU NADA?</span></div><div class="fala">Se aparece só o Instagram, ou não aparece nada, a cliente nova que te procura acaba marcando com o concorrente.</div></div>
+      <div class="linha" id="r1-3"><div class="tempo"><b class="num">10–20 s</b><span>Prova</span></div><div class="tela">A gravação do site da Salure no celular (eu gravo): trabalhos, serviços, o botão do WhatsApp e a decoração de Natal.<br><span class="txt">SITE + WHATSAPP EM 1 TOQUE</span></div><div class="fala">Olha a Salure, cliente minha. O site mostra os trabalhos e os serviços, e com um toque a cliente já chama no WhatsApp. No Natal, ele até ganha decoração.</div></div>
+      <div class="linha" id="r1-4"><div class="tempo"><b class="num">20–30 s</b><span>Oferta</span></div><div class="tela">Você falando, com dois cartões entrando na tela (eu monto).<br><span class="txt">1º ANO DE DOMÍNIO E HOSPEDAGEM POR NOSSA CONTA</span> <span class="txt">DATAS ESPECIAIS DECORADAS NOS 6 PRIMEIROS MESES</span></div><div class="fala">Eu faço o site do seu negócio. O primeiro ano de domínio e hospedagem é por minha conta, e nos seis primeiros meses a decoração das datas especiais é de cortesia.</div></div>
+      <div class="linha" id="r1-5"><div class="tempo"><b class="num">30–35 s</b><span>Chamada</span></div><div class="tela">Você apontando para baixo. Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA "SITE"</span></div><div class="fala">Comenta SITE aqui embaixo que eu te mando como funciona.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg1">Faz o teste: pesquisa o nome do seu negócio no Google. O que aparece?
+
+Se aparece só o Instagram, ou nada, a cliente nova pode acabar marcando com o concorrente.
+
+Na Nortiq eu faço o site do seu negócio, com os seus trabalhos, os seus serviços e o botão do WhatsApp.
+✨ Decoração das datas especiais de graça nos 6 primeiros meses depois da compra do site
+🌐 Domínio e hospedagem por nossa conta no primeiro ano
+
+Comenta SITE que eu te mando como funciona 👇
+
+#criacaodesites #sitesprofissionais #pequenosnegocios #empreendedorismo #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg1" type="button">Copiar</button>
+    </div>
+    <p class="nota"><b>Quem comentar "SITE"</b> precisa receber uma mensagem no direct. No começo dá para responder na mão. Se passar de uns 20 por dia, a gente vê um jeito de automatizar.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band" id="roteiro2">
+  <div class="wrap roteiro" data-roteiro="Roteiro 2 · Só divulga no status?">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 2 · Só divulga no status?</h2>
+        <p class="sub">44 segundos. Só a sua voz, por cima de uma animação que eu monto: o celular vai ganhando peça por peça até virar uma vitrine. Inspirado no vídeo de <a href="https://www.instagram.com/reel/Df4q_aXvti1/">@eupauloleme</a>: 32,5 mil visualizações, 12,5 vezes a média dele.</p>
+      </div>
+      <button class="btn" data-ler="roteiro2" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 2">
+      <div class="faixas">
+        <a href="#r2-1" style="flex:5"><b>1<span class="nome"> Gancho</span></b><small>0 a 5 s</small></a>
+        <a href="#r2-2" style="flex:8"><b>2<span class="nome"> Instagram</span></b><small>5 a 13 s</small></a>
+        <a href="#r2-3" style="flex:8"><b>3<span class="nome"> O site</span></b><small>13 a 21 s</small></a>
+        <a href="#r2-4" style="flex:7"><b>4<span class="nome"> O botão</span></b><small>21 a 28 s</small></a>
+        <a href="#r2-5" style="flex:7"><b>5<span class="nome"> Datas</span></b><small>28 a 35 s</small></a>
+        <a href="#r2-6" style="flex:9"><b>6<span class="nome"> Final</span></b><small>35 a 44 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>11 s</span><span>22 s</span><span>33 s</span><span>44 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r2-1"><div class="tempo"><b class="num">0–5 s</b><span>Gancho</span></div><div class="tela">Celular com um status de promoção postado e a agenda da semana vazia (exemplo ilustrativo).<br><span class="txt">SÓ NO STATUS?</span></div><div class="fala">Se você só divulga no status do WhatsApp, a agenda não enche. Só quem já tem o seu número vê.</div></div>
+      <div class="linha" id="r2-2"><div class="tempo"><b class="num">5–13 s</b><span>Instagram</span></div><div class="tela">Um perfil de Instagram com fotos. Chega a mensagem "quanto é?", o relógio corre e a conversa fica sem resposta.<br><span class="txt">QUANTO É?</span></div><div class="fala">Então você posta no Instagram. Mas a cliente nova pergunta o preço, você demora pra responder, e ela marca com outra.</div></div>
+      <div class="linha" id="r2-3"><div class="tempo"><b class="num">13–21 s</b><span>O site</span></div><div class="tela">O site da Salure montando peça por peça: fotos dos trabalhos, depois a lista de serviços.<br><span class="txt">ESSE É O SITE</span></div><div class="fala">Então você coloca os seus trabalhos e os seus serviços num site. Esse é o site. Ela vê tudo antes de perguntar.</div></div>
+      <div class="linha" id="r2-4"><div class="tempo"><b class="num">21–28 s</b><span>O botão</span></div><div class="tela">O botão verde do WhatsApp aparece, é tocado e abre a conversa.<br><span class="txt">1 TOQUE NO WHATSAPP</span></div><div class="fala">E em cada parte do site tem o botão do WhatsApp. Gostou? Um toque e ela já está falando com você.</div></div>
+      <div class="linha" id="r2-5"><div class="tempo"><b class="num">28–35 s</b><span>Datas</span></div><div class="tela">O mesmo site ganha a decoração de Natal.<br><span class="txt">DATAS ESPECIAIS</span></div><div class="fala">E nas datas especiais, o site entra no clima: Natal, Dia das Mães, Dia dos Namorados.</div></div>
+      <div class="linha" id="r2-6"><div class="tempo"><b class="num">35–44 s</b><span>Final</span></div><div class="tela">A agenda da semana se enchendo. Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA "INSTA" OU "INDICAÇÃO"</span></div><div class="fala">Pronto: você montou uma vitrine que trabalha até de madrugada. E aí, a maioria das suas clientes chega pelo Instagram ou por indicação? Comenta INSTA ou INDICAÇÃO.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg2">Só divulga no status do WhatsApp? Então só vê quem já tem o seu número.
+
+Um site junta os seus trabalhos, os seus serviços e o botão do WhatsApp num lugar só, e a cliente nova chega sabendo o que quer.
+
+Na Nortiq:
+✨ Decoração das datas especiais de graça nos 6 primeiros meses depois da compra do site
+🌐 Domínio e hospedagem por nossa conta no primeiro ano
+
+Chama no WhatsApp (11) 93472-7720 ou no direct 👇
+
+#criacaodesites #sitesprofissionais #pequenosnegocios #naildesigner #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg2" type="button">Copiar</button>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section class="band secao">
+  <div class="wrap">
+    <div>
+      <h2>Por que esses vídeos deram certo</h2>
+      <p class="nota">A vidIQ procurou Reels e TikToks em português, desde setembro, que tiveram muito mais visualizações que o normal do próprio perfil. Estes dois foram assistidos cena por cena.</p>
+    </div>
+    <div class="duas">
+      <div class="bloco">
+        <h3>@oto.alvarenga · ferramenta grátis</h3>
+        <div class="dado"><span><b>41,3 mil</b> views</span><span><b>139×</b> a média</span><span><b>37 s</b></span></div>
+        <ul>
+          <li><b>Gancho em 3 segundos:</b> "Isso aqui eu cobrava dos meus clientes. Agora tá de graça." Já começa falando, sem "oi, eu sou".</li>
+          <li><b>Prova na tela:</b> mostra a ferramenta funcionando, com a nota de 0 a 100.</li>
+          <li><b>Ritmo:</b> troca de imagem a cada 3 a 5 segundos, e as palavras principais aparecem grandes na tela.</li>
+          <li><b>Final:</b> "Comenta RAIO-X que eu te mando o link." Pedir uma palavra no comentário gera conversa e o Instagram entrega mais.</li>
+        </ul>
+      </div>
+      <div class="bloco">
+        <h3>@eupauloleme · manicure no status</h3>
+        <div class="dado"><span><b>32,5 mil</b> views</span><span><b>12,5×</b> a média</span><span><b>76 s</b></span></div>
+        <ul>
+          <li><b>Gancho:</b> fala direto com a dona do negócio sobre um erro que ela comete: "Se você só divulgar no status, não vai ter agenda cheia."</li>
+          <li><b>Estrutura em corrente:</b> "Mas..." (o problema) e "Então você..." (a solução), uma peça de cada vez.</li>
+          <li><b>Nome em cada peça:</b> "Esse é o perfil", "Esse é o botão". Fica fácil de lembrar.</li>
+          <li><b>Final:</b> uma pergunta com duas respostas para comentar e "manda para a sua manicure", que faz o vídeo ser compartilhado.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota">Também apareceram na busca: <a href="https://www.instagram.com/reel/DgY3kw6xblD">@brunoluissmkt</a> (193,5 mil views, estratégia para lotar a agenda de salão, "Comente AGENDA") e <a href="https://www.tiktok.com/@cielobr_oficial/video/7689546320209693972">@cielobr_oficial</a> (661 mil, "a realidade de ser sua própria chefe"). Pedir uma palavra no comentário apareceu em 3 dos 5 melhores do Instagram.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band secao">
+  <div class="wrap">
+    <h2>Como gravar e me mandar</h2>
+    <div class="duas">
+      <div class="bloco">
+        <h3>Roteiro 1: você falando</h3>
+        <ul>
+          <li>Celular em pé, na altura dos olhos, apoiado em algo firme.</li>
+          <li>De frente para uma janela, de dia. Nada de luz forte atrás de você.</li>
+          <li>Fundo simples e arrumado, lugar quieto.</li>
+          <li>Grave cada cena separada, duas vezes. Espere 1 segundo antes e depois de falar.</li>
+          <li>Olhe para a lente, não para a tela. Leia a frase no tablet ou no computador com o botão "Ler gravando", e fale olhando para a lente.</li>
+        </ul>
+      </div>
+      <div class="bloco">
+        <h3>Roteiro 2: só a voz</h3>
+        <ul>
+          <li>Use o gravador de voz do celular, a um palmo da boca.</li>
+          <li>Num cômodo com cortina, sofá ou roupas, que abafam o eco. Dentro do carro parado também funciona.</li>
+          <li>Leia cena por cena, com calma, como se estivesse explicando para uma cliente.</li>
+          <li>Errou? Pare, respire e repita a frase inteira. Eu corto na edição.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota"><b>Para me mandar:</b> suba os arquivos numa pasta do Google Drive, deixe o link como "qualquer pessoa com o link" e cole o link aqui no chat. Depois que eu baixar, você pode voltar a pasta para "restrito".</p>
+  </div>
+</section>
+</main>
+
+<div class="prompter" id="prompter" hidden role="dialog" aria-modal="true" aria-label="Leitura para gravar">
+  <div class="p-topo"><span id="p-pos"></span><button class="btn claro" id="p-fechar" type="button">Fechar</button></div>
+  <div style="align-self:center"><p class="p-texto" id="p-texto"></p><p class="p-tela" id="p-tela"></p></div>
+  <div class="p-botoes"><button class="btn claro" id="p-ant" type="button">Anterior</button><button class="btn" id="p-prox" type="button">Próxima</button></div>
+</div>
+
+<script>
+{
+  const prompter = document.getElementById('prompter');
+  const texto = document.getElementById('p-texto');
+  const tela = document.getElementById('p-tela');
+  const pos = document.getElementById('p-pos');
+  let cenas = [];
+  let atual = 0;
+  let nomeRoteiro = '';
+
+  const mostrar = () => {
+    const c = cenas[atual];
+    texto.textContent = c.fala;
+    tela.textContent = c.tempo + ' · ' + c.nome;
+    pos.textContent = nomeRoteiro + ' · cena ' + (atual + 1) + ' de ' + cenas.length;
+    document.getElementById('p-ant').disabled = atual === 0;
+    document.getElementById('p-prox').textContent = atual === cenas.length - 1 ? 'Recomeçar' : 'Próxima';
+  };
+  const andar = (passo) => {
+    if (!cenas.length) return;
+    if (passo > 0 && atual === cenas.length - 1) atual = 0;
+    else atual = Math.max(0, Math.min(cenas.length - 1, atual + passo));
+    mostrar();
+  };
+  const fechar = () => { prompter.hidden = true; document.body.style.overflow = ''; };
+
+  document.querySelectorAll('[data-ler]').forEach((botao) => {
+    botao.addEventListener('click', () => {
+      const secao = document.getElementById(botao.dataset.ler);
+      nomeRoteiro = secao.querySelector('[data-roteiro]').dataset.roteiro.split(' · ')[0];
+      cenas = [...secao.querySelectorAll('.linha:not(.th)')].map((linha) => ({
+        fala: linha.querySelector('.fala').textContent.trim(),
+        tempo: linha.querySelector('.tempo .num').textContent.trim(),
+        nome: linha.querySelector('.tempo span').textContent.trim()
+      }));
+      atual = 0;
+      prompter.hidden = false;
+      document.body.style.overflow = 'hidden';
+      mostrar();
+      document.getElementById('p-prox').focus();
+    });
+  });
+  document.getElementById('p-ant').addEventListener('click', () => andar(-1));
+  document.getElementById('p-prox').addEventListener('click', () => andar(1));
+  document.getElementById('p-fechar').addEventListener('click', fechar);
+  document.addEventListener('keydown', (e) => {
+    if (prompter.hidden) return;
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); andar(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); andar(-1); }
+    if (e.key === 'Escape') fechar();
+  });
+
+  document.querySelectorAll('[data-copiar]').forEach((botao) => {
+    botao.addEventListener('click', () => {
+      const alvo = document.getElementById(botao.dataset.copiar);
+      const pronto = () => { botao.textContent = 'Copiado'; setTimeout(() => { botao.textContent = 'Copiar'; }, 1800); };
+      const selecionar = () => {
+        const r = document.createRange();
+        r.selectNodeContents(alvo);
+        const s = window.getSelection();
+        s.removeAllRanges();
+        s.addRange(r);
+        botao.textContent = 'Selecionado';
+      };
+      try {
+        navigator.clipboard.writeText(alvo.textContent).then(pronto, selecionar);
+      } catch (erro) {
+        selecionar();
+      }
+    });
+  });
+}
+</script>

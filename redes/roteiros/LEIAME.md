@@ -1,0 +1,41 @@
+# Roteiros da semana (Instagram @nort.iq)
+
+Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizaram no nosso nicho, assiste aos melhores cena por cena e escreve roteiros novos para o Paulo gravar. O resultado fica em `roteiros-da-semana.html`, publicado como página em https://claude.ai/artifact/QabYTNrc1RXYSb559rC17h.
+
+## Passo a passo da rotina
+
+1. **Créditos da vidIQ** (`vidiq_balance`): o plano dá 150 por mês. Gaste no máximo 35 por semana.
+   - Uma busca (`vidiq_instagram_tiktok_outlier_search`) custa 5.
+   - Cada vídeo assistido (`vidiq_watch_shortform_content`) custa 10.
+   - Com menos de 25 créditos, faça a busca e assista a um vídeo só. Com menos de 15, só a busca, e avise.
+2. **Busca:** Reels e TikToks em português (`descriptionLanguage: ["pt"]`), últimos 30 dias, público de donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Troque o ângulo a cada semana: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
+3. **Escolha** 2 ou 3 vídeos que tenham muito mais views que a média do perfil e que o Paulo consiga fazer: falando para a câmera, tela gravada ou voz por cima de animação. Não repita os perfis da lista abaixo.
+4. **Roteiros:** escreva dois.
+   - Um com o Paulo falando para a câmera.
+   - Um só com a voz dele, por cima de uma animação que a gente monta no padrão de `video/ESTILO.md`.
+   - Copie a estrutura que funcionou (gancho, ritmo, chamada final), nunca o texto nem o vídeo de outra pessoa.
+5. **Página:** troque os roteiros, os dados e a seção "Por que esses vídeos deram certo" em `roteiros-da-semana.html`. Mantenha o visual e o botão "Ler gravando". Publique no mesmo endereço.
+6. **Registro:** acrescente os perfis usados na lista abaixo. Faça commit e push na branch de trabalho.
+7. **Aviso:** mande uma notificação para o celular com o nome dos dois roteiros.
+8. **Nada de postar:** não poste nem agende nada no Metricool sem o "sim" do Paulo.
+
+## O que a Nortiq oferece (só fale disso)
+
+- Site para pequenos negócios, com os trabalhos, os serviços e o botão do WhatsApp. Exemplo real: salurenail.com.br, da Salure Nails Design (@salurenail).
+- **Datas especiais:** decoração de cortesia nos 6 primeiros meses, contados da compra do site.
+- **Domínio e hospedagem:** por nossa conta no primeiro ano; depois, o domínio fica por conta do cliente.
+- **Contato:** WhatsApp (11) 93472-7720 e o direct do @nort.iq.
+- O preço (R$600) não vai no vídeo; o Paulo passa no direct ou no WhatsApp.
+- **Não prometa:**
+  - primeiro lugar no Google;
+  - prazo de entrega;
+  - agendamento online;
+  - resultados de clientes.
+
+## Perfis já usados
+
+| Semana | Perfil | Vídeo | Views | Vezes a média |
+|---|---|---|---|---|
+| teste 04/12/2026 | @oto.alvarenga | https://www.tiktok.com/@oto.alvarenga/video/7691278073597054209 | 41,3 mil | 139× |
+| teste 04/12/2026 | @eupauloleme | https://www.instagram.com/reel/Df4q_aXvti1/ | 32,5 mil | 12,5× |
+| (só na busca) | @brunoluissmkt | https://www.instagram.com/reel/DgY3kw6xblD | 193,5 mil | 93× |
