@@ -4,7 +4,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
 
 ## Passo a passo da rotina
 
-1. **Créditos da vidIQ** (`vidiq_balance`): o plano dá 150 por mês. Gaste no máximo 35 por semana.
+1. **Créditos da vidIQ** (`vidiq_balance`): o plano dá 150 por mês e renova no dia 1º. Gaste no máximo 35 por semana e nunca mais que o saldo dividido pelas segundas que faltam até a renovação (com 42 créditos e 4 segundas, uns 10 por semana).
    - Uma busca (`vidiq_instagram_tiktok_outlier_search`) custa 5.
    - Cada vídeo assistido (`vidiq_watch_shortform_content`) custa 10.
    - Com menos de 25 créditos, faça a busca e assista a um vídeo só. Com menos de 15, só a busca, e avise.
@@ -52,6 +52,8 @@ O perfil @nort.iq vende os dois serviços abaixo. Mais para frente entram automa
 | teste 04/12/2026 | @oto.alvarenga | https://www.tiktok.com/@oto.alvarenga/video/7691278073597054209 | 41,3 mil | 139× |
 | teste 04/12/2026 | @eupauloleme | https://www.instagram.com/reel/Df4q_aXvti1/ | 32,5 mil | 12,5× |
 | (só na busca) | @brunoluissmkt | https://www.instagram.com/reel/DgY3kw6xblD | 193,5 mil | 93× |
+| busca do CRM 04/12/2026 | @polvoapp.com.br | https://www.instagram.com/reel/DfiKrqajx99 | 199 mil | 92× |
+| busca do CRM 04/12/2026 | @nuncacai | https://www.instagram.com/reel/DfpH5cksvz0 | 254 mil | 44× |
 
 ## Perfis de referência: quem atende donos de negócio
 
