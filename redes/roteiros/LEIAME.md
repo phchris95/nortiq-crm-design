@@ -40,7 +40,26 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
 | teste 04/12/2026 | @eupauloleme | https://www.instagram.com/reel/Df4q_aXvti1/ | 32,5 mil | 12,5× |
 | (só na busca) | @brunoluissmkt | https://www.instagram.com/reel/DgY3kw6xblD | 193,5 mil | 93× |
 
-## Perfis de referência: quem vende sites com IA
+## Perfis de referência: quem atende donos de negócio
+
+É o nosso caso: serviços para pequenos negócios. Aqui interessa **como eles conseguem clientes** pelo Instagram.
+
+| Perfil | Vídeo | Views | Como capta cliente |
+|---|---|---|---|
+| @brunoluissmkt (319 mil seguidores) | https://www.instagram.com/reel/DgY3kw6xblD | 193,5 mil (93×) | Ensina uma estratégia para lotar a agenda de um studio e fecha com "Comente AGENDA que te mando o link": quem comenta vira conversa no direct |
+| @eupauloleme (31,6 mil) | https://www.instagram.com/reel/Df4q_aXvti1 | 32,5 mil (12,5×) | Mostra o erro da profissional ("só divulga no status") e as peças que resolvem, uma por uma |
+| @povsneves (55,6 mil) | https://www.instagram.com/reel/DdHGjDRRyRx | 1,2 milhão (29×) | Visita um pequeno negócio, conversa com o dono e conta a história dele |
+| @guedesmktoficial (2,5 mil) | https://www.instagram.com/reel/Dfdv1kdg3Em | 28,9 mil (115×) | Conta pequena de marketing; viralizou com uma história pessoal, falando para a câmera, sobre o negócio de unhas da esposa |
+| @revistapegn | https://www.instagram.com/reel/DeUkip3zZcz | 1,4 milhão (172×) | O dono conta "antes era tudo manual" e mostra a solução |
+| @asofiaprado (TikTok) | https://www.tiktok.com/@asofiaprado/video/7692919972128967944 | 200 mil (180×) | Tela dividida comentando por que um negócio não atrai cliente |
+
+Agências de sites e marketing achadas numa busca no Google, sem números de views: @imperasites, @origemsite, @clicksitego, @c2ti.sites, @planoadigital.marketing, @agenciabckdigital. A bio diz o serviço numa linha, chama para "faça seu orçamento" e tem o link do WhatsApp. Uma oferece 12 meses de hospedagem grátis, parecido com o nosso primeiro ano.
+
+Na rotina de segunda, quando sobrar crédito, veja o melhor vídeo novo de um desses perfis (`creatorHandles`) e traga a ideia que servir para a Nortiq. Ao usar um depoimento de cliente, só com a autorização dele e sem números de resultado.
+
+## Arquivado: quem vende sites com IA
+
+Guardado para um projeto pessoal do Paulo, mais para frente, na conta pessoal dele. **A rotina da Nortiq não usa estes perfis.**
 
 Esses perfis falam com quem quer renda extra e muitos vendem curso ou ferramenta (#higgsfieldpartner, #buildwithfloot são parcerias pagas). O nosso público é o dono do negócio. Copie o **formato** e a **tática**, nunca a promessa de dinheiro ("1k por dia", "20k até o Natal").
 
@@ -52,5 +71,3 @@ Esses perfis falam com quem quer renda extra e muitos vendem curso ou ferramenta
 | @soraya_tech | https://www.instagram.com/reel/Df5_8CvxnGG | 900 mil | Gravação da tela com o rosto numa bolinha no canto (PIP), gancho com data: "até o Natal" |
 | @ana_calazans.tech | https://www.instagram.com/reel/Df-DitUg7Vh | 52,4 mil (15×) | Rosto e tela divididos; mostra o site pronto no fim |
 | @joaotalksai | https://www.instagram.com/reel/DfnnHWJRubb | 420 mil (124×) | Historinha animada do problema à solução (dá muito trabalho; só como ideia) |
-
-Na rotina de segunda, quando sobrar crédito, veja o melhor vídeo novo de um desses perfis (`creatorHandles`) e traga a ideia que servir para a Nortiq.
