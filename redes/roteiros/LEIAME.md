@@ -39,3 +39,18 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
 | teste 04/12/2026 | @oto.alvarenga | https://www.tiktok.com/@oto.alvarenga/video/7691278073597054209 | 41,3 mil | 139× |
 | teste 04/12/2026 | @eupauloleme | https://www.instagram.com/reel/Df4q_aXvti1/ | 32,5 mil | 12,5× |
 | (só na busca) | @brunoluissmkt | https://www.instagram.com/reel/DgY3kw6xblD | 193,5 mil | 93× |
+
+## Perfis de referência: quem vende sites com IA
+
+Esses perfis falam com quem quer renda extra e muitos vendem curso ou ferramenta (#higgsfieldpartner, #buildwithfloot são parcerias pagas). O nosso público é o dono do negócio. Copie o **formato** e a **tática**, nunca a promessa de dinheiro ("1k por dia", "20k até o Natal").
+
+| Perfil | Vídeo | Views | O que aproveitar |
+|---|---|---|---|
+| (enviado pelo Paulo) | https://www.instagram.com/reel/Daxkgq-PSHh/ | — | Passo a passo sem fala, só texto na tela; mostra a prévia mandada à cliente e o Pix |
+| @leo.3dlab | https://www.instagram.com/reel/DfikmweCqKL | 52,9 mil (31×) | "A IA acha o cliente, gera a abordagem e cria o site" — é o nosso fluxo: Prospecção, mensagem pronta e prévia |
+| @mayacartertech | https://www.instagram.com/reel/DfqrOOtpVG- | 314 mil (27×) | Esquete: o prestador e um cliente desconfiado; depois a tela resolvendo o problema |
+| @soraya_tech | https://www.instagram.com/reel/Df5_8CvxnGG | 900 mil | Gravação da tela com o rosto numa bolinha no canto (PIP), gancho com data: "até o Natal" |
+| @ana_calazans.tech | https://www.instagram.com/reel/Df-DitUg7Vh | 52,4 mil (15×) | Rosto e tela divididos; mostra o site pronto no fim |
+| @joaotalksai | https://www.instagram.com/reel/DfnnHWJRubb | 420 mil (124×) | Historinha animada do problema à solução (dá muito trabalho; só como ideia) |
+
+Na rotina de segunda, quando sobrar crédito, veja o melhor vídeo novo de um desses perfis (`creatorHandles`) e traga a ideia que servir para a Nortiq.
