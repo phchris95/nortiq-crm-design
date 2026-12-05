@@ -12,7 +12,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - **Site:** donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Ângulos: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
    - **CRM:** donos de loja que vendem, instalam e fazem manutenção (aquecedores, hidráulica, bombas, aquecimento solar) e quem vende sistema para lojas. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
 3. **Escolha** 2 ou 3 vídeos que tenham muito mais views que a média do perfil e que o Paulo consiga fazer: falando para a câmera, tela gravada ou voz por cima de animação. Não repita os perfis da lista abaixo.
-4. **Roteiros:** escreva dois.
+4. **Roteiros:** escreva dois, cada um com **dois ganchos** (A e B): só a primeira frase muda, o resto do vídeo é igual.
    - Um com o Paulo falando para a câmera.
    - Um só com a voz dele, por cima de uma animação que a gente monta no padrão de `video/ESTILO.md`.
    - Copie a estrutura que funcionou (gancho, ritmo, chamada final), nunca o texto nem o vídeo de outra pessoa.
@@ -20,6 +20,15 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
 6. **Registro:** acrescente os perfis usados na lista abaixo. Faça commit e push na branch de trabalho.
 7. **Aviso:** mande uma notificação para o celular com o nome dos dois roteiros.
 8. **Nada de postar:** não poste nem agende nada no Metricool sem o "sim" do Paulo.
+
+## Reels de teste (Trial Reels)
+
+O Paulo decidiu usar em 05/12/2026. O Reels de teste aparece só para quem não segue o perfil; depois de umas 24 horas mostra os números, e em até 72 horas o Instagram pode levar a melhor versão para os seguidores.
+
+- **Status no @nort.iq:** ainda não confirmado. O Instagram pode pedir um mínimo de seguidores. Atualize esta linha quando souber.
+- **Se estiver liberado:** agende as versões A e B do mesmo vídeo no Metricool com `instagramData.type = "TRIAL_REEL"`. A que for melhor vai para os seguidores.
+- **Se ainda não estiver** (o Paulo não vê a opção no app ou o Metricool recusa o `TRIAL_REEL`): poste a versão A como Reels normal, como antes, e tente de novo no próximo vídeo.
+- **Posts com colaboração** (por exemplo, com a @salurenail) continuam como Reels normal: o Reels de teste não aceita colaboradores.
 
 ## O que a Nortiq oferece (só fale disso)
 
