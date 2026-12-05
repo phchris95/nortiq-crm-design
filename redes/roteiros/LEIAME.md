@@ -10,7 +10,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - Com menos de 25 créditos, faça a busca e assista a um vídeo só. Com menos de 15, só a busca, e avise.
 2. **Busca:** Reels e TikToks em português (`descriptionLanguage: ["pt"]`), últimos 30 dias. Alterne o assunto a cada semana:
    - **Site:** donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Ângulos: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
-   - **CRM:** donos de loja que vendem, instalam e fazem manutenção (aquecedores, hidráulica, bombas, aquecimento solar) e quem vende sistema para lojas. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
+   - **CRM:** fale com o **dono de loja** em geral, sem citar um ramo só (decisão do Paulo em 05/12/2026). As lojas de aquecedor e hidráulica ficam para a prospecção direta, que o Paulo faz; o Instagram só abre para outros ramos quando ele decidir. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
 3. **Escolha** 2 ou 3 vídeos que tenham muito mais views que a média do perfil e que o Paulo consiga fazer: falando para a câmera, tela gravada ou voz por cima de animação. Não repita os perfis da lista abaixo.
 4. **Roteiros:** escreva dois, cada um com **dois ganchos** (A e B): só a primeira frase muda, o resto do vídeo é igual.
    - Um com o Paulo falando para a câmera.
