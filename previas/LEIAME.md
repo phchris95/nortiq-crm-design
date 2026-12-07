@@ -8,6 +8,9 @@ Um site de exemplo por ramo, que a gente preenche com os dados do Google de quem
 
 ## Regras
 
+- **Estrutura e arte:** a estrutura é sempre a do nosso site, no padrão do site da Salure (topo em tela cheia, rótulos com traço, botões em pílula, seções claras e escuras alternando, carrossel de trabalhos, Instagram no celular, chamada final, menu fixo). A arte vem do cliente: cores, letras, logo e detalhes. Quando o Paulo comenta a arte do cliente, é para registrar o padrão; não mude uma prévia que ele aprovou sem ele pedir.
+- **Menu fixo:** fica sólido assim que a página desce, para nada passar por baixo do logo nem dos botões. Nenhum texto encosta em desenho, selo ou botão.
+
 - A faixa azul de cima ("Prévia feita pela Nortiq") fica em toda prévia, até a venda.
 - Avaliações, fotos e dados vêm do perfil do Google da própria cliente. Nada inventado numa prévia de verdade.
 - O modelo está com dados fictícios (Ateliê Camélia). Os desenhos das pontinhas são só para o exemplo; numa prévia de verdade entram as fotos da cliente.
