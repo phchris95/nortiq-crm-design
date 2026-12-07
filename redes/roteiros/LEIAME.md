@@ -8,6 +8,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - Uma busca (`vidiq_instagram_tiktok_outlier_search`) custa 5.
    - Cada vídeo assistido (`vidiq_watch_shortform_content`) custa 10.
    - Com menos de 25 créditos, faça a busca e assista a um vídeo só. Com menos de 15, só a busca, e avise.
+   - Se a execução automática não puder gastar crédito, use o que as buscas anteriores já trouxeram, sem gastar nada, e avise o Paulo.
 2. **Busca:** Reels e TikToks em português (`descriptionLanguage: ["pt"]`), últimos 30 dias. Alterne o assunto a cada semana:
    - **Site:** donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Ângulos: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
    - **CRM:** fale com o **dono de loja** em geral, sem citar um ramo só (decisão do Paulo em 05/12/2026). As lojas de aquecedor e hidráulica ficam para a prospecção direta, que o Paulo faz; o Instagram só abre para outros ramos quando ele decidir. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
@@ -16,7 +17,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - Um com o Paulo falando para a câmera.
    - Um só com a voz dele, por cima de uma animação que a gente monta no padrão de `video/ESTILO.md`.
    - Copie a estrutura que funcionou (gancho, ritmo, chamada final), nunca o texto nem o vídeo de outra pessoa.
-5. **Página:** troque os roteiros, os dados e a seção "Por que esses vídeos deram certo" em `roteiros-da-semana.html`. Mantenha o visual e o botão "Ler gravando". Publique no mesmo endereço.
+5. **Página:** se o Paulo ainda não gravou os roteiros da semana anterior, mantenha-os e acrescente os novos com a numeração seguinte. Senão, troque os roteiros, os dados e a seção "Por que esses vídeos deram certo" em `roteiros-da-semana.html`. Mantenha o visual e o botão "Ler gravando". Publique no mesmo endereço.
 6. **Registro:** acrescente os perfis usados na lista abaixo. Faça commit e push na branch de trabalho.
 7. **Aviso:** mande uma notificação para o celular com o nome dos dois roteiros.
 8. **Nada de postar:** não poste nem agende nada no Metricool sem o "sim" do Paulo.
@@ -63,6 +64,8 @@ O perfil @nort.iq vende os dois serviços abaixo. Mais para frente entram automa
 | (só na busca) | @brunoluissmkt | https://www.instagram.com/reel/DgY3kw6xblD | 193,5 mil | 93× |
 | busca do CRM 04/12/2026 | @polvoapp.com.br | https://www.instagram.com/reel/DfiKrqajx99 | 199 mil | 92× |
 | busca do CRM 04/12/2026 | @nuncacai | https://www.instagram.com/reel/DfpH5cksvz0 | 254 mil | 44× |
+| 07/12/2026 (roteiro 4) | @ideivan_lima | https://www.instagram.com/reel/DfnQMnaJNxg | 82,1 mil | 32× |
+| 07/12/2026 (roteiro 5) | @irmaosfiorio | https://www.instagram.com/reel/DeDHjgOP4rg | 3,6 milhões | 2.792× |
 
 ## Perfis de referência: quem atende donos de negócio
 
