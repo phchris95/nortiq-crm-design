@@ -438,6 +438,10 @@
 
     <script>
       const DUR = 36.8;
+      // Gancho B (Reels de teste): o voz.py com "B" troca a fala; aqui mudam o título e a ordem do cartão e da lista de quem viu.
+      // O som do cartão (sfx-novos) é trocado pelo gancho-b.sh, que monta essa versão numa cópia da pasta.
+      const GANCHO_B = window.CENAS[0].cena === "gancho-B";
+      if (GANCHO_B) document.getElementById("ti-status").innerHTML = 'Ninguém <span class="marca verde"><i></i><span class="w">marcou?</span></span>';
 
       // Grade do perfil: unhas desenhadas (estúdio fictício), cada quadro com uma cor
       const CORES = [["#fde2e7", "#e0607e"], ["#efe6ff", "#9a7bd6"], ["#fff1dc", "#d99a4e"], ["#e3f1ea", "#3f9a73"], ["#fbe3ea", "#b9577c"], ["#e6eef8", "#38689b"], ["#fff0f3", "#f08aa0"], ["#f3e9e2", "#a5673f"], ["#eee8f8", "#7a5cc0"], ["#fde7e2", "#d9534f"], ["#e8f3f6", "#4c9bb0"], ["#fbf0e0", "#c9a063"]];
@@ -510,9 +514,10 @@
       tl.fromTo("#t-status .promo > *", { opacity: 0.35, y: 24, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(1.6)", stagger: 0.06 }, 0);
       tl.fromTo("#t-status .chama", { scale: 1 }, { scale: 1.07, duration: 0.35, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 1.4);
       // "quem vê é só quem já te conhece": a lista de quem viu sobe
-      tl.fromTo("#visto", { yPercent: 100 }, { yPercent: 0, duration: 0.45, ease: "power3.out" }, 3.08);
-      tl.fromTo("#visto .quem", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.3, ease: O, stagger: 0.13 }, 3.3);
-      tl.fromTo("#novos", { opacity: 0, scale: 0.6, rotation: 18 }, { opacity: 1, scale: 1, rotation: 5, duration: 0.45, ease: "back.out(1.8)" }, 4.42);
+      tl.fromTo("#visto", { yPercent: 100 }, { yPercent: 0, duration: 0.45, ease: "power3.out" }, GANCHO_B ? 2.95 : 3.08);
+      tl.fromTo("#visto .quem", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.3, ease: O, stagger: 0.13 }, GANCHO_B ? 3.17 : 3.3);
+      // gancho A: o cartão vem depois de "quem já te conhece"; gancho B: logo no "ninguém marcou?"
+      tl.fromTo("#novos", { opacity: 0, scale: 0.6, rotation: 18 }, { opacity: 1, scale: 1, rotation: 5, duration: 0.45, ease: "back.out(1.8)" }, GANCHO_B ? 1.72 : 4.42);
       tl.fromTo("#palco", { scale: 1 }, { scale: 1.035, duration: 5.3, ease: "none" }, 0);
 
       // ---------- 2. Instagram (5,44 a 12,06 s) ----------

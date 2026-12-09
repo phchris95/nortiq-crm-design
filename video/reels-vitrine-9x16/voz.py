@@ -22,7 +22,8 @@ FALAS = {
 }
 # Trecho de cada fala na gravação (com folga antes e depois) e a pausa depois dele, no vídeo.
 TRECHOS = [
-    (f'gancho-{GANCHO}', {'A': (0.92, 6.06), 'B': (7.02, 11.70)}[GANCHO], 0.30),
+    # o gancho B é 0,46 s mais curto: a pausa depois dele cresce para o resto do vídeo cair nos mesmos tempos
+    (f'gancho-{GANCHO}', {'A': (0.92, 6.06), 'B': (7.02, 11.70)}[GANCHO], {'A': 0.30, 'B': 0.76}[GANCHO]),
     ('instagram', (17.90, 24.52), 0.30),
     ('site', (25.70, 33.16), 0.28),
     ('botao', (34.12, 38.94), 0.26),
