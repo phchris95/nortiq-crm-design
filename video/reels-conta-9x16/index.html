@@ -454,6 +454,16 @@
       const cenaDe = (c) => (c.startsWith("gancho") ? "gancho" : c);
       const CENA = Object.fromEntries(window.CENAS.map((c) => [cenaDe(c.cena), c]));
       const GANCHO_B = CENA.gancho.cena === "gancho-B";
+      // Versão B (gancho-b.sh): o título do gancho e alguns títulos do meio mudam, para não ficar igual à versão A
+      const marca = (cor, txt) => `<span class="marca ${cor}"><i></i><span class="w">${txt}</span></span>`;
+      if (GANCHO_B) {
+        Object.entries({
+          "ti-conta": `O cliente<br />${marca("azul", "sumiu?")}`,
+          "ti-avisa": `O sistema ${marca("azul", "avisa")}`,
+          "ti-pronta": `Já vem ${marca("verde", "pronta")}`,
+          "ti-agenda": `Cai na<br />${marca("azul", "agenda")}`,
+        }).forEach(([id, html]) => { document.getElementById(id).innerHTML = html; });
+      }
       const limpa = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
       function w(cena, palavra, n = 0) {
         const lista = window.LEGENDAS.filter((x) => cenaDe(x.cena) === cena && limpa(x.w) === limpa(palavra));

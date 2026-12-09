@@ -431,6 +431,17 @@
       const cenaDe = (c) => (c.startsWith("gancho") ? "gancho" : c);
       const CENA = Object.fromEntries(window.CENAS.map((c) => [cenaDe(c.cena), c]));
       const GANCHO_B = CENA.gancho.cena === "gancho-B";
+      // Versão B (gancho-b.sh): o título do gancho e alguns títulos do meio mudam, para não ficar igual à versão A
+      const marca = (cor, txt) => `<span class="marca ${cor}"><i></i><span class="w">${txt}</span></span>`;
+      if (GANCHO_B) {
+        Object.entries({
+          "ti-preco": `Achou ${marca("branca", "caro?")}`,
+          "ti-so": `Culpa do ${marca("branca", "preço?")}`,
+          "ti-chute": `Vira ${marca("branca", "chute")}`,
+          "ti-relatorio": `No fim ${marca("azul", "do mês")}`,
+          "ti-numero": `Decide no ${marca("azul", "número")}`,
+        }).forEach(([id, html]) => { document.getElementById(id).innerHTML = html; });
+      }
       const limpa = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
       function w(cena, palavra, n = 0) {
         const lista = window.LEGENDAS.filter((x) => cenaDe(x.cena) === cena && limpa(x.w) === limpa(palavra));
@@ -516,7 +527,8 @@
       tl.fromTo("#etiqueta", { rotation: -14, y: -40 }, { rotation: 9, y: 0, duration: 0.6, ease: "sine.inOut" }, 0);
       tl.to("#etiqueta", { keyframes: [{ rotation: -6, duration: 0.55 }, { rotation: 4, duration: 0.5 }, { rotation: -2.5, duration: 0.45 }, { rotation: 1.2, duration: 0.4 }], ease: "sine.inOut" }, 0.6);
       // "Foi mesmo por causa do preço?": a dúvida pousa na etiqueta
-      const tFoi = w("gancho", "foi"), tPreco = w("gancho", "preço");
+      // no gancho B ("Todo cliente que some achou caro? Será mesmo?"), a etiqueta pulsa no "achou" e a dúvida pousa no "será"
+      const tFoi = w("gancho", GANCHO_B ? "achou" : "foi"), tPreco = w("gancho", GANCHO_B ? "será" : "preço");
       tl.fromTo("#rs", { scale: 1 }, { scale: 1.08, duration: 0.16, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tFoi);
       tl.fromTo("#duvida", { opacity: 0, scale: 0.3, rotation: -30 }, { opacity: 1, scale: 1, rotation: 10, duration: 0.45, ease: "back.out(2.2)" }, tPreco);
       tl.fromTo("#palco", { scale: 1 }, { scale: 1.05, duration: p0, ease: "none" }, 0);
