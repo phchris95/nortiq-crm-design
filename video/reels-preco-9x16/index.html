@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Nortiq: Reels "foi mesmo o preço?" (roteiro 5, Instagram 9:16)</title>
+    <script src="assets/gsap.min.js"></script>
+    <script src="assets/legendas.js"></script>
+    <style>
+      @font-face { font-family: "Space Grotesk"; src: url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      @font-face { font-family: "Space Grotesk"; src: url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "IBM Plex Sans"; src: url("assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "IBM Plex Sans"; src: url("assets/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      @font-face { font-family: "IBM Plex Sans"; src: url("assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+
+      /* Reels: o essencial fica entre y 250 e y 1600. Título em cima (250 a 440), desenho ou tela no meio (470 a 1470), legenda embaixo. */
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { overflow: hidden; background: #0e2a47; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "IBM Plex Sans", sans-serif; color: #0a1826; }
+
+      /* Fundos: azul Nortiq com papel quadriculado no problema (o palpite); claro, com as manchas, no Nortiq */
+      .fundo { position: absolute; inset: 0; overflow: hidden; }
+      #fundo-escuro { background: radial-gradient(1100px 1300px at 75% 15%, #1c4770, #0e2a47 55%, #071b2e); }
+      #quadriculado { position: absolute; left: -144px; top: -144px; width: 1368px; height: 2208px; background-image: linear-gradient(rgba(220,228,238,0.07) 2px, rgba(220,228,238,0) 2px), linear-gradient(90deg, rgba(220,228,238,0.07) 2px, rgba(220,228,238,0) 2px); background-size: 72px 72px; }
+      #brilho { position: absolute; width: 1500px; height: 1500px; left: -900px; top: -300px; border-radius: 50%; background: radial-gradient(circle, rgba(143,170,200,0.22), rgba(143,170,200,0) 65%); }
+      #fundo-claro { background: #f7f8fa; clip-path: circle(0px at 540px 950px); }
+      #fundo-claro .m1 { position: absolute; width: 1000px; height: 1000px; right: -420px; top: -300px; border-radius: 50%; background: radial-gradient(circle, rgba(143,170,200,0.36), rgba(143,170,200,0) 68%); }
+      #fundo-claro .m2 { position: absolute; width: 900px; height: 900px; left: -420px; bottom: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(56,104,155,0.14), rgba(56,104,155,0) 70%); }
+
+      /* Títulos (o texto da tela de cada momento) */
+      .titulo { position: absolute; left: 50px; right: 50px; top: 262px; text-align: center; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 84px; line-height: 1; letter-spacing: -0.02em; text-transform: uppercase; color: #ffffff; white-space: nowrap; opacity: 0; }
+      .titulo.duas { line-height: 1.14; }
+      .titulo.navy { color: #0e2a47; }
+      .titulo .w { display: inline-block; }
+      .marca { position: relative; display: inline-block; padding: 0 16px; }
+      .marca > i { position: absolute; inset: -6px 0 -10px 0; border-radius: 18px; transform-origin: 0 50%; }
+      .marca > .w { position: relative; }
+      .marca.verde > i { background: #157347; }
+      .marca.azul > i { background: #38689b; }
+      .marca.branca > i { background: #ffffff; }
+      .marca.branca > .w { color: #0e2a47; }
+      .marca.verde > .w, .marca.azul > .w { color: #ffffff; }
+
+      /* Desenhos em linha branca */
+      #palco { position: absolute; inset: 0; transform-origin: 540px 950px; }
+      .desenho { position: absolute; }
+      .desenho > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+      .traco { fill: none; stroke: #ffffff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+      .traco.fino { stroke-width: 3; stroke: rgba(220,228,238,0.45); }
+
+      /* 1. A etiqueta de preço, pendurada pelo fio */
+      #etiqueta { left: 290px; top: 470px; width: 500px; height: 790px; transform-origin: 250px 0px; }
+      #etiqueta .fundo-tag { position: absolute; left: 60px; top: 90px; width: 380px; height: 650px; background: rgba(14,42,71,0.6); clip-path: polygon(50% 0, 100% 21.5%, 100% 100%, 0 100%, 0 21.5%); }
+      #rs { position: absolute; left: 60px; top: 330px; width: 380px; text-align: center; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 190px; line-height: 1; letter-spacing: -0.04em; color: #ffffff; }
+      #duvida { position: absolute; left: 690px; top: 560px; width: 170px; height: 170px; border-radius: 50%; background: #ffffff; color: #0e2a47; display: flex; align-items: center; justify-content: center; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 120px; line-height: 1; box-shadow: 0 24px 50px rgba(4,14,26,0.35); opacity: 0; z-index: 3; }
+
+      /* 2. O palpite: as respostas dos clientes caem uma por uma */
+      .balao-c { position: absolute; padding: 26px 40px 28px; border: 5px solid #ffffff; border-radius: 48px 48px 48px 12px; background: rgba(14,42,71,0.75); font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 54px; line-height: 1; color: #ffffff; white-space: nowrap; opacity: 0; }
+      .balao-c.dir { border-radius: 48px 48px 12px 48px; }
+
+      /* 3. Ninguém anota: o campo do motivo fica vazio; é chute: os dardos erram o centro */
+      #form-motivo { left: 110px; top: 640px; width: 860px; height: 330px; border: 5px solid #ffffff; border-radius: 40px; background: rgba(14,42,71,0.6); padding: 50px 56px; opacity: 0; }
+      #form-motivo .rot { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 50px; color: #ffffff; }
+      #form-motivo .campo { position: relative; margin-top: 44px; height: 110px; border-radius: 26px; border: 4px dashed rgba(220,228,238,0.6); }
+      #cursor { position: absolute; left: 34px; top: 22px; width: 6px; height: 58px; border-radius: 3px; background: #ffffff; }
+      #alvo { left: 290px; top: 600px; width: 500px; height: 500px; }
+      .dardo { position: absolute; width: 230px; height: 60px; opacity: 0; transform-origin: 0 50%; z-index: 3; }
+      .dardo svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+      /* 4. Nortiq: a ficha do orçamento e a janela "Marcar como perdido" (iguais às do sistema) */
+      #selo-meio { position: absolute; left: 432px; top: 820px; width: 216px; height: 216px; border-radius: 52px; background: #0e2a47; box-shadow: 0 0 0 2px rgba(220,228,238,0.4), 0 34px 70px rgba(14,42,71,0.35); display: flex; align-items: center; justify-content: center; opacity: 0; z-index: 3; }
+      #selo-meio img { width: 160px; height: 160px; display: block; }
+      .cartao { position: absolute; background: #ffffff; border-radius: 30px; box-shadow: 0 1px 2px rgba(10,24,38,0.08), 0 0 0 1px rgba(227,230,235,0.9), 0 26px 50px rgba(14,42,71,0.16); }
+      #ficha-orc { left: 70px; top: 500px; width: 940px; padding: 36px 40px 34px; opacity: 0; }
+      .orc-topo { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+      .orc-cod { font-size: 24px; font-weight: 600; color: #6b7280; letter-spacing: 0.04em; }
+      .orc-cli { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 52px; color: #0a1826; line-height: 1.1; margin-top: 6px; }
+      .orc-prod { font-size: 29px; color: #4b5563; margin-top: 6px; }
+      .orc-prod b { font-weight: 600; color: #0a1826; }
+      .pilula-etapa { flex: none; padding: 10px 22px; border-radius: 999px; font-size: 24px; font-weight: 600; white-space: nowrap; }
+      #etapa-neg { background: #fdf1dc; color: #8a5a10; }
+      #etapa-perd { background: #fde4e4; color: #a12b2b; position: absolute; right: 40px; top: 36px; opacity: 0; }
+      .bloco-tit { display: flex; justify-content: space-between; align-items: baseline; margin-top: 34px; padding-top: 26px; border-top: 1px solid #e8ebef; }
+      .bloco-tit b { font-size: 22px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #0e2a47; }
+      .bloco-tit span { font-size: 22px; color: #6b7280; }
+      .etapas { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .etapas i { display: block; height: 10px; border-radius: 6px; background: #e3e6eb; }
+      .etapas i.feita { background: #1c4770; }
+      .etapas i.agora { background: #8faac8; }
+      .etapas span { display: block; margin-top: 10px; font-size: 20px; line-height: 1.25; color: #6b7280; font-weight: 500; }
+      .etapas span.agora { color: #0a1826; font-weight: 600; }
+      .acoes { display: flex; gap: 16px; align-items: center; margin-top: 28px; }
+      .bt { position: relative; display: inline-flex; align-items: center; gap: 12px; height: 72px; padding: 0 28px; border-radius: 16px; font-size: 26px; font-weight: 600; white-space: nowrap; }
+      .bt svg { width: 28px; height: 28px; flex: none; }
+      .bt.prim { background: #0e2a47; color: #ffffff; }
+      .bt.fantasma { color: #a12b2b; }
+      .bt.sec { background: #ffffff; color: #0a1826; box-shadow: inset 0 0 0 2px #d6dbe2; }
+      .bt.perigo { background: #b42323; color: #ffffff; }
+      .toque { position: absolute; left: 50%; top: 50%; width: 130px; height: 130px; margin: -65px 0 0 -65px; border-radius: 50%; background: rgba(56,104,155,0.28); opacity: 0; pointer-events: none; }
+
+      #janela { left: 90px; top: 500px; width: 900px; padding: 38px 40px 34px; opacity: 0; z-index: 4; }
+      #janela h4 { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 42px; color: #0a1826; }
+      #janela .desc { margin-top: 12px; font-size: 27px; line-height: 1.4; color: #4b5563; }
+      .rotulo-campo { margin-top: 28px; font-size: 25px; font-weight: 600; color: #0a1826; }
+      .sel { position: relative; margin-top: 10px; height: 76px; border-radius: 16px; box-shadow: inset 0 0 0 2px #c9d2dd; display: flex; align-items: center; padding: 0 24px; font-size: 29px; color: #6b7280; }
+      .sel svg { position: absolute; right: 22px; top: 24px; width: 28px; height: 28px; color: #4b5563; }
+      #sel-texto { white-space: nowrap; }
+      #sel-texto.escolhido { color: #0a1826; font-weight: 500; }
+      .inp { margin-top: 10px; height: 76px; border-radius: 16px; box-shadow: inset 0 0 0 2px #d6dbe2; display: flex; align-items: center; padding: 0 24px; font-size: 24px; color: #8a93a0; white-space: nowrap; overflow: hidden; }
+      #bloco-motivo { display: none; }
+      #bloco-motivo .sub { margin-top: 10px; font-size: 24px; line-height: 1.35; color: #6b7280; }
+      #bloco-motivo .sel { margin-top: 16px; color: #0a1826; font-weight: 500; }
+      .rodape { display: flex; justify-content: flex-end; gap: 16px; margin-top: 32px; }
+      #lista { position: absolute; left: 40px; top: 336px; width: 820px; padding: 10px; border-radius: 20px; background: #ffffff; box-shadow: 0 0 0 1px #dfe4ea, 0 24px 48px rgba(14,42,71,0.22); opacity: 0; z-index: 2; }
+      .opc { position: relative; height: 60px; display: flex; align-items: center; padding: 0 20px; font-size: 29px; color: #0a1826; border-radius: 12px; }
+      .opc.vaga { color: #6b7280; }
+      #marcador { position: absolute; left: 10px; top: 10px; width: 800px; height: 60px; border-radius: 12px; background: #e6eef8; box-shadow: inset 0 0 0 2px #38689b; }
+      #aviso { position: absolute; left: 90px; top: 1150px; width: 900px; padding: 24px 30px; border-radius: 22px; background: #0e2a47; color: #ffffff; font-size: 26px; line-height: 1.35; display: flex; gap: 18px; align-items: center; box-shadow: 0 24px 50px rgba(14,42,71,0.3); opacity: 0; z-index: 5; }
+      #aviso svg { width: 40px; height: 40px; flex: none; color: #6fd39a; }
+
+      /* Legendas: cartão branco, a palavra falada acende em azul */
+      .leg { position: absolute; left: 40px; right: 40px; top: 1506px; display: flex; justify-content: center; opacity: 0; }
+      .leg > div { display: flex; gap: 4px; padding: 10px 14px; border-radius: 24px; background: #ffffff; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 16px 36px rgba(4,14,26,0.25); font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.12; letter-spacing: -0.015em; color: #0e2a47; white-space: nowrap; }
+      .leg .lw { padding: 2px 12px 6px; border-radius: 14px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="29.4" data-width="1080" data-height="1920">
+      <div id="fundo-escuro" class="fundo" data-layout-allow-overflow><div id="quadriculado"></div><div id="brilho"></div></div>
+      <div id="fundo-claro" class="fundo" data-layout-allow-overflow><div class="m1" id="m1"></div><div class="m2" id="m2"></div></div>
+
+      <!-- Títulos -->
+      <div data-layout-allow-overlap class="titulo" id="ti-preco" style="font-size: 80px">Foi mesmo o <span class="marca branca"><i></i><span class="w">preço?</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-so">Só o <span class="marca branca"><i></i><span class="w">preço?</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-anota">Ninguém <span class="marca azul"><i></i><span class="w">anota</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-chute">É só <span class="marca branca"><i></i><span class="w">chute</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-fechou">Não <span class="marca azul"><i></i><span class="w">fechou?</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy duas" id="ti-motivo">O motivo fica<br /><span class="marca azul"><i></i><span class="w">anotado</span></span></div>
+
+      <div id="palco" data-layout-allow-overflow data-layout-allow-overlap>
+        <!-- 1. A etiqueta de preço -->
+        <div class="desenho" id="etiqueta" data-layout-allow-overlap data-layout-allow-occlusion>
+          <div class="fundo-tag"></div>
+          <svg viewBox="0 0 500 790" aria-hidden="true">
+            <g class="traco">
+              <path d="M250 0C236 40 266 72 250 150" />
+              <path d="M250 90L440 230V700Q440 740 400 740H100Q60 740 60 700V230Z" />
+              <path d="M276 175a26 26 0 1 1 -52 0a26 26 0 1 1 52 0" />
+              <path d="M120 290H380M120 640H380" />
+            </g>
+          </svg>
+          <div id="rs">R$</div>
+        </div>
+        <div id="duvida">?</div>
+
+        <!-- 2. O palpite -->
+        <div class="balao-c" id="b-caro" style="left: 110px; top: 620px">Tá caro…</div>
+        <div class="balao-c dir" id="b-loja" style="left: 300px; top: 840px">Vou ver em outra loja</div>
+        <div class="balao-c" id="b-falo" style="left: 150px; top: 1060px">Depois te falo</div>
+        <div class="balao-c dir" id="b-pensar" style="left: 520px; top: 1270px">Vou pensar</div>
+
+        <!-- 3. O campo vazio e o alvo -->
+        <div class="desenho" id="form-motivo" data-layout-allow-overlap>
+          <div class="rot">Motivo da venda perdida</div>
+          <div class="campo"><div id="cursor"></div></div>
+        </div>
+        <div class="desenho" id="alvo" data-layout-allow-overlap>
+          <svg viewBox="0 0 500 500" aria-hidden="true">
+            <g class="traco">
+              <path d="M490 250a240 240 0 1 1 -480 0a240 240 0 1 1 480 0" />
+              <path d="M430 250a180 180 0 1 1 -360 0a180 180 0 1 1 360 0" />
+              <path d="M370 250a120 120 0 1 1 -240 0a120 120 0 1 1 240 0" />
+              <path d="M310 250a60 60 0 1 1 -120 0a60 60 0 1 1 120 0" />
+            </g>
+            <circle cx="250" cy="250" r="16" fill="#ffffff" id="miolo" />
+          </svg>
+        </div>
+        <!-- o dardo aponta para a esquerda: a ponta fica na origem (0, 30) -->
+        <div class="dardo" id="dardo-1" style="left: 390px; top: 700px"><svg viewBox="0 0 230 60"><path d="M4 30H190" stroke="#ffffff" stroke-width="7" stroke-linecap="round" /><path d="M0 30L26 22V38Z" fill="#ffffff" /><path d="M178 30L222 6M178 30L222 54M196 30L230 12M196 30L230 48" stroke="#f4d58d" stroke-width="6" stroke-linecap="round" /></svg></div>
+        <div class="dardo" id="dardo-2" style="left: 690px; top: 760px"><svg viewBox="0 0 230 60"><path d="M4 30H190" stroke="#ffffff" stroke-width="7" stroke-linecap="round" /><path d="M0 30L26 22V38Z" fill="#ffffff" /><path d="M178 30L222 6M178 30L222 54M196 30L230 12M196 30L230 48" stroke="#f4d58d" stroke-width="6" stroke-linecap="round" /></svg></div>
+        <div class="dardo" id="dardo-3" style="left: 560px; top: 1000px"><svg viewBox="0 0 230 60"><path d="M4 30H190" stroke="#ffffff" stroke-width="7" stroke-linecap="round" /><path d="M0 30L26 22V38Z" fill="#ffffff" /><path d="M178 30L222 6M178 30L222 54M196 30L230 12M196 30L230 48" stroke="#f4d58d" stroke-width="6" stroke-linecap="round" /></svg></div>
+
+        <!-- 4. Nortiq -->
+        <div id="selo-meio"><img src="assets/logo.png" alt="" /></div>
+
+        <!-- A ficha do orçamento (dados de exemplo) -->
+        <div class="cartao" id="ficha-orc" data-layout-allow-overlap data-layout-allow-occlusion>
+          <div class="orc-topo">
+            <div><div class="orc-cod">ORC-0410</div><div class="orc-cli">Pedro Alves</div><div class="orc-prod">Boiler 200 L com instalação · <b>R$ 6.900</b></div></div>
+            <span class="pilula-etapa" id="etapa-neg">Negociando</span>
+          </div>
+          <span class="pilula-etapa" id="etapa-perd">Perdido</span>
+          <div class="bloco-tit"><b>Etapa do orçamento</b><span id="etapa-dias">Nesta etapa há 6 dias</span></div>
+          <div class="etapas">
+            <div><i class="feita"></i><span>Orçamento solicitado</span></div>
+            <div><i class="feita"></i><span>Enviado</span></div>
+            <div><i class="agora"></i><span class="agora">Negociando</span></div>
+            <div><i></i><span>Venda fechada</span></div>
+            <div><i></i><span>Instalação agendada</span></div>
+            <div><i></i><span>Concluído</span></div>
+          </div>
+          <div class="acoes" id="acoes">
+            <span class="bt prim">Mover para venda fechada<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="bt fantasma" id="bt-perdido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>Marcar como perdido<span class="toque" id="toque-1"></span></span>
+          </div>
+          <div id="bloco-motivo">
+            <div class="bloco-tit"><b>Motivo da perda</b></div>
+            <div class="sub">Por que a venda não aconteceu. Entra no relatório de vendas perdidas.</div>
+            <div class="sel">Comparando com outra loja<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
+          </div>
+        </div>
+
+        <!-- A janela do sistema: o motivo é obrigatório e entra no relatório -->
+        <div class="cartao" id="janela" data-layout-allow-overlap data-layout-allow-occlusion>
+          <h4>Marcar como perdido</h4>
+          <div class="desc">ORC-0410 · Pedro Alves · R$ 6.900. O motivo entra no relatório de vendas perdidas.</div>
+          <div class="rotulo-campo">Motivo da perda</div>
+          <div class="sel" id="sel"><span id="sel-texto">Escolha o motivo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg><span class="toque" id="toque-2"></span></div>
+          <div class="rotulo-campo baixo">Detalhe (opcional)</div>
+          <div class="inp baixo">Ex.: fechou com outra loja por R$ 190 a menos</div>
+          <div class="rodape baixo"><span class="bt sec">Cancelar</span><span class="bt perigo" id="bt-confirma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>Marcar como perdido<span class="toque" id="toque-3"></span></span></div>
+          <div id="lista">
+            <div id="marcador"></div>
+            <div class="opc">Preço</div>
+            <div class="opc">Forma de pagamento</div>
+            <div class="opc">Prazo de instalação</div>
+            <div class="opc">Comparando com outra loja</div>
+            <div class="opc">Depende de outra pessoa aprovar</div>
+            <div class="opc">Obra ainda não liberada</div>
+            <div class="opc">Ainda está pensando</div>
+            <div class="opc">Sem resposta do cliente</div>
+            <div class="opc">Desistiu da compra</div>
+            <div class="opc">Outro</div>
+          </div>
+        </div>
+        <div id="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Orçamento marcado como perdido. O motivo entra no relatório de vendas perdidas.</span></div>
+      </div>
+
+      <div id="legendas" data-layout-allow-overlap data-layout-allow-occlusion></div>
+
+      <!-- Som: a voz do Paulo, a trilha original (a batida entra no Nortiq) e os efeitos -->
+      <audio id="voz" src="assets/voz.wav" data-start="0" data-duration="27.07" data-track-index="9" data-volume="1"></audio>
+      <audio id="trilha" src="assets/trilha.wav" data-start="0" data-duration="29.4" data-track-index="10" data-volume="0.15"></audio>
+      <audio id="sfx-abre" src="assets/sfx/whoosh.mp3" data-start="0" data-duration="0.57" data-track-index="11" data-volume="0.12"></audio>
+      <audio id="sfx-duvida" src="assets/sfx/pop.mp3" data-start="2.24" data-duration="0.72" data-track-index="12" data-volume="0.16"></audio>
+      <audio id="sfx-sai-tag" src="assets/sfx/whoosh.mp3" data-start="2.9" data-duration="0.57" data-track-index="11" data-volume="0.12"></audio>
+      <audio id="sfx-b1" src="assets/sfx/pop.mp3" data-start="3.18" data-duration="0.72" data-track-index="13" data-volume="0.1"></audio>
+      <audio id="sfx-b2" src="assets/sfx/pop.mp3" data-start="3.63" data-duration="0.72" data-track-index="14" data-volume="0.1"></audio>
+      <audio id="sfx-b3" src="assets/sfx/pop.mp3" data-start="4.08" data-duration="0.72" data-track-index="15" data-volume="0.1"></audio>
+      <audio id="sfx-b4" src="assets/sfx/pop.mp3" data-start="4.53" data-duration="0.72" data-track-index="13" data-volume="0.1"></audio>
+      <audio id="sfx-sai-balao" src="assets/sfx/whoosh.mp3" data-start="5.86" data-duration="0.57" data-track-index="11" data-volume="0.12"></audio>
+      <audio id="sfx-alvo" src="assets/sfx/whoosh.mp3" data-start="7.48" data-duration="0.57" data-track-index="12" data-volume="0.12"></audio>
+      <audio id="sfx-d1" src="assets/sfx/click.mp3" data-start="7.79" data-duration="0.36" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="sfx-d2" src="assets/sfx/click.mp3" data-start="7.99" data-duration="0.36" data-track-index="15" data-volume="0.24"></audio>
+      <audio id="sfx-d3" src="assets/sfx/click.mp3" data-start="8.19" data-duration="0.36" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="sfx-wipe-nortiq" src="assets/sfx/whoosh.mp3" data-start="8.6" data-duration="0.57" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="sfx-nortiq" src="assets/sfx/impact-bass-1.mp3" data-start="8.75" data-duration="2.1" data-track-index="16" data-volume="0.14"></audio>
+      <audio id="sfx-ficha" src="assets/sfx/whoosh.mp3" data-start="9.66" data-duration="0.57" data-track-index="12" data-volume="0.12"></audio>
+      <audio id="sfx-toque-1" src="assets/sfx/click.mp3" data-start="10.62" data-duration="0.36" data-track-index="13" data-volume="0.24"></audio>
+      <audio id="sfx-janela" src="assets/sfx/pop.mp3" data-start="10.86" data-duration="0.72" data-track-index="14" data-volume="0.12"></audio>
+      <audio id="sfx-toque-2" src="assets/sfx/click.mp3" data-start="11.78" data-duration="0.36" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="sfx-escolhe" src="assets/sfx/click.mp3" data-start="15.02" data-duration="0.36" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="sfx-toque-3" src="assets/sfx/click.mp3" data-start="15.38" data-duration="0.36" data-track-index="14" data-volume="0.24"></audio>
+      <audio id="sfx-aviso" src="assets/sfx/pop.mp3" data-start="15.6" data-duration="0.72" data-track-index="15" data-volume="0.12"></audio>
+    </div>
+
+    <script>
+      const DUR = 29.4;
+      // Tempos das falas: tudo é marcado pela palavra (window.LEGENDAS, do voz.py), então os dois ganchos funcionam.
+      const cenaDe = (c) => (c.startsWith("gancho") ? "gancho" : c);
+      const CENA = Object.fromEntries(window.CENAS.map((c) => [cenaDe(c.cena), c]));
+      const GANCHO_B = CENA.gancho.cena === "gancho-B";
+      const limpa = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+      function w(cena, palavra, n = 0) {
+        const lista = window.LEGENDAS.filter((x) => cenaDe(x.cena) === cena && limpa(x.w) === limpa(palavra));
+        if (!lista[n]) throw new Error(`palavra não encontrada: ${cena} / ${palavra}`);
+        return lista[n].t;
+      }
+
+      // Legendas: até 3 palavras por cartão; troca na pontuação, na pausa e na troca de cena
+      const palavras = window.LEGENDAS.filter((x) => x.t < DUR);
+      const blocos = [];
+      let atual = null;
+      palavras.forEach((x, i) => {
+        const ant = palavras[i - 1];
+        const chars = atual ? atual.ws.reduce((s, y) => s + y.w.length + 1, 0) : 0;
+        if (!atual || atual.ws.length >= 3 || /[,.?!:…”]$/.test(ant.w) || x.cena !== ant.cena || x.t - ant.f > 0.35 || chars + x.w.length > 17) {
+          atual = { ws: [] };
+          blocos.push(atual);
+        }
+        atual.ws.push(x);
+      });
+      const caixa = document.getElementById("legendas");
+      blocos.forEach((b, i) => {
+        const el = document.createElement("div");
+        el.className = "leg";
+        el.innerHTML = "<div>" + b.ws.map((x) => `<span class="lw">${x.w}</span>`).join("") + "</div>";
+        caixa.appendChild(el);
+        b.el = el;
+        b.ini = b.ws[0].t - 0.06;
+        const prox = blocos[i + 1];
+        const fimFala = b.ws[b.ws.length - 1].f;
+        b.fim = Math.min(DUR, prox ? (prox.ws[0].t - 0.06 - fimFala < 0.6 ? prox.ws[0].t - 0.06 : fimFala + 0.35) : fimFala + 0.35);
+      });
+
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const O = "power3.out";
+
+      // Título: as palavras sobem e o destaque pinta por trás
+      function titulo(id, t0, t1) {
+        tl.set(id, { opacity: 1 }, t0);
+        tl.fromTo(`${id} .w`, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.32, ease: "back.out(1.8)", stagger: 0.05 }, t0);
+        tl.fromTo(id, { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.3, ease: O, immediateRender: false }, t0);
+        tl.fromTo(`${id} .marca > i`, { scaleX: 0 }, { scaleX: 1, duration: 0.32, ease: "power3.inOut" }, t0 + 0.08);
+        if (t1) tl.to(id, { opacity: 0, y: -30, duration: 0.2, ease: "power2.in" }, t1);
+      }
+      document.querySelectorAll(".titulo").forEach((el) => {
+        for (const n of Array.from(el.childNodes)) {
+          if (n.nodeType === 3 && n.textContent.trim()) {
+            const s = document.createElement("span");
+            s.className = "w";
+            s.textContent = n.textContent.trim() + " ";
+            el.replaceChild(s, n);
+          }
+        }
+      });
+      // Desenho em linha: cada traço se desenha do começo ao fim
+      function desenha(sel, t0, dur, stagger) {
+        const els = document.querySelectorAll(sel);
+        els.forEach((p) => {
+          const len = Math.ceil(p.getTotalLength()) + 2;
+          p.style.strokeDasharray = `${len}`;
+          p.style.strokeDashoffset = `${len}`;
+        });
+        tl.to(els, { strokeDashoffset: 0, duration: dur, ease: "power2.inOut", stagger }, t0);
+      }
+      // Toque: o círculo do dedo abre e some
+      const toque = (id, t) => tl.fromTo(id, { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 1.3, duration: 0.45, ease: "power2.out" }, t);
+
+      const g0 = CENA.gancho.ini, p0 = CENA.palpite.ini, ch0 = CENA.chute.ini, n0 = CENA.motivo.ini, r0 = CENA.relatorio.ini;
+
+      // Fundo vivo: o quadriculado anda devagar
+      tl.fromTo("#quadriculado", { x: 0, y: 0 }, { x: 72, y: 144, duration: n0 + 0.6, ease: "none" }, 0);
+      tl.fromTo("#brilho", { x: 0, y: 0 }, { x: 760, y: 620, duration: n0 + 0.6, ease: "sine.inOut" }, 0);
+
+      // ---------- 1. Gancho: a etiqueta de preço se desenha e balança ----------
+      tl.set("#ti-preco", { opacity: 1 }, 0);
+      tl.fromTo("#ti-preco", { scale: 1.12 }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 0);
+      tl.fromTo("#ti-preco .marca > i", { scaleX: 0.25 }, { scaleX: 1, duration: 0.3, ease: O }, 0);
+      tl.to("#ti-preco", { opacity: 0, y: -30, duration: 0.2, ease: "power2.in" }, p0 - 0.1);
+      desenha("#etiqueta .traco path", 0, 0.6, 0.08);
+      tl.fromTo("#etiqueta .fundo-tag", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3);
+      tl.fromTo("#rs", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.45);
+      tl.fromTo("#etiqueta", { rotation: -14, y: -40 }, { rotation: 9, y: 0, duration: 0.6, ease: "sine.inOut" }, 0);
+      tl.to("#etiqueta", { keyframes: [{ rotation: -6, duration: 0.55 }, { rotation: 4, duration: 0.5 }, { rotation: -2.5, duration: 0.45 }, { rotation: 1.2, duration: 0.4 }], ease: "sine.inOut" }, 0.6);
+      // "Foi mesmo por causa do preço?": a dúvida pousa na etiqueta
+      const tFoi = w("gancho", "foi"), tPreco = w("gancho", "preço");
+      tl.fromTo("#rs", { scale: 1 }, { scale: 1.08, duration: 0.16, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tFoi);
+      tl.fromTo("#duvida", { opacity: 0, scale: 0.3, rotation: -30 }, { opacity: 1, scale: 1, rotation: 10, duration: 0.45, ease: "back.out(2.2)" }, tPreco);
+      tl.fromTo("#palco", { scale: 1 }, { scale: 1.05, duration: p0, ease: "none" }, 0);
+
+      // ---------- 2. O palpite: "tá caro", "vou ver em outra loja"... ----------
+      tl.to(["#etiqueta", "#duvida"], { opacity: 0, scale: 0.7, y: -80, duration: 0.3, ease: "power2.in" }, p0 - 0.2);
+      tl.to("#palco", { scale: 1, duration: 0.3, ease: "power2.out" }, p0 - 0.2);
+      ["#b-caro", "#b-loja", "#b-falo", "#b-pensar"].forEach((id, k) => {
+        const t = p0 + 0.05 + k * 0.45;
+        const r = [-4, 3, -2, 4][k];
+        tl.set(id, { opacity: 1 }, t);
+        tl.fromTo(id, { y: -1100, rotation: r * 3 }, { y: 0, rotation: r, duration: 0.55, ease: "bounce.out" }, t);
+      });
+      titulo("#ti-so", w("palpite", "acha"), ch0 - 0.15);
+      tl.fromTo(["#b-caro", "#b-loja", "#b-falo", "#b-pensar"], { x: 0 }, { x: 8, duration: 0.07, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, w("palpite", "preço"));
+
+      // ---------- 3. "Mas se ninguém anota o motivo, é chute." ----------
+      tl.to(["#b-caro", "#b-loja", "#b-falo", "#b-pensar"], { y: 1100, opacity: 0, duration: 0.45, ease: "power3.in", stagger: 0.04 }, ch0 - 0.2);
+      tl.set(["#b-caro", "#b-loja", "#b-falo", "#b-pensar"], { visibility: "hidden" }, ch0 + 0.4);
+      tl.fromTo("#form-motivo", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: O }, ch0);
+      titulo("#ti-anota", w("chute", "ninguém"), w("chute", "é") - 0.15);
+      tl.fromTo("#cursor", { opacity: 1 }, { opacity: 0, duration: 0.01, repeat: 5, yoyo: true, repeatDelay: 0.24, immediateRender: false }, ch0 + 0.3);
+      tl.fromTo("#form-motivo", { rotation: 0 }, { rotation: -2, duration: 0.12, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, w("chute", "motivo"));
+      // "é chute": o alvo aparece e os dardos erram o centro
+      const tE = w("chute", "é");
+      tl.to("#form-motivo", { opacity: 0, y: -100, scale: 0.9, duration: 0.3, ease: "power2.in" }, tE - 0.2);
+      titulo("#ti-chute", tE, n0 - 0.15);
+      desenha("#alvo .traco path", tE - 0.1, 0.4, 0.05);
+      tl.fromTo("#miolo", { scale: 0, svgOrigin: "250 250" }, { scale: 1, svgOrigin: "250 250", duration: 0.25, ease: "back.out(2)" }, tE + 0.15);
+      [["#dardo-1", 0.15, -18], ["#dardo-2", 0.35, 14], ["#dardo-3", 0.55, -8]].forEach(([id, d, r]) => {
+        tl.fromTo(id, { opacity: 0, x: 700, y: 260, rotation: r - 10 }, { opacity: 1, x: 0, y: 0, rotation: r, duration: 0.2, ease: "power2.in" }, tE + d);
+        tl.fromTo(id, { rotation: r }, { rotation: r + 4, duration: 0.06, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, tE + d + 0.2);
+      });
+      tl.fromTo("#alvo", { scale: 1 }, { scale: 1.04, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tE + 0.35);
+
+      // ---------- 4. Na Nortiq: o fundo clareia (a batida entra) e o orçamento perdido ganha o motivo ----------
+      tl.to(["#alvo", ".dardo"], { opacity: 0, scale: 0.8, duration: 0.3, ease: "power2.in" }, n0 - 0.25);
+      tl.fromTo("#fundo-claro", { clipPath: "circle(0px at 540px 928px)" }, { clipPath: "circle(1250px at 540px 928px)", duration: 0.55, ease: "power3.inOut" }, n0 - 0.12);
+      tl.set("#fundo-escuro", { visibility: "hidden" }, n0 + 0.5);
+      tl.fromTo("#m1", { x: 0, y: 0 }, { x: -120, y: 140, duration: 8, ease: "sine.inOut" }, n0);
+      tl.fromTo("#m2", { x: 0, y: 0 }, { x: 140, y: -100, duration: 8, ease: "sine.inOut" }, n0);
+      tl.fromTo("#selo-meio", { opacity: 0, scale: 0.4, rotation: -12 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.8)" }, n0 + 0.05);
+      const tQuando = w("motivo", "quando"), tFecha = w("motivo", "fecha");
+      tl.to("#selo-meio", { opacity: 0, scale: 0.5, y: -200, duration: 0.35, ease: "power2.in" }, tQuando - 0.3);
+      // "quando a venda não fecha": a ficha do orçamento sobe e o botão é tocado
+      tl.fromTo("#ficha-orc", { opacity: 0, y: 260 }, { opacity: 1, y: 0, duration: 0.5, ease: O }, tQuando - 0.15);
+      titulo("#ti-fechou", w("motivo", "não"), w("motivo", "anota") - 0.2);
+      toque("#toque-1", tFecha);
+      tl.fromTo("#bt-perdido", { scale: 1 }, { scale: 0.94, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, tFecha);
+      // "você anota o porquê": abre a janela; o motivo é obrigatório
+      const tVoce = w("motivo", "você");
+      tl.to("#ficha-orc", { opacity: 0, scale: 0.94, duration: 0.22, ease: "power2.in" }, tVoce - 0.2);
+      tl.fromTo("#janela", { opacity: 0, y: 80, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.4)" }, tVoce - 0.05);
+      titulo("#ti-motivo", w("motivo", "anota"), r0 - 0.15);
+      const tAbre = w("motivo", "porquê") - 0.25;
+      toque("#toque-2", tAbre);
+      tl.fromTo("#lista", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.25, ease: O }, tAbre + 0.08);
+      tl.to("#janela .baixo", { opacity: 0, duration: 0.15 }, tAbre + 0.08);
+      // o marcador corre pela lista conforme a fala: "achou caro", "foi pra outra loja", "seja lá o que for"
+      const ALT = 60;
+      tl.set("#marcador", { y: 0, opacity: 0 }, tAbre);
+      tl.to("#marcador", { opacity: 1, duration: 0.15 }, w("motivo", "achou") - 0.1);
+      tl.to("#marcador", { y: 3 * ALT, duration: 0.3, ease: "power2.inOut" }, w("motivo", "foi") - 0.1);
+      tl.to("#marcador", { keyframes: [{ y: 6 * ALT, duration: 0.18 }, { y: 7 * ALT, duration: 0.14 }, { y: 8 * ALT, duration: 0.14 }, { y: 9 * ALT, duration: 0.14 }, { y: 3 * ALT, duration: 0.3, delay: 0.06 }], ease: "power1.inOut" }, w("motivo", "seja") - 0.05);
+      const tEscolhe = w("motivo", "for") - 0.05;
+      tl.to("#lista", { opacity: 0, y: -10, duration: 0.18, ease: "power2.in" }, tEscolhe + 0.05);
+      tl.set("#lista", { visibility: "hidden" }, tEscolhe + 0.25);
+      tl.to("#janela .baixo", { opacity: 1, duration: 0.15 }, tEscolhe + 0.1);
+      tl.set("#sel-texto", { textContent: "Comparando com outra loja", className: "escolhido" }, tEscolhe + 0.1);
+      tl.fromTo("#sel", { boxShadow: "inset 0 0 0 2px #c9d2dd" }, { boxShadow: "inset 0 0 0 3px #38689b", duration: 0.15 }, tEscolhe + 0.1);
+      toque("#toque-3", tEscolhe + 0.38);
+      tl.fromTo("#bt-confirma", { scale: 1 }, { scale: 0.94, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, tEscolhe + 0.38);
+      tl.to("#janela", { opacity: 0, y: 40, scale: 0.96, duration: 0.22, ease: "power2.in" }, tEscolhe + 0.55);
+      tl.set("#janela", { visibility: "hidden" }, tEscolhe + 0.78);
+      tl.to("#ficha-orc", { opacity: 1, scale: 1, duration: 0.3, ease: O }, tEscolhe + 0.6);
+      // o orçamento fica como perdido, com o aviso do sistema
+      tl.to("#etapa-neg", { opacity: 0, duration: 0.15 }, tEscolhe + 0.62);
+      tl.fromTo("#etapa-perd", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, tEscolhe + 0.62);
+      tl.to(".etapas i", { backgroundColor: "#e3e6eb", duration: 0.25 }, tEscolhe + 0.62);
+      tl.set("#etapa-dias", { textContent: "Orçamento encerrado sem venda" }, tEscolhe + 0.62);
+      tl.set("#acoes", { display: "none" }, tEscolhe + 0.6);
+      tl.set("#bloco-motivo", { display: "block" }, tEscolhe + 0.6);
+      tl.fromTo("#bloco-motivo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: O, immediateRender: false }, tEscolhe + 0.7);
+      tl.fromTo("#aviso", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(1.6)" }, tEscolhe + 0.7);
+      tl.fromTo("#palco", { scale: 1 }, { scale: 1.03, duration: r0 - n0, ease: "none", immediateRender: false }, n0);
+
+      // Legendas: o cartão entra, a palavra falada acende e volta
+      blocos.forEach((b) => {
+        tl.fromTo(b.el, { opacity: 0, scale: 0.86, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, Math.max(0, b.ini));
+        tl.set(b.el, { opacity: 0 }, b.fim);
+        b.ws.forEach((x, k) => {
+          const sp = b.el.querySelectorAll(".lw")[k];
+          tl.set(sp, { backgroundColor: "#38689b", color: "#ffffff" }, x.t);
+          tl.set(sp, { backgroundColor: "rgba(56,104,155,0)", color: "#0e2a47" }, Math.min(x.f, b.fim));
+        });
+      });
+
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
