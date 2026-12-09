@@ -15,6 +15,7 @@ Este é o estilo aprovado em 03/10/2026 para os vídeos de apresentação do Nor
 | `portfolio-salure-curto-9x16/` | A versão curta desse vídeo (13,3 s), para Reels curto e destaques. |
 | `captura/` | Gravador de sites quadro a quadro (computador e celular), para os vídeos de portfólio. |
 | `natal-salure-9x16/` | Vídeo do tema de Natal no site da Salure (22,8 s): o site decorado na janela, as cortesias da Nortiq (datas especiais por 6 meses a partir da compra, domínio e hospedagem no 1º ano) e o WhatsApp. A gravação sai do `gravar.cjs`. |
+| `reels-vitrine-9x16/` | Reels do roteiro 2 ("vitrine", 36,8 s) com a voz do Paulo: o problema (status e Instagram) em fundo azul, o site da Salure num celular desenhado, o botão do WhatsApp, o Natal, a madrugada e a chamada "comenta VITRINE". `voz.py` corta a gravação e gera as legendas; `gravar.cjs` grava o site; a trilha sai do `trilha/trilha_reels.py`. A conversa do WhatsApp mostra a mensagem que o botão do site manda de verdade, e o preço do site não aparece. |
 
 ## Identidade (não mudar)
 

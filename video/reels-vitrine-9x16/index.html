@@ -140,12 +140,93 @@
       .leg { position: absolute; left: 40px; right: 40px; top: 1506px; display: flex; justify-content: center; opacity: 0; }
       .leg > div { display: flex; gap: 4px; padding: 10px 14px; border-radius: 24px; background: #ffffff; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 16px 36px rgba(4,14,26,0.25); font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.12; letter-spacing: -0.015em; color: #0e2a47; white-space: nowrap; }
       .leg .lw { padding: 2px 12px 6px; border-radius: 14px; }
+
+      /* ---------- Parte 2 ---------- */
+      .t video { position: absolute; left: 0; top: 0; width: 472px; height: 1032px; object-fit: cover; display: block; }
+
+      /* O botão do WhatsApp: o anel no botão redondo do canto e no "Agendar" do topo (posições tiradas da gravação) */
+      .destaque { position: absolute; z-index: 3; border: 6px solid #ffffff; box-shadow: 0 0 0 5px #1f9d55, 0 0 34px rgba(31,157,85,0.75); opacity: 0; }
+      #anel-flut { left: 667px; top: 1355px; width: 100px; height: 100px; border-radius: 50%; }
+      #anel-agendar { left: 573px; top: 439px; width: 133px; height: 75px; border-radius: 40px; }
+
+      /* Tela 5: a conversa no WhatsApp; o botão do site abre com a mensagem padrão da Salure */
+      #t-wa { z-index: 5; visibility: hidden; background-color: #efe7de; background-image: radial-gradient(rgba(120,100,80,0.09) 2px, rgba(120,100,80,0) 2.5px); background-size: 30px 30px; }
+      .wa-cab { position: absolute; left: 0; right: 0; top: 0; height: 150px; padding: 70px 20px 0; display: flex; align-items: center; gap: 14px; background: #ffffff; border-bottom: 1px solid #e6e2dc; }
+      .wa-cab > svg { width: 30px; height: 30px; color: #0a1826; flex: none; }
+      .wa-cab .av { width: 58px; height: 58px; background: linear-gradient(145deg, #d8b884, #a8803f); color: #ffffff; font-size: 22px; }
+      .wa-cab b { display: block; font-size: 23px; font-weight: 600; color: #0a1826; white-space: nowrap; }
+      .wa-cab small { font-size: 18px; color: #5b6370; }
+      .wa-cab .fone { margin-left: auto; width: 30px; height: 30px; color: #0a1826; flex: none; }
+      .wa-dia { position: absolute; left: 50%; top: 180px; width: 90px; margin-left: -45px; padding: 6px 0; text-align: center; border-radius: 10px; background: #ffffff; font-size: 18px; color: #4b5563; font-weight: 500; box-shadow: 0 1px 1px rgba(0,0,0,0.06); }
+      #wa-msg { position: absolute; right: 18px; bottom: 128px; width: 360px; padding: 14px 18px 10px; border-radius: 22px 6px 22px 22px; background: #d9fdd3; font-size: 27px; line-height: 1.35; color: #0a1826; box-shadow: 0 1px 1px rgba(0,0,0,0.08); transform-origin: 100% 100%; opacity: 0; }
+      #wa-msg .meta { display: flex; justify-content: flex-end; align-items: center; gap: 6px; font-size: 16px; color: #5b6370; margin-top: 4px; }
+      #wa-msg .meta svg { width: 26px; height: 16px; }
+      .wa-barra { position: absolute; left: 14px; right: 14px; bottom: 30px; display: flex; gap: 10px; align-items: center; }
+      .wa-campo { flex: 1; min-width: 0; height: 68px; border-radius: 999px; background: #ffffff; position: relative; overflow: hidden; }
+      .wa-campo span { position: absolute; left: 24px; right: 20px; top: 20px; font-size: 22px; line-height: 28px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      #wa-texto { color: #0a1826; }
+      #wa-vazio { color: #5b6370; opacity: 0; }
+      .wa-enviar { position: relative; width: 68px; height: 68px; border-radius: 50%; background: #1f9d55; display: flex; align-items: center; justify-content: center; flex: none; }
+      .wa-enviar svg { width: 30px; height: 30px; color: #ffffff; }
+      #wa-toque { position: absolute; left: -16px; top: -16px; width: 100px; height: 100px; border-radius: 50%; background: rgba(255,255,255,0.55); opacity: 0; }
+
+      /* Tela 6: o mesmo site com a decoração de Natal (outra gravação, ?natal=1) */
+      #t-natal { z-index: 6; visibility: hidden; background: #1c0e12; }
+      .estrela { position: absolute; z-index: 3; opacity: 0; color: #c9a063; }
+      #varredura { position: absolute; top: 0; left: -472px; width: 472px; height: 1032px; z-index: 7; background: linear-gradient(105deg, rgba(255,255,255,0) 20%, rgba(255,246,222,0.55) 50%, rgba(255,255,255,0) 80%); opacity: 0; }
+      .estrela svg { width: 100%; height: 100%; display: block; }
+
+      /* Madrugada: céu de noite, lua, o brilho da tela e a hora */
+      #fundo-noite { background: linear-gradient(180deg, #061325 0%, #0b2039 55%, #13304f 100%); opacity: 0; }
+      .ponto { position: absolute; border-radius: 50%; background: #ffffff; }
+      #lua { position: absolute; left: 842px; top: 432px; width: 116px; height: 116px; border-radius: 50%; box-shadow: inset -30px 12px 0 0 #f4e7c3; opacity: 0; }
+      #halo { position: absolute; left: 40px; top: 450px; width: 1000px; height: 1000px; border-radius: 50%; background: radial-gradient(circle, rgba(244,231,195,0.26), rgba(244,231,195,0) 62%); opacity: 0; z-index: 1; }
+      #madrugada { left: 708px; top: 690px; width: 330px; padding: 24px 28px; display: flex; flex-direction: column; align-items: center; gap: 8px; transform: rotate(4deg); }
+      #madrugada svg { width: 84px; height: 84px; }
+      #madrugada b { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 72px; color: #0e2a47; line-height: 1; font-variant-numeric: tabular-nums; }
+      #madrugada small { font-size: 24px; font-weight: 600; color: #4b5563; }
+
+      /* Chamada: o comentário "VITRINE" */
+      .coment { position: absolute; left: 90px; width: 860px; z-index: 6; display: flex; align-items: center; gap: 22px; padding: 26px 28px; background: #ffffff; border-radius: 34px; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 26px 50px rgba(4,14,26,0.35); opacity: 0; }
+      .coment .av { width: 84px; height: 84px; background: linear-gradient(145deg, #8faac8, #38689b); }
+      .coment .av svg { width: 46px; height: 46px; color: #ffffff; }
+      #comp { top: 1268px; }
+      #comp .campo { flex: 1; min-width: 0; height: 92px; border-radius: 999px; background: #f1f3f6; display: flex; align-items: center; padding: 0 30px; position: relative; overflow: hidden; }
+      #comp-vazio { position: absolute; left: 30px; top: 27px; font-size: 32px; line-height: 38px; color: #5b6370; }
+      #comp-texto { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 50px; line-height: 1; color: #0e2a47; letter-spacing: 0.02em; }
+      #comp-cursor { width: 4px; height: 52px; background: #38689b; margin-left: 4px; opacity: 0; }
+      #comp .publicar { position: relative; font-size: 32px; font-weight: 600; color: #38689b; opacity: 0.35; }
+      #comp-toque { position: absolute; left: 50%; top: 50%; width: 130px; height: 130px; margin: -65px 0 0 -65px; border-radius: 50%; background: rgba(56,104,155,0.25); opacity: 0; }
+      #postado { top: 1086px; }
+      #postado .txt small { display: block; font-size: 26px; font-weight: 600; color: #0e2a47; }
+      #postado .txt small span { font-weight: 400; color: #5b6370; }
+      #postado .txt b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 56px; font-weight: 700; color: #0e2a47; line-height: 1.05; margin-top: 4px; }
+      #postado .coracao { margin-left: auto; width: 40px; height: 40px; color: #5b6370; flex: none; }
+
+      /* Encerramento (painel azul Nortiq): comenta VITRINE ou chama no WhatsApp */
+      #painel-fim { position: absolute; inset: 0; overflow: hidden; z-index: 20; }
+      #painel-fim .azul { position: absolute; inset: 0; background: radial-gradient(1100px 1300px at 75% 15%, #1c4770, #0e2a47 55%, #071b2e); }
+      #brilho-fim { position: absolute; width: 1500px; height: 1500px; left: -900px; top: -300px; border-radius: 50%; background: radial-gradient(circle, rgba(143,170,200,0.22), rgba(143,170,200,0) 65%); }
+      .fim-centro { position: absolute; left: 60px; right: 60px; top: 250px; height: 1350px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+      .fim-marca { display: flex; align-items: center; gap: 30px; }
+      .selo { width: 168px; height: 168px; border-radius: 40px; background: #1c4770; box-shadow: 0 0 0 2px rgba(220,228,238,0.25), 0 30px 60px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; }
+      .selo img { width: 126px; height: 126px; display: block; }
+      .nome { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -0.04em; color: #ffffff; line-height: 1; }
+      .fim-frase { font-size: 64px; line-height: 1.18; color: #ffffff; font-weight: 500; text-align: center; letter-spacing: -0.01em; text-wrap: balance; max-width: 860px; }
+      .fim-chamada { display: flex; flex-direction: column; align-items: center; gap: 22px; margin-top: 6px; }
+      .fim-pilula { padding: 20px 26px 20px 40px; border-radius: 999px; background: #ffffff; color: #0e2a47; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 56px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 18px; }
+      .fim-pilula svg { width: 54px; height: 54px; color: #0e2a47; flex: none; }
+      .fim-pilula .vv { padding: 4px 18px 8px; border-radius: 16px; background: #157347; color: #ffffff; }
+      .fim-ou { font-size: 28px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #8faac8; }
+      .fim-zap { display: flex; align-items: center; gap: 16px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 52px; color: #ffffff; }
+      .fim-zap svg { width: 54px; height: 54px; flex: none; }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="20.05" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="36.8" data-width="1080" data-height="1920">
       <div id="fundo-escuro" class="fundo" data-layout-allow-overflow><div id="brilho"></div></div>
       <div id="fundo-claro" class="fundo" data-layout-allow-overflow><div class="m1" id="m1"></div><div class="m2" id="m2"></div></div>
+      <div id="fundo-noite" class="fundo" data-layout-allow-overflow><div id="ceu"></div><div id="lua"></div></div>
 
       <!-- Títulos -->
       <div data-layout-allow-overlap class="titulo" id="ti-status">Só no <span class="marca verde"><i></i><span class="w">status?</span></span></div>
@@ -155,9 +236,19 @@
       <div data-layout-allow-overlap class="titulo navy" id="ti-site">Esse é o <span class="marca azul"><i></i><span class="w">site</span></span></div>
       <div data-layout-allow-overlap class="titulo navy" id="ti-lugar">Tudo num <span class="marca azul"><i></i><span class="w">lugar só</span></span></div>
       <div data-layout-allow-overlap class="titulo navy" id="ti-decidida">Já chega <span class="marca verde"><i></i><span class="w">decidida</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-botao">Botão do <span class="marca verde"><i></i><span class="w">WhatsApp</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-falando">Falando com <span class="marca verde"><i></i><span class="w">você</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-natal">No clima do <span class="marca verde"><i></i><span class="w">Natal</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-vitrine">Vitrine <span class="marca azul"><i></i><span class="w">24 horas</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-assim">Quer uma <span class="marca azul"><i></i><span class="w">assim?</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-comenta">Comenta <span class="marca verde"><i></i><span class="w">VITRINE</span></span></div>
 
       <div id="palco">
+        <div id="halo"></div>
         <div id="anel"></div>
+        <div class="destaque" id="anel-flut"></div>
+        <div class="destaque" id="anel-agendar"></div>
+        <div id="estrelas"></div>
 
         <!-- Trabalhos e serviços saem do celular (cena do site) -->
         <div class="rotulo" id="ro-trab" style="left:48px;top:500px">Seus trabalhos</div>
@@ -182,7 +273,27 @@
             <!-- 4. O site da Salure: página inicial e trabalhos; depois o Monte sua unha (a gravação tem o próprio tempo) -->
             <div class="t" id="t-site" data-layout-allow-overlap data-layout-allow-overflow data-layout-allow-occlusion>
               <video id="v-inicio" src="assets/site-celular.mp4" data-start="12.15" data-duration="4.96" data-media-start="1.39" data-track-index="3" muted playsinline></video>
-              <video id="v-monte" src="assets/site-celular.mp4" data-start="17.11" data-duration="2.94" data-media-start="9.55" data-track-index="4" muted playsinline></video>
+              <video id="v-monte" src="assets/site-celular.mp4" data-start="17.11" data-duration="6.49" data-media-start="9.55" data-track-index="4" muted playsinline></video>
+              <video id="v-hero" src="assets/site-celular.mp4" data-start="24.9" data-duration="1.35" data-media-start="1.6" data-track-index="5" muted playsinline></video>
+              <video id="v-noite" src="assets/site-celular.mp4" data-start="28.35" data-duration="3.0" data-media-start="2.9" data-track-index="8" muted playsinline></video>
+            </div>
+
+            <!-- 6. O site com a decoração de Natal (e de novo na chamada final) -->
+            <div class="t" id="t-natal" data-layout-allow-overlap data-layout-allow-overflow data-layout-allow-occlusion>
+              <video id="v-natal" src="assets/site-natal-celular.mp4" data-start="25.7" data-duration="2.85" data-media-start="1.5" data-track-index="6" muted playsinline></video>
+              <video id="v-cta" src="assets/site-natal-celular.mp4" data-start="31.15" data-duration="3.42" data-media-start="2.55" data-track-index="7" muted playsinline></video>
+            </div>
+
+            <div id="varredura"></div>
+
+            <!-- 5. O WhatsApp abre com a mensagem padrão do botão do site -->
+            <div class="t" id="t-wa" data-layout-allow-overlap data-layout-allow-overflow data-layout-allow-occlusion>
+              <div class="wa-cab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span class="av">S</span><div><b>Salure Nails Design</b><small>online</small></div>
+                <svg class="fone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div>
+              <div class="wa-dia">Hoje</div>
+              <div id="wa-msg" data-layout-allow-overlap><div>Olá! Quero agendar um horário na Salure Nails Design.</div><div class="meta">14:32 <svg id="wa-lido" viewBox="0 0 26 16" fill="none" stroke="#8a94a3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 8.5l3.6 3.6L13 3.5"/><path d="M9.6 12.1l0.4 0.4L18 3.5"/></svg></div></div>
+              <div class="wa-barra"><div class="wa-campo"><span id="wa-texto">Olá! Quero agendar um horário na Salure Nails Design.</span><span id="wa-vazio">Mensagem</span></div>
+                <div class="wa-enviar"><span id="wa-toque"></span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2Z"/></svg></div></div>
             </div>
 
             <!-- 3. Direct -->
@@ -250,13 +361,39 @@
             <circle cx="60" cy="60" r="6" fill="#0e2a47"/></svg>
           <b id="relogio-hora">14:02</b><small>e nada de resposta</small>
         </div>
+        <div class="cartao" id="madrugada">
+          <svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#0e2a47"/><path d="M50 20a24 24 0 1 0 14 38A20 20 0 0 1 50 20Z" fill="#f4e7c3"/><circle cx="24" cy="26" r="2" fill="#ffffff"/><circle cx="62" cy="64" r="1.6" fill="#ffffff"/></svg>
+          <b>02:47</b><small>e o seu site no ar</small>
+        </div>
       </div>
+
+      <!-- Chamada: o comentário VITRINE -->
+      <div class="coment" id="postado" data-layout-allow-overlap><span class="av"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0Z"/></svg></span><div class="txt"><small>você <span>· agora</span></small><b>VITRINE</b></div>
+        <svg class="coracao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-9.3-9.2C1.4 7.5 3.6 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.2 0 5.4 3 4.1 6.3C19.5 15.4 12 20 12 20Z"/></svg></div>
+      <div class="coment" id="comp" data-layout-allow-overlap><span class="av"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0Z"/></svg></span>
+        <div class="campo"><span id="comp-vazio">Adicione um comentário…</span><span id="comp-texto"></span><span id="comp-cursor"></span></div>
+        <span class="publicar"><span id="comp-toque"></span>Publicar</span></div>
 
       <div id="legendas" data-layout-allow-overlap data-layout-allow-occlusion></div>
 
+      <!-- Encerramento: o painel azul sobe -->
+      <div id="painel-fim" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
+        <div class="azul"></div>
+        <div id="brilho-fim"></div>
+        <div class="fim-centro" id="m-fim">
+          <div class="fim-marca"><div class="selo" id="selo-fim"><img src="assets/logo.png" alt="" /></div><div class="nome" id="nome-fim">Nortiq</div></div>
+          <div class="fim-frase" id="frase-fim">Seu negócio também pode ter um site assim.</div>
+          <div class="fim-chamada">
+            <div class="fim-pilula" id="pilula-fim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12Z"/></svg>Comenta <span class="vv">VITRINE</span></div>
+            <div class="fim-ou" id="ou-fim">ou chame no WhatsApp</div>
+            <div class="fim-zap" id="zap-fim"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#1f9d55" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2c1.9 1 4.1 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Z"/><path fill="#ffffff" d="M12 9.6c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.3 6.7 5.8 3.3 1.3 4 1 4.7 1 .7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5l-2.7-1.3c-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.3 1.5-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7L12 9.6Z"/></svg>(11) 93472-7720</div>
+          </div>
+        </div>
+      </div>
+
       <!-- Som: a voz do Paulo, a trilha original (a batida entra no site) e os efeitos -->
-      <audio id="voz" src="assets/voz.wav" data-start="0" data-duration="20.05" data-track-index="9" data-volume="1"></audio>
-      <audio id="trilha" src="assets/trilha.wav" data-start="0" data-duration="20.05" data-track-index="10" data-volume="0.15"></audio>
+      <audio id="voz" src="assets/voz.wav" data-start="0" data-duration="34.28" data-track-index="9" data-volume="1"></audio>
+      <audio id="trilha" src="assets/trilha.wav" data-start="0" data-duration="36.8" data-track-index="10" data-volume="0.15"></audio>
       <audio id="sfx-abre" src="assets/sfx/whoosh.mp3" data-start="0" data-duration="0.57" data-track-index="11" data-volume="0.12"></audio>
       <audio id="sfx-visto" src="assets/sfx/whoosh.mp3" data-start="2.93" data-duration="0.57" data-track-index="12" data-volume="0.09"></audio>
       <audio id="sfx-novos" src="assets/sfx/pop.mp3" data-start="4.3" data-duration="0.72" data-track-index="13" data-volume="0.14"></audio>
@@ -276,10 +413,29 @@
       <audio id="sfx-e1" src="assets/sfx/click.mp3" data-start="17.61" data-duration="0.36" data-track-index="14" data-volume="0.16"></audio>
       <audio id="sfx-e2" src="assets/sfx/click.mp3" data-start="18.61" data-duration="0.36" data-track-index="15" data-volume="0.16"></audio>
       <audio id="sfx-e3" src="assets/sfx/click.mp3" data-start="19.51" data-duration="0.36" data-track-index="12" data-volume="0.16"></audio>
+      <audio id="sfx-sai-escolha" src="assets/sfx/whoosh.mp3" data-start="20.2" data-duration="0.57" data-track-index="17" data-volume="0.1"></audio>
+      <audio id="sfx-anel-1" src="assets/sfx/pop.mp3" data-start="21.0" data-duration="0.72" data-track-index="18" data-volume="0.12"></audio>
+      <audio id="sfx-anel-2" src="assets/sfx/pop.mp3" data-start="21.62" data-duration="0.72" data-track-index="19" data-volume="0.12"></audio>
+      <audio id="sfx-toque" src="assets/sfx/click.mp3" data-start="22.82" data-duration="0.36" data-track-index="20" data-volume="0.22"></audio>
+      <audio id="sfx-abre-wa" src="assets/sfx/whoosh.mp3" data-start="23.02" data-duration="0.57" data-track-index="21" data-volume="0.14"></audio>
+      <audio id="sfx-envia" src="assets/sfx/click.mp3" data-start="23.54" data-duration="0.36" data-track-index="22" data-volume="0.16"></audio>
+      <audio id="sfx-enviada" src="assets/sfx/pop.mp3" data-start="23.66" data-duration="0.72" data-track-index="23" data-volume="0.12"></audio>
+      <audio id="sfx-sai-wa" src="assets/sfx/whoosh.mp3" data-start="24.93" data-duration="0.57" data-track-index="24" data-volume="0.12"></audio>
+      <audio id="sfx-natal" src="assets/sfx/sparkle.mp3" data-start="25.68" data-duration="1.6" data-track-index="25" data-volume="0.18"></audio>
+      <audio id="sfx-noite" src="assets/sfx/whoosh.mp3" data-start="28.3" data-duration="0.57" data-track-index="26" data-volume="0.16"></audio>
+      <audio id="sfx-madrugada" src="assets/sfx/pop.mp3" data-start="30.0" data-duration="0.72" data-track-index="27" data-volume="0.12"></audio>
+      <audio id="sfx-volta" src="assets/sfx/whoosh.mp3" data-start="31.05" data-duration="0.57" data-track-index="28" data-volume="0.15"></audio>
+      <audio id="sfx-comenta" src="assets/sfx/pop.mp3" data-start="32.05" data-duration="0.72" data-track-index="29" data-volume="0.12"></audio>
+      <audio id="sfx-tecla-1" src="assets/sfx/click.mp3" data-start="32.78" data-duration="0.36" data-track-index="30" data-volume="0.08"></audio>
+      <audio id="sfx-tecla-2" src="assets/sfx/click.mp3" data-start="32.92" data-duration="0.36" data-track-index="31" data-volume="0.08"></audio>
+      <audio id="sfx-publica" src="assets/sfx/click.mp3" data-start="33.18" data-duration="0.36" data-track-index="32" data-volume="0.18"></audio>
+      <audio id="sfx-publicado" src="assets/sfx/pop.mp3" data-start="33.3" data-duration="0.72" data-track-index="33" data-volume="0.12"></audio>
+      <audio id="sfx-painel" src="assets/sfx/whoosh.mp3" data-start="34.2" data-duration="0.57" data-track-index="34" data-volume="0.18"></audio>
+      <audio id="sfx-fim" src="assets/sfx/chime.mp3" data-start="34.55" data-duration="1.9" data-track-index="35" data-volume="0.3"></audio>
     </div>
 
     <script>
-      const DUR = 20.05;
+      const DUR = 36.8;
 
       // Grade do perfil: unhas desenhadas (estúdio fictício), cada quadro com uma cor
       const CORES = [["#fde2e7", "#e0607e"], ["#efe6ff", "#9a7bd6"], ["#fff1dc", "#d99a4e"], ["#e3f1ea", "#3f9a73"], ["#fbe3ea", "#b9577c"], ["#e6eef8", "#38689b"], ["#fff0f3", "#f08aa0"], ["#f3e9e2", "#a5673f"], ["#eee8f8", "#7a5cc0"], ["#fde7e2", "#d9534f"], ["#e8f3f6", "#4c9bb0"], ["#fbf0e0", "#c9a063"]];
@@ -423,6 +579,119 @@
       [["#es-1", 17.66], ["#es-2", 18.66], ["#es-3", 19.56]].forEach(([id, t]) => {
         tl.fromTo(id, { opacity: 0, x: -200, scale: 0.5 }, { opacity: 1, x: 0, scale: 1, duration: 0.42, ease: "back.out(1.6)" }, t);
       });
+
+      // ---------- 4. O botão do WhatsApp (20,10 a 24,92 s) ----------
+      tl.to("#ti-decidida", { opacity: 0, y: -30, duration: 0.2, ease: "power2.in" }, 20.3);
+      tl.to(["#ro-escolha", "#es-1", "#es-2", "#es-3"], { x: 220, opacity: 0, duration: 0.35, ease: "power3.in", stagger: 0.04 }, 20.2);
+      tl.to("#palco", { x: 0, duration: 0.5, ease: "power3.inOut" }, 20.3);
+      titulo("#ti-botao", 20.52, 22.72);
+      // "botão do WhatsApp": o botão redondo do canto; "em todo canto": o "Agendar" do topo também
+      tl.fromTo("#anel-flut", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 21.0);
+      tl.fromTo("#anel-flut", { scale: 1 }, { scale: 1.12, duration: 0.28, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 21.4);
+      tl.fromTo("#anel-agendar", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 21.62);
+      tl.to("#anel-agendar", { opacity: 0, duration: 0.3 }, 22.55);
+      // "Gostou?": a câmera chega perto do botão; "Clicou": o toque da gravação cai em 22,86 s
+      tl.to("#palco", { scale: 1.06, y: -30, duration: 0.6, ease: "power2.inOut" }, 22.15);
+      tl.to("#anel-flut", { scale: 1.9, opacity: 0, duration: 0.45, ease: "power2.out" }, 22.86);
+      tl.fromTo("#celular", { scale: 1 }, { scale: 0.985, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 22.86);
+      // "e já está falando com você": o WhatsApp abre com a mensagem do botão e ela envia
+      tl.set("#t-wa", { visibility: "visible" }, 23.02);
+      tl.fromTo("#t-wa", { yPercent: 100 }, { yPercent: 0, duration: 0.42, ease: "power3.inOut" }, 23.04);
+      tl.to("#palco", { scale: 1, y: 0, duration: 0.55, ease: "power3.inOut" }, 23.04);
+      tl.fromTo("#wa-toque", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 1.5, duration: 0.45, ease: "power2.out" }, 23.54);
+      tl.to("#wa-texto", { opacity: 0, duration: 0.08 }, 23.6);
+      tl.fromTo("#wa-vazio", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 23.66);
+      tl.fromTo("#wa-msg", { opacity: 0, y: 70, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 23.66);
+      tl.set("#wa-lido", { attr: { stroke: "#53bdeb" } }, 24.3);
+      titulo("#ti-falando", 23.68, 25.12);
+
+      // ---------- 5. Natal (25,18 a 28,20 s): o site entra no clima ----------
+      tl.fromTo("#t-wa", { xPercent: 0 }, { xPercent: -100, duration: 0.4, ease: "power3.inOut", immediateRender: false }, 24.95);
+      tl.set("#t-wa", { visibility: "hidden" }, 25.4);
+      titulo("#ti-natal", 25.5, 28.25);
+      tl.set("#t-natal", { visibility: "visible" }, 25.72);
+      tl.fromTo("#t-natal", { clipPath: "circle(0px at 236px 420px)" }, { clipPath: "circle(1200px at 236px 420px)", duration: 0.55, ease: "power2.in" }, 25.74);
+      tl.fromTo("#celular", { scale: 1 }, { scale: 1.04, duration: 0.22, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 26.1);
+      // um brilho dourado passa pela tela quando a decoração aparece
+      tl.fromTo("#varredura", { x: 0, opacity: 1 }, { x: 944, opacity: 1, duration: 0.7, ease: "power2.inOut" }, 25.9);
+      tl.set("#varredura", { opacity: 0 }, 26.62);
+      tl.fromTo("#palco", { scale: 1 }, { scale: 1.035, duration: 2.7, ease: "none", immediateRender: false }, 25.55);
+      const ESTRELAS = [[240, 560, 64], [846, 640, 54], [196, 960, 48], [884, 1010, 66], [250, 1330, 56], [836, 1296, 46], [548, 392, 40], [930, 830, 36]];
+      const caixaEstrelas = document.getElementById("estrelas");
+      ESTRELAS.forEach(([x, y, s], i) => {
+        const el = document.createElement("div");
+        el.className = "estrela";
+        el.style.cssText = `left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px`;
+        el.innerHTML = '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6Z"/></svg>';
+        caixaEstrelas.appendChild(el);
+        tl.fromTo(el, { opacity: 0, scale: 0, rotation: -70 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.2)" }, 25.82 + i * 0.07);
+        tl.fromTo(el, { scale: 1 }, { scale: 0.7, duration: 0.42, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 26.45 + i * 0.06);
+        tl.to(el, { opacity: 0, scale: 0, duration: 0.25, ease: "power2.in" }, 28.15 + i * 0.02);
+      });
+
+      // ---------- 6. A vitrine de madrugada (28,50 a 31,02 s) ----------
+      tl.fromTo("#fundo-noite", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power1.inOut" }, 28.3);
+      tl.set("#fundo-claro", { visibility: "hidden" }, 29.0);
+      tl.to("#palco", { scale: 1, duration: 0.5, ease: "power3.inOut" }, 28.3);
+      tl.fromTo("#t-natal", { xPercent: 0 }, { xPercent: -100, duration: 0.42, ease: "power3.inOut", immediateRender: false }, 28.42);
+      tl.set("#t-natal", { visibility: "hidden" }, 28.9);
+      tl.fromTo("#halo", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.8, ease: O }, 28.5);
+      tl.fromTo("#lua", { opacity: 0, y: 40, rotation: -25 }, { opacity: 1, y: 0, rotation: 0, duration: 0.8, ease: O }, 28.6);
+      titulo("#ti-vitrine", 28.95, 31.0);
+      tl.fromTo("#palco", { scale: 1 }, { scale: 1.03, duration: 2.2, ease: "none", immediateRender: false }, 28.8);
+      let semente = 7;
+      const sorteio = () => (semente = (semente * 16807) % 2147483647) / 2147483647;
+      const ceu = document.getElementById("ceu");
+      for (let i = 0; i < 46; i++) {
+        const d = document.createElement("div");
+        d.className = "ponto";
+        const s = 2 + Math.round(sorteio() * 4);
+        d.style.cssText = `left:${Math.round(sorteio() * 1080)}px;top:${Math.round(sorteio() * 1920)}px;width:${s}px;height:${s}px;opacity:0`;
+        ceu.appendChild(d);
+        const o = 0.35 + sorteio() * 0.55;
+        tl.fromTo(d, { opacity: 0 }, { opacity: o, duration: 0.4, ease: "none" }, 28.5 + i * 0.012);
+        tl.fromTo(d, { opacity: o }, { opacity: o * 0.25, duration: 0.35 + sorteio() * 0.4, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, 29.0 + sorteio() * 0.6);
+      }
+      // "até de madrugada": 02:47 e o site no ar
+      tl.fromTo("#madrugada", { opacity: 0, scale: 0.6, rotation: -10 }, { opacity: 1, scale: 1, rotation: 4, duration: 0.45, ease: "back.out(1.7)" }, 30.02);
+
+      // ---------- 7. Chamada (31,24 a 34,28 s): comenta VITRINE ----------
+      tl.to("#madrugada", { opacity: 0, x: 80, duration: 0.25, ease: "power2.in" }, 31.0);
+      tl.to(["#lua", "#ceu", "#halo"], { opacity: 0, duration: 0.45, ease: "power2.in" }, 31.0);
+      tl.to("#fundo-noite", { opacity: 0, duration: 0.5, ease: "power2.inOut" }, 31.05);
+      tl.fromTo("#brilho", { x: 760, y: 620 }, { x: 260, y: 240, duration: 3.4, ease: "sine.inOut", immediateRender: false }, 31.0);
+      tl.to("#palco", { scale: 1, duration: 0.4, ease: "power3.inOut" }, 31.05);
+      tl.set("#t-natal", { visibility: "visible" }, 31.1);
+      tl.fromTo("#t-natal", { xPercent: 100 }, { xPercent: 0, duration: 0.42, ease: "power3.inOut", immediateRender: false }, 31.12);
+      titulo("#ti-assim", 31.3, 32.0);
+      tl.fromTo("#celular", { scale: 1 }, { scale: 1.05, duration: 0.22, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, 31.62);
+      titulo("#ti-comenta", 32.08, null);
+      tl.fromTo("#comp", { opacity: 0, y: 140 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.4)" }, 32.05);
+      tl.fromTo("#comp-cursor", { opacity: 1 }, { opacity: 0, duration: 0.22, ease: "steps(1)", yoyo: true, repeat: 7, immediateRender: false }, 32.2);
+      // "VITRINE": as letras entram uma a uma
+      const tipo = { n: 0 };
+      const elTexto = document.getElementById("comp-texto");
+      const mostraTexto = () => { elTexto.textContent = "VITRINE".slice(0, Math.round(tipo.n)); };
+      tl.to("#comp-vazio", { opacity: 0, duration: 0.05 }, 32.74);
+      tl.fromTo(tipo, { n: 0 }, { n: 7, duration: 0.3, ease: "none", onUpdate: mostraTexto }, 32.76);
+      tl.to("#comp .publicar", { opacity: 1, duration: 0.12 }, 32.8);
+      // publica: o comentário sobe e o campo volta vazio
+      tl.fromTo("#comp-toque", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 1.5, duration: 0.4, ease: "power2.out" }, 33.18);
+      tl.fromTo("#postado", { opacity: 0, y: 70, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 33.3);
+      tl.to(tipo, { n: 0, duration: 0.01, ease: "none", onUpdate: mostraTexto }, 33.3);
+      tl.to("#comp-vazio", { opacity: 1, duration: 0.1 }, 33.32);
+      tl.to("#comp .publicar", { opacity: 0.35, duration: 0.1 }, 33.32);
+
+      // ---------- Encerramento (34,22 a 36,8 s): o painel azul sobe ----------
+      tl.fromTo("#painel-fim", { yPercent: 100 }, { yPercent: 0, duration: 0.48, ease: "power3.inOut" }, 34.22);
+      tl.fromTo("#brilho-fim", { x: 700, y: 900 }, { x: 300, y: 300, duration: 2.58, ease: "sine.inOut" }, 34.22);
+      tl.fromTo("#selo-fim", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 34.52);
+      tl.fromTo("#nome-fim", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: O }, 34.6);
+      tl.fromTo("#frase-fim", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: O }, 34.76);
+      tl.fromTo("#pilula-fim", { opacity: 0, y: 20, scale: 0.95 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 35.05);
+      tl.fromTo(["#ou-fim", "#zap-fim"], { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: O, stagger: 0.08 }, 35.3);
+      tl.fromTo("#m-fim", { scale: 1 }, { scale: 1.025, duration: 2.3, ease: "none" }, 34.5);
+      tl.set(["#comp", "#postado", "#ti-comenta", "#palco"], { visibility: "hidden" }, 34.72);
 
       // Legendas: o cartão entra, a palavra falada acende e volta
       blocos.forEach((b) => {
