@@ -115,7 +115,7 @@
       #t-perfil { z-index: 2; visibility: hidden; }
       #t-dm { z-index: 3; visibility: hidden; }
       #t-status { z-index: 4; }
-      #t-site video { position: absolute; left: 0; top: 0; width: 472px; height: 1032px; object-fit: cover; display: block; }
+      #t-site video, #galeria { position: absolute; left: 0; top: 0; width: 472px; height: 1032px; object-fit: cover; display: block; }
 
       /* Peças fora do celular */
       .cartao { position: absolute; background: #ffffff; border-radius: 30px; box-shadow: 0 1px 2px rgba(10,24,38,0.08), 0 0 0 1px rgba(227,230,235,0.9), 0 26px 50px rgba(4,14,26,0.22); }
@@ -272,15 +272,17 @@
           <div class="tela">
             <!-- 4. O site da Salure: página inicial e trabalhos; depois o Monte sua unha (a gravação tem o próprio tempo) -->
             <div class="t" id="t-site" data-layout-allow-overlap data-layout-allow-overflow data-layout-allow-occlusion>
+              <!-- o último quadro da galeria (6,2 s da gravação) segura a tela quando a gravação da madrugada acaba -->
+              <img id="galeria" src="assets/site-galeria.jpg" alt="" />
               <video id="v-inicio" src="assets/site-celular.mp4" data-start="12.15" data-duration="4.96" data-media-start="1.39" data-track-index="3" muted playsinline></video>
               <video id="v-monte" src="assets/site-celular.mp4" data-start="17.11" data-duration="6.49" data-media-start="9.55" data-track-index="4" muted playsinline></video>
               <video id="v-hero" src="assets/site-celular.mp4" data-start="24.9" data-duration="1.35" data-media-start="1.6" data-track-index="5" muted playsinline></video>
-              <video id="v-noite" src="assets/site-celular.mp4" data-start="28.35" data-duration="3.0" data-media-start="2.9" data-track-index="8" muted playsinline></video>
+              <video id="v-noite" src="assets/site-celular.mp4" data-start="28.4" data-duration="2.38" data-media-start="3.82" data-track-index="8" muted playsinline></video>
             </div>
 
             <!-- 6. O site com a decoração de Natal (e de novo na chamada final) -->
             <div class="t" id="t-natal" data-layout-allow-overlap data-layout-allow-overflow data-layout-allow-occlusion>
-              <video id="v-natal" src="assets/site-natal-celular.mp4" data-start="25.7" data-duration="2.85" data-media-start="1.5" data-track-index="6" muted playsinline></video>
+              <video id="v-natal" src="assets/site-natal-celular.mp4" data-start="25.7" data-duration="3.4" data-media-start="1.5" data-track-index="6" muted playsinline></video>
               <video id="v-cta" src="assets/site-natal-celular.mp4" data-start="31.15" data-duration="3.42" data-media-start="2.55" data-track-index="7" muted playsinline></video>
             </div>
 
