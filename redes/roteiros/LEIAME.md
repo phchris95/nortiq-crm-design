@@ -17,7 +17,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - Um com o Paulo falando para a câmera.
    - Um só com a voz dele, por cima de uma animação que a gente monta no padrão de `video/ESTILO.md`.
    - Copie a estrutura que funcionou (gancho, ritmo, chamada final), nunca o texto nem o vídeo de outra pessoa.
-   - **Falas do jeito que se fala:** frases curtas (até umas 10 palavras), uma ideia por frase, palavras do dia a dia ("pra", "tá"), sem listas longas nem palavras difíceis ("negociação", "objeção"). Leia em voz alta antes de entregar: se a língua enrolar, corte ou troque a palavra.
+   - **Falas no jeito de conversa:** como quem fala com um amigo, não texto escrito. Frases curtas e soltas, com "né", "ó", "olha", "pois é", "aí", "tipo" onde cair natural, e perguntas que a pessoa responderia de cabeça. Fuja de frases certinhas e simétricas ("Só divulga no status? Então só vê quem tem o seu número" soa escrito; "Olha, se você só divulga no status, quem vê é só quem já te conhece" soa falado), de palavras difíceis ("negociação", "objeção") e de listas longas. Leia em voz alta antes de entregar: se a língua enrolar, reescreva. Diga ao Paulo que ele pode trocar qualquer palavra pelo jeito dele.
 5. **Página:** se o Paulo ainda não gravou os roteiros da semana anterior, mantenha-os e acrescente os novos com a numeração seguinte. Senão, troque os roteiros, os dados e a seção "Por que esses vídeos deram certo" em `roteiros-da-semana.html`. Mantenha o visual e o botão "Ler gravando". Publique no mesmo endereço.
 6. **Registro:** acrescente os perfis usados na lista abaixo. Faça commit e push na branch de trabalho.
 7. **Aviso:** mande uma notificação para o celular com o nome dos dois roteiros.
