@@ -39,7 +39,8 @@
       .marca.azul > i { background: #38689b; }
       .marca.branca > i { background: #ffffff; }
       .marca.branca > .w { color: #0e2a47; }
-      .marca.verde > .w, .marca.azul > .w { color: #ffffff; }
+      .marca.vermelha > i { background: #b42323; }
+      .marca.verde > .w, .marca.azul > .w, .marca.vermelha > .w { color: #ffffff; }
 
       /* Desenhos em linha branca */
       #palco { position: absolute; inset: 0; transform-origin: 540px 950px; }
@@ -118,6 +119,72 @@
       #aviso { position: absolute; left: 90px; top: 1150px; width: 900px; padding: 24px 30px; border-radius: 22px; background: #0e2a47; color: #ffffff; font-size: 26px; line-height: 1.35; display: flex; gap: 18px; align-items: center; box-shadow: 0 24px 50px rgba(14,42,71,0.3); opacity: 0; z-index: 5; }
       #aviso svg { width: 40px; height: 40px; flex: none; color: #6fd39a; }
 
+      /* 5. O relatório do mês (igual à prévia do PDF do sistema), com dados de exemplo */
+      #folha { left: 90px; top: 480px; width: 900px; padding: 42px 42px 40px; border-radius: 10px; display: flex; flex-direction: column; gap: 30px; opacity: 0; z-index: 2; }
+      .f-cab { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding-bottom: 22px; border-bottom: 3px solid #38689b; }
+      .f-emp { display: flex; gap: 18px; align-items: center; }
+      .f-ini { width: 76px; height: 76px; border-radius: 10px; background: #0e2a47; color: #ffffff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 30px; display: flex; align-items: center; justify-content: center; flex: none; }
+      .f-nome { font-size: 31px; font-weight: 600; color: #0a1826; }
+      .f-sub { font-size: 20px; color: #5b6370; margin-top: 2px; }
+      .f-dir { text-align: right; }
+      .f-dir b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 28px; font-weight: 700; color: #0e2a47; }
+      .f-dir span { display: block; font-size: 19px; color: #2b3648; font-weight: 600; margin-top: 4px; }
+      .f-dir small { display: block; font-size: 17px; color: #5b6370; margin-top: 2px; }
+      .secao { position: relative; margin: -14px -18px; padding: 14px 18px; border-radius: 16px; }
+      .secao .s-tit { display: block; padding-bottom: 8px; margin-bottom: 4px; border-bottom: 1px solid #e3e6eb; font-size: 19px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #38689b; }
+      .lin { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px dashed #d6dbe2; font-size: 24px; color: #2b3648; }
+      .lin b { font-weight: 600; color: #0a1826; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .lin.forte { border-bottom: none; font-weight: 700; color: #0a1826; }
+      .lin.ult { border-bottom: none; }
+      #s-vendas { background: rgba(232,244,238,0); box-shadow: inset 0 0 0 3px rgba(21,115,71,0); }
+      #s-perdas { background: rgba(253,236,236,0); box-shadow: inset 0 0 0 3px rgba(180,35,35,0); }
+
+      /* A seção de perdas, de perto */
+      #perto { left: 60px; top: 500px; width: 960px; padding: 40px 44px 36px; opacity: 0; z-index: 3; }
+      #perto .s-tit { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 14px; margin-bottom: 8px; border-bottom: 2px solid #e3e6eb; font-size: 24px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #38689b; }
+      #perto .s-tit span { font-size: 21px; letter-spacing: 0; text-transform: none; color: #5b6370; font-weight: 500; }
+      .lp { display: flex; align-items: center; gap: 22px; padding: 18px 18px; margin: 0 -18px; border-radius: 18px; }
+      .lp .n { width: 92px; height: 92px; border-radius: 22px; background: #eff1f4; color: #0e2a47; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 56px; display: flex; align-items: center; justify-content: center; flex: none; font-variant-numeric: tabular-nums; }
+      .lp .m { font-size: 31px; font-weight: 600; color: #0a1826; line-height: 1.2; }
+      .lp .m small { display: block; font-size: 22px; font-weight: 500; color: #5b6370; margin-top: 4px; }
+      #lp-1 { background: rgba(230,238,248,0); box-shadow: inset 0 0 0 3px rgba(56,104,155,0); }
+
+      /* 6. Chamada: o relatório desenhado em linha e o comentário "RELATÓRIO" */
+      #doc { left: 300px; top: 500px; width: 480px; height: 560px; }
+      .coment { position: absolute; left: 90px; width: 860px; z-index: 6; display: flex; align-items: center; gap: 22px; padding: 26px 28px; background: #ffffff; border-radius: 34px; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 26px 50px rgba(4,14,26,0.35); opacity: 0; }
+      .coment .av { width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; background: linear-gradient(145deg, #8faac8, #38689b); }
+      .coment .av svg { width: 46px; height: 46px; color: #ffffff; }
+      #comp { top: 1268px; }
+      #comp .campo { flex: 1; min-width: 0; height: 92px; border-radius: 999px; background: #f1f3f6; display: flex; align-items: center; padding: 0 30px; position: relative; overflow: hidden; }
+      #comp-vazio { position: absolute; left: 30px; top: 27px; font-size: 32px; line-height: 38px; color: #5b6370; }
+      #comp-texto { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 50px; line-height: 1; color: #0e2a47; letter-spacing: 0.02em; }
+      #comp-cursor { width: 4px; height: 52px; background: #38689b; margin-left: 4px; opacity: 0; }
+      #comp .publicar { position: relative; font-size: 32px; font-weight: 600; color: #38689b; opacity: 0.35; }
+      #comp-toque { position: absolute; left: 50%; top: 50%; width: 130px; height: 130px; margin: -65px 0 0 -65px; border-radius: 50%; background: rgba(56,104,155,0.25); opacity: 0; }
+      #postado { top: 1086px; }
+      #postado .txt small { display: block; font-size: 26px; font-weight: 600; color: #0e2a47; }
+      #postado .txt small span { font-weight: 400; color: #5b6370; }
+      #postado .txt b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 56px; font-weight: 700; color: #0e2a47; line-height: 1.05; margin-top: 4px; }
+      #postado .coracao { margin-left: auto; width: 40px; height: 40px; color: #5b6370; flex: none; }
+
+      /* Encerramento (painel azul Nortiq): comenta RELATÓRIO ou chama no WhatsApp */
+      #painel-fim { position: absolute; inset: 0; overflow: hidden; z-index: 20; }
+      #painel-fim .azul { position: absolute; inset: 0; background: radial-gradient(1100px 1300px at 75% 15%, #1c4770, #0e2a47 55%, #071b2e); }
+      #brilho-fim { position: absolute; width: 1500px; height: 1500px; left: -900px; top: -300px; border-radius: 50%; background: radial-gradient(circle, rgba(143,170,200,0.22), rgba(143,170,200,0) 65%); }
+      .fim-centro { position: absolute; left: 60px; right: 60px; top: 250px; height: 1350px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+      .fim-marca { display: flex; align-items: center; gap: 30px; }
+      .selo { width: 168px; height: 168px; border-radius: 40px; background: #1c4770; box-shadow: 0 0 0 2px rgba(220,228,238,0.25), 0 30px 60px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; }
+      .selo img { width: 126px; height: 126px; display: block; }
+      .nome { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -0.04em; color: #ffffff; line-height: 1; }
+      .fim-frase { font-size: 64px; line-height: 1.18; color: #ffffff; font-weight: 500; text-align: center; letter-spacing: -0.01em; text-wrap: balance; max-width: 860px; }
+      .fim-chamada { display: flex; flex-direction: column; align-items: center; gap: 22px; margin-top: 6px; }
+      .fim-pilula { opacity: 0; padding: 20px 26px 20px 40px; border-radius: 999px; background: #ffffff; color: #0e2a47; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 56px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 18px; }
+      .fim-pilula svg { width: 54px; height: 54px; color: #0e2a47; flex: none; }
+      .fim-pilula .vv { padding: 4px 18px 8px; border-radius: 16px; background: #157347; color: #ffffff; }
+      .fim-ou { font-size: 28px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #8faac8; }
+      .fim-zap { display: flex; align-items: center; gap: 16px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 52px; color: #ffffff; }
+      .fim-zap svg { width: 54px; height: 54px; flex: none; }
+
       /* Legendas: cartão branco, a palavra falada acende em azul */
       .leg { position: absolute; left: 40px; right: 40px; top: 1506px; display: flex; justify-content: center; opacity: 0; }
       .leg > div { display: flex; gap: 4px; padding: 10px 14px; border-radius: 24px; background: #ffffff; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 16px 36px rgba(4,14,26,0.25); font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.12; letter-spacing: -0.015em; color: #0e2a47; white-space: nowrap; }
@@ -137,6 +204,13 @@
       <div data-layout-allow-overlap class="titulo navy" id="ti-fechou">Não <span class="marca azul"><i></i><span class="w">fechou?</span></span></div>
       <div data-layout-allow-overlap class="titulo navy duas" id="ti-motivo">O motivo fica<br /><span class="marca azul"><i></i><span class="w">anotado</span></span></div>
 
+      <div data-layout-allow-overlap class="titulo navy" id="ti-relatorio">Relatório <span class="marca azul"><i></i><span class="w">do mês</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-vendeu">O que <span class="marca verde"><i></i><span class="w">vendeu</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-perdeu">E o que <span class="marca vermelha"><i></i><span class="w">perdeu</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-numero">Olhando o <span class="marca azul"><i></i><span class="w">número</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-achismo">Não no <span class="marca azul"><i></i><span class="w">achismo</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-quer">Quer um <span class="marca azul"><i></i><span class="w">exemplo?</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-comenta" style="font-size: 78px">Comenta <span class="marca verde"><i></i><span class="w">RELATÓRIO</span></span></div>
       <div id="palco" data-layout-allow-overflow data-layout-allow-overlap>
         <!-- 1. A etiqueta de preço -->
         <div class="desenho" id="etiqueta" data-layout-allow-overlap data-layout-allow-occlusion>
@@ -234,9 +308,79 @@
           </div>
         </div>
         <div id="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Orçamento marcado como perdido. O motivo entra no relatório de vendas perdidas.</span></div>
+        <!-- 5. O relatório do mês (dados de exemplo) -->
+        <div class="cartao" id="folha" data-layout-allow-overlap data-layout-allow-occlusion>
+          <div class="f-cab li">
+            <div class="f-emp"><span class="f-ini">CA</span><div><div class="f-nome">Casa do Aquecedor</div><div class="f-sub">Taubaté/SP</div></div></div>
+            <div class="f-dir"><b>Relatório da loja</b><span>De 1 de novembro a 30 de novembro de 2026</span><small>Gerado em 01/12/2026</small></div>
+          </div>
+          <div class="secao" id="s-vendas">
+            <span class="s-tit li">Vendas fechadas</span>
+            <div class="lin li">03/11 · ORC-0398 · Juliana Prado<b>R$ 7.450</b></div>
+            <div class="lin li">10/11 · ORC-0402 · Rafael<b>R$ 3.980</b></div>
+            <div class="lin li">18/11 · ORC-0407 · Carla<b>R$ 5.200</b></div>
+            <div class="lin li">26/11 · ORC-0415 · Marta Oliveira<b>R$ 1.290</b></div>
+            <div class="lin forte li" id="total-vendido">Total vendido<b>R$ 17.920</b></div>
+          </div>
+          <div class="secao" id="s-perdas">
+            <span class="s-tit li">Perdas e objeções</span>
+            <div class="lin li">Perdida: Comparando com outra loja<b>5 orçamentos</b></div>
+            <div class="lin li">Perdida: Prazo de instalação<b>3 orçamentos</b></div>
+            <div class="lin li">Perdida: Preço<b>2 orçamentos</b></div>
+            <div class="lin ult li">Objeção em aberto: Forma de pagamento<b>1 orçamento</b></div>
+          </div>
+        </div>
+        <div class="cartao" id="perto" data-layout-allow-overlap>
+          <div class="s-tit">Perdas e objeções<span>Novembro de 2026</span></div>
+          <div class="lp" id="lp-1"><span class="n">5</span><div class="m">Perdida: Comparando com outra loja<small>5 orçamentos</small></div></div>
+          <div class="lp" id="lp-2"><span class="n">3</span><div class="m">Perdida: Prazo de instalação<small>3 orçamentos</small></div></div>
+          <div class="lp" id="lp-3"><span class="n">2</span><div class="m">Perdida: Preço<small>2 orçamentos</small></div></div>
+          <div class="lp" id="lp-4"><span class="n">1</span><div class="m">Objeção em aberto: Forma de pagamento<small>1 orçamento</small></div></div>
+        </div>
+
+        <!-- 6. O relatório em linha branca, na chamada -->
+        <div class="desenho" id="doc" data-layout-allow-overlap>
+          <svg viewBox="0 0 480 560" aria-hidden="true">
+            <g class="traco">
+              <path d="M40 10H340L440 110V550H40Z" />
+              <path d="M340 10V110H440" />
+              <path d="M90 80H260" />
+              <path d="M90 130H210" />
+            </g>
+            <g class="traco fino" id="doc-linhas">
+              <path d="M90 220H390" />
+              <path d="M90 280H390" />
+              <path d="M90 340H320" />
+              <path d="M90 420H390" />
+              <path d="M90 480H300" />
+            </g>
+          </svg>
+        </div>
       </div>
 
+      <!-- Chamada: o comentário RELATÓRIO -->
+      <div class="coment" id="postado" data-layout-allow-overlap><span class="av"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0Z"/></svg></span><div class="txt"><small>você <span>· agora</span></small><b>RELATÓRIO</b></div>
+        <svg class="coracao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-9.3-9.2C1.4 7.5 3.6 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.2 0 5.4 3 4.1 6.3C19.5 15.4 12 20 12 20Z"/></svg></div>
+      <div class="coment" id="comp" data-layout-allow-overlap><span class="av"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0Z"/></svg></span>
+        <div class="campo"><span id="comp-vazio">Adicione um comentário…</span><span id="comp-texto"></span><span id="comp-cursor"></span></div>
+        <span class="publicar"><span id="comp-toque"></span>Publicar</span></div>
+
       <div id="legendas" data-layout-allow-overlap data-layout-allow-occlusion></div>
+
+      <!-- Encerramento: o painel azul sobe -->
+      <div id="painel-fim" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
+        <div class="azul"></div>
+        <div id="brilho-fim"></div>
+        <div class="fim-centro" id="m-fim">
+          <div class="fim-marca"><div class="selo" id="selo-fim"><img src="assets/logo.png" alt="" /></div><div class="nome" id="nome-fim">Nortiq</div></div>
+          <div class="fim-frase" id="frase-fim">Gestão inteligente para sua loja.</div>
+          <div class="fim-chamada">
+            <div class="fim-pilula" id="pilula-fim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12Z"/></svg>Comenta <span class="vv">RELATÓRIO</span></div>
+            <div class="fim-ou" id="ou-fim">ou chame no WhatsApp</div>
+            <div class="fim-zap" id="zap-fim"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#1f9d55" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2c1.9 1 4.1 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Z"/><path fill="#ffffff" d="M12 9.6c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.3 6.7 5.8 3.3 1.3 4 1 4.7 1 .7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5l-2.7-1.3c-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.3 1.5-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7L12 9.6Z"/></svg>(11) 93472-7720</div>
+          </div>
+        </div>
+      </div>
 
       <!-- Som: a voz do Paulo, a trilha original (a batida entra no Nortiq) e os efeitos -->
       <audio id="voz" src="assets/voz.wav" data-start="0" data-duration="27.07" data-track-index="9" data-volume="1"></audio>
@@ -262,6 +406,23 @@
       <audio id="sfx-escolhe" src="assets/sfx/click.mp3" data-start="15.02" data-duration="0.36" data-track-index="13" data-volume="0.2"></audio>
       <audio id="sfx-toque-3" src="assets/sfx/click.mp3" data-start="15.38" data-duration="0.36" data-track-index="14" data-volume="0.24"></audio>
       <audio id="sfx-aviso" src="assets/sfx/pop.mp3" data-start="15.6" data-duration="0.72" data-track-index="15" data-volume="0.12"></audio>
+      <audio id="sfx-folha" src="assets/sfx/whoosh.mp3" data-start="15.88" data-duration="0.57" data-track-index="17" data-volume="0.14"></audio>
+      <audio id="sfx-linhas" src="assets/sfx/sparkle.mp3" data-start="16.5" data-duration="1.6" data-track-index="18" data-volume="0.07"></audio>
+      <audio id="sfx-vendeu" src="assets/sfx/pop.mp3" data-start="18.45" data-duration="0.72" data-track-index="19" data-volume="0.13"></audio>
+      <audio id="sfx-perdeu" src="assets/sfx/pop.mp3" data-start="19.27" data-duration="0.72" data-track-index="20" data-volume="0.13"></audio>
+      <audio id="sfx-zoom" src="assets/sfx/whoosh.mp3" data-start="20.33" data-duration="0.57" data-track-index="21" data-volume="0.16"></audio>
+      <audio id="sfx-numero" src="assets/sfx/pop.mp3" data-start="21.33" data-duration="0.72" data-track-index="22" data-volume="0.16"></audio>
+      <audio id="sfx-achismo" src="assets/sfx/click.mp3" data-start="22.22" data-duration="0.36" data-track-index="23" data-volume="0.14"></audio>
+      <audio id="sfx-volta" src="assets/sfx/whoosh.mp3" data-start="22.93" data-duration="0.57" data-track-index="24" data-volume="0.15"></audio>
+      <audio id="sfx-doc" src="assets/sfx/sparkle.mp3" data-start="23.25" data-duration="1.6" data-track-index="25" data-volume="0.07"></audio>
+      <audio id="sfx-comenta" src="assets/sfx/pop.mp3" data-start="24.93" data-duration="0.72" data-track-index="26" data-volume="0.12"></audio>
+      <audio id="sfx-tecla-1" src="assets/sfx/click.mp3" data-start="25.58" data-duration="0.36" data-track-index="27" data-volume="0.08"></audio>
+      <audio id="sfx-tecla-2" src="assets/sfx/click.mp3" data-start="25.72" data-duration="0.36" data-track-index="28" data-volume="0.08"></audio>
+      <audio id="sfx-tecla-3" src="assets/sfx/click.mp3" data-start="25.86" data-duration="0.36" data-track-index="29" data-volume="0.08"></audio>
+      <audio id="sfx-publica" src="assets/sfx/click.mp3" data-start="26.08" data-duration="0.36" data-track-index="30" data-volume="0.18"></audio>
+      <audio id="sfx-publicado" src="assets/sfx/pop.mp3" data-start="26.2" data-duration="0.72" data-track-index="31" data-volume="0.12"></audio>
+      <audio id="sfx-painel" src="assets/sfx/whoosh.mp3" data-start="26.9" data-duration="0.57" data-track-index="32" data-volume="0.18"></audio>
+      <audio id="sfx-fim" src="assets/sfx/chime.mp3" data-start="27.25" data-duration="1.9" data-track-index="33" data-volume="0.3"></audio>
     </div>
 
     <script>
@@ -441,6 +602,85 @@
       tl.fromTo("#bloco-motivo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35, ease: O, immediateRender: false }, tEscolhe + 0.7);
       tl.fromTo("#aviso", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(1.6)" }, tEscolhe + 0.7);
       tl.fromTo("#palco", { scale: 1 }, { scale: 1.03, duration: r0 - n0, ease: "none", immediateRender: false }, n0);
+
+      // ---------- 5. O relatório do mês: o que vendeu e o que perdeu ----------
+      const d0 = CENA.decide.ini, c0 = CENA.chamada.ini;
+      const tVendeu = w("relatorio", "vendeu"), tPerdeu = w("relatorio", "perdeu");
+      tl.to("#ficha-orc", { opacity: 0, y: -140, duration: 0.3, ease: "power2.in" }, r0 - 0.3);
+      // o aviso termina de entrar em r0 + 0,1; sai depois disso
+      tl.to("#aviso", { opacity: 0, y: 60, duration: 0.2, ease: "power2.in" }, r0 + 0.15);
+      tl.set("#aviso", { visibility: "hidden" }, r0 + 0.4);
+      titulo("#ti-relatorio", w("relatorio", "aí"), tVendeu - 0.2);
+      tl.fromTo("#folha", { opacity: 0, y: 900, rotation: 5 }, { opacity: 1, y: 0, rotation: -1, duration: 0.6, ease: O }, r0 - 0.1);
+      tl.fromTo("#folha .li", { opacity: 0, clipPath: "inset(0 100% 0 0)" }, { opacity: 1, clipPath: "inset(0 0% 0 0)", duration: 0.22, ease: "power1.out", stagger: 0.09 }, r0 + 0.35);
+      tl.fromTo("#folha", { scale: 1 }, { scale: 1.03, duration: d0 - r0 - 0.6, ease: "none", immediateRender: false }, r0 + 0.5);
+      // "o que vendeu": as vendas acendem em verde e o total pula
+      titulo("#ti-vendeu", tVendeu - 0.05, tPerdeu - 0.45);
+      tl.to("#s-vendas", { backgroundColor: "rgba(232,244,238,1)", boxShadow: "inset 0 0 0 3px rgba(21,115,71,0.5)", duration: 0.25, ease: O }, tVendeu - 0.05);
+      tl.fromTo("#total-vendido", { scale: 1 }, { scale: 1.06, duration: 0.16, yoyo: true, repeat: 1, ease: "sine.out", transformOrigin: "0% 50%", immediateRender: false }, tVendeu + 0.05);
+      // "e o que perdeu": as perdas acendem em vermelho
+      titulo("#ti-perdeu", tPerdeu - 0.4, w("decide", "olhando") - 0.2);
+      tl.to("#s-vendas", { backgroundColor: "rgba(232,244,238,0)", boxShadow: "inset 0 0 0 3px rgba(21,115,71,0)", duration: 0.25 }, tPerdeu - 0.15);
+      tl.to("#s-perdas", { backgroundColor: "rgba(253,236,236,1)", boxShadow: "inset 0 0 0 3px rgba(180,35,35,0.45)", duration: 0.25, ease: O }, tPerdeu - 0.05);
+
+      // ---------- 6. "E você decide olhando o número, não no achismo": de perto, as perdas ----------
+      const tDecide = w("decide", "decide"), tNum = w("decide", "número"), tNao = w("decide", "não"), tAch = w("decide", "achismo");
+      tl.to("#folha", { scale: 1.9, y: 260, duration: 0.45, ease: "power2.in", transformOrigin: "50% 78%" }, tDecide - 0.12);
+      tl.to("#folha", { opacity: 0, duration: 0.28, ease: "power2.in" }, tDecide - 0.05);
+      tl.fromTo("#perto", { opacity: 0, scale: 0.6, y: 200 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: O }, tDecide + 0.2);
+      tl.set("#folha", { visibility: "hidden" }, tDecide + 0.4);
+      tl.fromTo("#perto .lp", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.25, ease: O, stagger: 0.08 }, tDecide + 0.3);
+      titulo("#ti-numero", w("decide", "olhando"), tNao - 0.2);
+      // "o número": o motivo que mais aparece acende; o preço fica lá embaixo
+      tl.to("#lp-1", { backgroundColor: "rgba(230,238,248,1)", boxShadow: "inset 0 0 0 3px rgba(56,104,155,0.7)", duration: 0.25, ease: O }, tNum - 0.08);
+      tl.to("#lp-1 .n", { backgroundColor: "#38689b", color: "#ffffff", duration: 0.2 }, tNum - 0.08);
+      tl.fromTo("#lp-1 .n", { scale: 1 }, { scale: 1.2, duration: 0.18, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tNum - 0.08);
+      tl.fromTo("#perto", { scale: 1 }, { scale: 1.03, duration: tAch - tNum + 0.6, ease: "none", immediateRender: false }, tNum);
+      titulo("#ti-achismo", tNao, c0 - 0.25);
+      tl.fromTo("#lp-3", { x: 0 }, { x: 10, duration: 0.06, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, tAch);
+
+      // ---------- 7. Chamada: comenta RELATÓRIO ----------
+      const tQuer = w("chamada", "quer"), tCom = w("chamada", "comenta"), tRel = w("chamada", "relatório", 1);
+      tl.to("#perto", { opacity: 0, scale: 0.9, y: -60, duration: 0.3, ease: "power2.in" }, c0 - 0.3);
+      tl.set("#fundo-escuro", { visibility: "visible" }, c0 - 0.3);
+      tl.to("#fundo-claro", { clipPath: "circle(0px at 540px 928px)", duration: 0.5, ease: "power3.inOut" }, c0 - 0.15);
+      tl.fromTo("#quadriculado", { x: 72, y: 144 }, { x: 0, y: 0, duration: DUR - c0, ease: "none", immediateRender: false }, c0);
+      titulo("#ti-quer", tQuer, tCom - 0.15);
+      desenha("#doc .traco path", c0 + 0.05, 0.5, 0.05);
+      tl.fromTo("#doc", { opacity: 0, y: 80, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: O }, c0);
+      tl.fromTo("#doc", { rotation: 0 }, { rotation: -3, duration: tRel - c0, ease: "sine.inOut", immediateRender: false }, c0 + 0.45);
+      titulo("#ti-comenta", tCom, null);
+      tl.fromTo("#comp", { opacity: 0, y: 140 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.4)" }, tCom - 0.05);
+      tl.fromTo("#comp-cursor", { opacity: 1 }, { opacity: 0, duration: 0.22, ease: "steps(1)", yoyo: true, repeat: 3, immediateRender: false }, tCom + 0.1);
+      // "RELATÓRIO": as letras entram uma a uma e o desenho acende em verde
+      const tipo = { n: 0 };
+      const elTexto = document.getElementById("comp-texto");
+      const PALAVRA = "RELATÓRIO";
+      const mostraTexto = () => { elTexto.textContent = PALAVRA.slice(0, Math.round(tipo.n)); };
+      tl.to("#comp-vazio", { opacity: 0, duration: 0.05 }, tRel - 0.04);
+      tl.fromTo(tipo, { n: 0 }, { n: PALAVRA.length, duration: 0.4, ease: "none", onUpdate: mostraTexto }, tRel - 0.02);
+      tl.to("#comp .publicar", { opacity: 1, duration: 0.12 }, tRel + 0.1);
+      tl.to("#doc-linhas path", { stroke: "#6fd39a", duration: 0.2, stagger: 0.05 }, tRel);
+      tl.fromTo("#doc", { scale: 1 }, { scale: 1.06, duration: 0.16, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tRel + 0.1);
+      // publica: o comentário sobe e o campo volta vazio
+      tl.fromTo("#comp-toque", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 1.5, duration: 0.4, ease: "power2.out", immediateRender: false }, tRel + 0.5);
+      tl.fromTo("#postado", { opacity: 0, y: 70, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, tRel + 0.62);
+      tl.to(tipo, { n: 0, duration: 0.01, ease: "none", onUpdate: mostraTexto }, tRel + 0.62);
+      tl.to("#comp-vazio", { opacity: 1, duration: 0.1 }, tRel + 0.64);
+      tl.to("#comp .publicar", { opacity: 0.35, duration: 0.1 }, tRel + 0.64);
+
+      // ---------- Encerramento: o painel azul sobe ----------
+      const tP = CENA.chamada.fim - 0.15;
+      tl.fromTo("#painel-fim", { yPercent: 100 }, { yPercent: 0, duration: 0.48, ease: "power3.inOut" }, tP);
+      tl.fromTo("#brilho-fim", { x: 700, y: 900 }, { x: 300, y: 300, duration: DUR - tP, ease: "sine.inOut" }, tP);
+      tl.fromTo("#selo-fim", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, tP + 0.3);
+      tl.fromTo("#nome-fim", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: O }, tP + 0.38);
+      tl.fromTo("#frase-fim", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: O }, tP + 0.54);
+      tl.set("#pilula-fim", { opacity: 1 }, tP + 0.83);
+      tl.fromTo("#pilula-fim", { y: 30, scale: 0.6 }, { y: 0, scale: 1, duration: 0.45, ease: "back.out(1.8)" }, tP + 0.83);
+      tl.fromTo(["#ou-fim", "#zap-fim"], { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: O, stagger: 0.08 }, tP + 1.08);
+      tl.fromTo("#m-fim", { scale: 1 }, { scale: 1.025, duration: DUR - tP - 0.28, ease: "none" }, tP + 0.28);
+      tl.set(["#comp", "#postado", "#ti-comenta", "#palco"], { visibility: "hidden" }, tP + 0.5);
 
       // Legendas: o cartão entra, a palavra falada acende e volta
       blocos.forEach((b) => {

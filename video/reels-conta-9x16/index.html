@@ -86,6 +86,116 @@
       #selo-meio { position: absolute; left: 432px; top: 820px; width: 216px; height: 216px; border-radius: 52px; background: #0e2a47; box-shadow: 0 0 0 2px rgba(220,228,238,0.4), 0 34px 70px rgba(14,42,71,0.35); display: flex; align-items: center; justify-content: center; opacity: 0; z-index: 3; }
       #selo-meio img { width: 160px; height: 160px; display: block; }
 
+      /* 5. A ficha da cliente, o aviso, a mensagem pronta e a conversa */
+      .cartao { position: absolute; background: #ffffff; border-radius: 30px; box-shadow: 0 0 0 1px #e3e6eb, 0 30px 60px rgba(14,42,71,0.14); opacity: 0; }
+      #ficha { left: 60px; top: 490px; width: 960px; padding: 34px 38px; display: flex; flex-direction: column; gap: 22px; }
+      .ficha-topo { display: flex; align-items: center; gap: 22px; }
+      .ficha-topo .av { width: 84px; height: 84px; border-radius: 50%; background: #dce4ee; color: #0e2a47; font-weight: 600; font-size: 30px; display: flex; align-items: center; justify-content: center; flex: none; }
+      .ficha-topo .nm { font-size: 38px; font-weight: 600; color: #0a1826; }
+      .ficha-topo .ds { font-size: 23px; color: #5b6370; margin-top: 2px; }
+      .bloco { display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 1px solid #e3e6eb; }
+      .bloco .rot { font-size: 18px; font-weight: 600; letter-spacing: 0.14em; color: #5b6370; }
+      .equip { display: flex; gap: 18px; align-items: center; }
+      .equip .ico { width: 60px; height: 60px; border-radius: 16px; background: #eff1f4; color: #0e2a47; display: flex; align-items: center; justify-content: center; flex: none; }
+      .equip .ico svg { width: 30px; height: 30px; }
+      .equip .a, .hist .a { font-size: 27px; font-weight: 600; color: #0a1826; }
+      .equip .b, .hist .b { font-size: 21px; color: #5b6370; margin-top: 2px; }
+      .hist { display: flex; align-items: center; gap: 18px; padding: 12px 16px; border-radius: 16px; }
+      .hist > i { width: 16px; height: 16px; border-radius: 50%; display: block; flex: none; }
+      #h-compra { background: rgba(232,244,238,0); box-shadow: inset 0 0 0 2px rgba(21,115,71,0); }
+      #h-manut { background: #fff8eb; box-shadow: inset 0 0 0 2px #f2dcae; }
+      .selo-dias { margin-left: auto; font-size: 21px; font-weight: 600; color: #845200; background: #fbf0dc; padding: 6px 16px; border-radius: 999px; flex: none; }
+      #aviso { left: 80px; top: 472px; width: 920px; padding: 24px 28px; display: flex; align-items: center; gap: 22px; z-index: 5; }
+      #aviso .sino { width: 76px; height: 76px; border-radius: 22px; background: #fbf0dc; color: #b07a12; display: flex; align-items: center; justify-content: center; flex: none; }
+      #aviso .sino svg { width: 40px; height: 40px; }
+      #aviso .at { font-size: 31px; font-weight: 600; color: #0a1826; }
+      #aviso .ad { font-size: 22px; color: #5b6370; margin-top: 4px; }
+      #aviso .quando { margin-left: auto; align-self: flex-start; font-size: 19px; font-weight: 500; color: #5b6370; flex: none; }
+      #comunica { left: 80px; top: 490px; width: 920px; padding: 32px 34px; display: flex; flex-direction: column; gap: 20px; }
+      #comunica .cab { display: flex; align-items: baseline; justify-content: space-between; }
+      #comunica .cab b { font-size: 31px; font-weight: 600; color: #0a1826; }
+      #comunica .cab span { font-size: 22px; color: #5b6370; }
+      .chips { display: flex; gap: 12px; }
+      .chip { padding: 10px 22px; border-radius: 999px; font-size: 23px; font-weight: 600; color: #5b6370; box-shadow: inset 0 0 0 1px #d6dbe2; }
+      .chip.on { background: #dce4ee; color: #1c4770; box-shadow: none; }
+      .rot-msg { font-size: 22px; font-weight: 600; color: #2b3648; margin-bottom: -8px; }
+      #texto-msg { padding: 22px 26px; border-radius: 18px; background: #f7f8fa; box-shadow: inset 0 0 0 1px #d6dbe2; font-size: 29px; line-height: 1.45; color: #0a1826; min-height: 236px; }
+      #texto-msg span { display: inline-block; }
+      #abrir-zap { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 22px; border-radius: 18px; background: #0e2a47; color: #ffffff; font-size: 28px; font-weight: 600; }
+      #abrir-zap svg { width: 30px; height: 30px; flex: none; }
+      #abrir-toque { position: absolute; left: 50%; top: 50%; width: 240px; height: 240px; margin: -120px 0 0 -120px; border-radius: 50%; background: rgba(255,255,255,0.3); opacity: 0; }
+      #conversa { left: 80px; top: 500px; width: 920px; overflow: hidden; display: flex; flex-direction: column; }
+      .conv-topo { display: flex; align-items: center; gap: 18px; padding: 20px 28px; background: #0f5a37; color: #ffffff; }
+      .conv-topo .avatar { width: 62px; height: 62px; border-radius: 50%; background: #e4f0ea; color: #0f5a37; font-weight: 600; font-size: 24px; display: flex; align-items: center; justify-content: center; flex: none; }
+      .conv-topo .quem { font-size: 29px; font-weight: 600; }
+      .conv-topo .onde { font-size: 20px; color: #cfe8db; }
+      .conv-corpo { height: 500px; background: #efeae2; padding: 28px; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-end; }
+      .balao { max-width: 740px; padding: 18px 24px 12px; border-radius: 24px 6px 24px 24px; background: #d9fdd3; box-shadow: 0 1px 1px rgba(0,0,0,0.08); }
+      .balao .msg { font-size: 30px; line-height: 1.42; color: #0a1826; }
+      .balao .hora { margin-top: 6px; display: flex; justify-content: flex-end; align-items: center; gap: 6px; font-size: 20px; color: #586070; }
+      .balao .hora svg { width: 28px; height: 28px; }
+      #vistos { color: #8a94a3; }
+
+      /* 6. A agenda dos técnicos e o lembrete no celular */
+      #tecnicos { position: absolute; left: 60px; top: 482px; display: flex; gap: 14px; }
+      .tecnico { display: flex; align-items: center; gap: 12px; padding: 12px 24px; border-radius: 999px; background: #ffffff; box-shadow: 0 0 0 1px #e3e6eb; font-size: 25px; font-weight: 600; color: #0a1826; opacity: 0; }
+      .tecnico i { width: 18px; height: 18px; border-radius: 5px; display: block; }
+      #semana { left: 60px; top: 566px; width: 960px; height: 600px; overflow: hidden; }
+      .dias { position: absolute; left: 90px; top: 0; right: 0; height: 96px; display: flex; border-bottom: 1px solid #e3e6eb; }
+      .dia { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+      .dia b { font-size: 18px; letter-spacing: 0.12em; color: #5b6370; font-weight: 600; }
+      .dia span { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 34px; color: #0a1826; }
+      .horas { position: absolute; left: 0; top: 96px; width: 90px; bottom: 0; }
+      .horas span { position: absolute; left: 16px; font-size: 19px; color: #5b6370; font-weight: 500; }
+      .grade { position: absolute; left: 90px; top: 96px; right: 0; bottom: 0; background-image: linear-gradient(#e3e6eb 1px, transparent 1px), linear-gradient(90deg, #e3e6eb 1px, transparent 1px); background-size: 174px 126px; }
+      .evento { position: absolute; width: 164px; padding: 12px 12px; border-radius: 12px; border-left: 6px solid; font-size: 20px; line-height: 1.3; overflow: hidden; }
+      .evento b { display: block; font-size: 21px; font-weight: 600; }
+      #cel { position: absolute; left: 250px; top: 500px; width: 580px; height: 900px; border-radius: 80px; background: #0a1826; padding: 18px; box-shadow: 0 40px 80px rgba(14,42,71,0.3); opacity: 0; }
+      #cel .tela-cel { position: relative; width: 100%; height: 100%; border-radius: 64px; overflow: hidden; background: linear-gradient(160deg, #38689b, #0e2a47 60%, #071b2e); }
+      #cel .dia-cel { position: absolute; top: 58px; left: 0; right: 0; text-align: center; font-size: 24px; color: #dce4ee; }
+      #cel .relogio { position: absolute; top: 122px; left: 0; right: 0; text-align: center; font-family: "Space Grotesk", sans-serif; font-weight: 500; font-size: 112px; color: #ffffff; letter-spacing: -0.02em; line-height: 1; }
+      #notif { position: absolute; left: 22px; right: 22px; top: 290px; padding: 22px 24px; border-radius: 30px; background: rgba(247,248,250,0.97); display: flex; flex-direction: column; gap: 8px; opacity: 0; }
+      #notif .app { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 600; color: #4b5563; letter-spacing: 0.04em; }
+      #notif .app i { width: 34px; height: 34px; border-radius: 9px; background: #ffffff; box-shadow: 0 0 0 1px #e3e6eb; color: #1c4770; display: flex; align-items: center; justify-content: center; }
+      #notif .app svg { width: 22px; height: 22px; }
+      #notif .nt { font-size: 27px; font-weight: 600; color: #0a1826; }
+      #notif .nd { font-size: 22px; color: #4b5563; line-height: 1.35; }
+
+      /* 7. Chamada: o comentário "LOJA" */
+      .coment { position: absolute; left: 90px; width: 860px; z-index: 6; display: flex; align-items: center; gap: 22px; padding: 26px 28px; background: #ffffff; border-radius: 34px; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 26px 50px rgba(4,14,26,0.35); opacity: 0; }
+      .coment .av { width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; background: linear-gradient(145deg, #8faac8, #38689b); }
+      .coment .av svg { width: 46px; height: 46px; color: #ffffff; }
+      #comp { top: 1268px; }
+      #comp .campo { flex: 1; min-width: 0; height: 92px; border-radius: 999px; background: #f1f3f6; display: flex; align-items: center; padding: 0 30px; position: relative; overflow: hidden; }
+      #comp-vazio { position: absolute; left: 30px; top: 27px; font-size: 32px; line-height: 38px; color: #5b6370; }
+      #comp-texto { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 50px; line-height: 1; color: #0e2a47; letter-spacing: 0.02em; }
+      #comp-cursor { width: 4px; height: 52px; background: #38689b; margin-left: 4px; opacity: 0; }
+      #comp .publicar { position: relative; font-size: 32px; font-weight: 600; color: #38689b; opacity: 0.35; }
+      #comp-toque { position: absolute; left: 50%; top: 50%; width: 130px; height: 130px; margin: -65px 0 0 -65px; border-radius: 50%; background: rgba(56,104,155,0.25); opacity: 0; }
+      #postado { top: 1086px; }
+      #postado .txt small { display: block; font-size: 26px; font-weight: 600; color: #0e2a47; }
+      #postado .txt small span { font-weight: 400; color: #5b6370; }
+      #postado .txt b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 56px; font-weight: 700; color: #0e2a47; line-height: 1.05; margin-top: 4px; }
+      #postado .coracao { margin-left: auto; width: 40px; height: 40px; color: #5b6370; flex: none; }
+
+      /* Encerramento (painel azul Nortiq): comenta LOJA ou chama no WhatsApp */
+      #painel-fim { position: absolute; inset: 0; overflow: hidden; z-index: 20; }
+      #painel-fim .azul { position: absolute; inset: 0; background: radial-gradient(1100px 1300px at 75% 15%, #1c4770, #0e2a47 55%, #071b2e); }
+      #brilho-fim { position: absolute; width: 1500px; height: 1500px; left: -900px; top: -300px; border-radius: 50%; background: radial-gradient(circle, rgba(143,170,200,0.22), rgba(143,170,200,0) 65%); }
+      .fim-centro { position: absolute; left: 60px; right: 60px; top: 250px; height: 1350px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+      .fim-marca { display: flex; align-items: center; gap: 30px; }
+      .selo { width: 168px; height: 168px; border-radius: 40px; background: #1c4770; box-shadow: 0 0 0 2px rgba(220,228,238,0.25), 0 30px 60px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; }
+      .selo img { width: 126px; height: 126px; display: block; }
+      .nome { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -0.04em; color: #ffffff; line-height: 1; }
+      .fim-frase { font-size: 64px; line-height: 1.18; color: #ffffff; font-weight: 500; text-align: center; letter-spacing: -0.01em; text-wrap: balance; max-width: 860px; }
+      .fim-chamada { display: flex; flex-direction: column; align-items: center; gap: 22px; margin-top: 6px; }
+      .fim-pilula { padding: 20px 26px 20px 40px; border-radius: 999px; background: #ffffff; color: #0e2a47; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 56px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 18px; }
+      .fim-pilula svg { width: 54px; height: 54px; color: #0e2a47; flex: none; }
+      .fim-pilula .vv { padding: 4px 18px 8px; border-radius: 16px; background: #157347; color: #ffffff; }
+      .fim-ou { font-size: 28px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #8faac8; }
+      .fim-zap { display: flex; align-items: center; gap: 16px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 52px; color: #ffffff; }
+      .fim-zap svg { width: 54px; height: 54px; flex: none; }
+
       /* Legendas: cartão branco, a palavra falada acende em azul */
       .leg { position: absolute; left: 40px; right: 40px; top: 1506px; display: flex; justify-content: center; opacity: 0; }
       .leg > div { display: flex; gap: 4px; padding: 10px 14px; border-radius: 24px; background: #ffffff; box-shadow: 0 0 0 1px rgba(227,230,235,0.9), 0 16px 36px rgba(4,14,26,0.25); font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 58px; line-height: 1.12; letter-spacing: -0.015em; color: #0e2a47; white-space: nowrap; }
@@ -105,6 +215,13 @@
       <div data-layout-allow-overlap class="titulo" id="ti-lembrou">Ninguém <span class="marca azul"><i></i><span class="w">lembrou</span></span></div>
       <div data-layout-allow-overlap class="titulo" id="ti-caderno">No <span class="marca branca"><i></i><span class="w">caderno</span></span></div>
       <div data-layout-allow-overlap class="titulo" id="ti-zap">No <span class="marca verde"><i></i><span class="w">WhatsApp</span></span></div>
+      <div data-layout-allow-overlap class="titulo duas navy" id="ti-ficha">A ficha de<br /><span class="marca azul"><i></i><span class="w">cada cliente</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-avisa">O Nortiq <span class="marca azul"><i></i><span class="w">avisa</span></span></div>
+      <div data-layout-allow-overlap class="titulo navy" id="ti-pronta">Mensagem <span class="marca verde"><i></i><span class="w">pronta</span></span></div>
+      <div data-layout-allow-overlap class="titulo duas navy" id="ti-agenda">Na agenda<br /><span class="marca azul"><i></i><span class="w">do técnico</span></span></div>
+      <div data-layout-allow-overlap class="titulo duas navy" id="ti-lembrete">Lembrete no<br /><span class="marca verde"><i></i><span class="w">celular</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-sua">Na sua <span class="marca azul"><i></i><span class="w">loja?</span></span></div>
+      <div data-layout-allow-overlap class="titulo" id="ti-comenta">Comenta <span class="marca verde"><i></i><span class="w">LOJA</span></span></div>
 
       <div id="palco" data-layout-allow-overflow data-layout-allow-overlap>
         <!-- 1. A loja, desenhada em linhas brancas -->
@@ -201,7 +318,93 @@
         <div id="selo-meio"><img src="assets/logo.png" alt="" /></div>
       </div>
 
+      <!-- 5. Na Nortiq: a ficha da Marta, o aviso da manutenção, a mensagem pronta e a conversa -->
+      <div class="cartao" id="ficha" data-layout-allow-overlap>
+        <div class="ficha-topo li"><span class="av">MO</span><div><div class="nm">Marta Oliveira</div><div class="ds">Cliente desde outubro de 2025 · Taubaté</div></div></div>
+        <div class="bloco li">
+          <div class="rot">EQUIPAMENTO</div>
+          <div class="equip"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg></span><div><div class="a">Aquecedor a gás Rinnai 21 L</div><div class="b">Instalado em 14 de outubro de 2025</div></div></div>
+        </div>
+        <div class="bloco">
+          <div class="rot li">HISTÓRICO</div>
+          <div class="hist li" id="h-compra"><i style="background:#157347"></i><div><div class="a">Orçamento ORC-0312 · venda fechada</div><div class="b">R$ 4.290 · 2 de outubro de 2025</div></div></div>
+          <div class="hist li"><i style="background:#38689b"></i><div><div class="a">Instalação feita</div><div class="b">Técnico Jefferson · 14 de outubro de 2025</div></div></div>
+          <div class="hist" id="h-manut"><i style="background:#c98a1a"></i><div><div class="a">Manutenção anual</div><div class="b">Vence em 14/10</div></div><span class="selo-dias">em 5 dias</span></div>
+        </div>
+      </div>
+      <div class="cartao" id="aviso" data-layout-allow-overlap>
+        <span class="sino"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg></span>
+        <div><div class="at">Manutenção vence em 5 dias</div><div class="ad">Marta Oliveira · Aquecedor a gás Rinnai 21 L · 14/10</div></div>
+        <span class="quando">agora</span>
+      </div>
+      <div class="cartao" id="comunica" data-layout-allow-overlap>
+        <div class="cab"><b>Comunicação</b><span>Marta Oliveira</span></div>
+        <div class="chips"><span class="chip on">Manutenção</span><span class="chip">Retorno</span></div>
+        <div class="rot-msg">Mensagem</div>
+        <div id="texto-msg"></div>
+        <div id="abrir-zap" data-layout-allow-overlap><span id="abrir-toque"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Abrir no WhatsApp<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></div>
+      </div>
+      <div class="cartao" id="conversa" data-layout-allow-overlap>
+        <div class="conv-topo"><span class="avatar">MO</span><div><div class="quem">Marta Oliveira</div><div class="onde">online</div></div></div>
+        <div class="conv-corpo">
+          <div class="balao" id="balao"><div class="msg" id="msg-zap"></div><div class="hora">09:12 <svg id="vistos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg></div></div>
+        </div>
+      </div>
+
+      <!-- 6. A agenda dos técnicos e o lembrete no celular -->
+      <div id="tecnicos">
+        <span class="tecnico"><i style="background:#1f7a6e"></i>Jefferson</span>
+        <span class="tecnico" id="tec-bruno"><i style="background:#7a5aa6"></i>Bruno</span>
+        <span class="tecnico"><i style="background:#a8612b"></i>Diego</span>
+      </div>
+      <div class="cartao" id="semana" data-layout-allow-overlap>
+        <div class="dias">
+          <div class="dia"><b>SEG</b><span>12</span></div><div class="dia"><b>TER</b><span>13</span></div><div class="dia"><b>QUA</b><span>14</span></div><div class="dia"><b>QUI</b><span>15</span></div><div class="dia"><b>SEX</b><span>16</span></div>
+        </div>
+        <div class="horas"><span style="top:10px">08:00</span><span style="top:136px">09:00</span><span style="top:262px">10:00</span><span style="top:388px">11:00</span></div>
+        <div class="grade"></div>
+        <div class="evento ev" style="left:95px;top:100px;height:244px;background:#ddf0ec;border-color:#1f7a6e;color:#145249"><b>Instalação</b>Juliana Prado</div>
+        <div class="evento ev" style="left:269px;top:226px;height:118px;background:#f7eadf;border-color:#a8612b;color:#6e3f1b"><b>Visita técnica</b>Carla</div>
+        <div class="evento ev" style="left:617px;top:100px;height:118px;background:#ddf0ec;border-color:#1f7a6e;color:#145249"><b>Instalação</b>Rafael</div>
+        <div class="evento ev" style="left:791px;top:226px;height:244px;background:#eee8f6;border-color:#7a5aa6;color:#4f3a6e"><b>Revisão</b>Pedro Alves</div>
+        <div class="evento ev" style="left:269px;top:478px;height:118px;background:#ddf0ec;border-color:#1f7a6e;color:#145249"><b>Visita técnica</b>Rafael</div>
+        <div class="evento" id="ev-marta" style="left:443px;top:100px;height:118px;background:#eee8f6;border-color:#7a5aa6;color:#4f3a6e"><b>Manutenção</b>Marta</div>
+      </div>
+      <div id="cel">
+        <div class="tela-cel">
+          <div class="dia-cel">quarta-feira, 14 de outubro</div>
+          <div class="relogio">07:30</div>
+          <div id="notif">
+            <div class="app"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></i>GOOGLE AGENDA · agora</div>
+            <div class="nt">Manutenção · Marta Oliveira</div>
+            <div class="nd">Hoje, 08:00 · Rua dos Ipês, 48</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Chamada: o comentário LOJA -->
+      <div class="coment" id="postado" data-layout-allow-overlap><span class="av"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0Z"/></svg></span><div class="txt"><small>você <span>· agora</span></small><b>LOJA</b></div>
+        <svg class="coracao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-9.3-9.2C1.4 7.5 3.6 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.2 0 5.4 3 4.1 6.3C19.5 15.4 12 20 12 20Z"/></svg></div>
+      <div class="coment" id="comp" data-layout-allow-overlap><span class="av"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0Z"/></svg></span>
+        <div class="campo"><span id="comp-vazio">Adicione um comentário…</span><span id="comp-texto"></span><span id="comp-cursor"></span></div>
+        <span class="publicar"><span id="comp-toque"></span>Publicar</span></div>
+
       <div id="legendas" data-layout-allow-overlap data-layout-allow-occlusion></div>
+
+      <!-- Encerramento: o painel azul sobe -->
+      <div id="painel-fim" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
+        <div class="azul"></div>
+        <div id="brilho-fim"></div>
+        <div class="fim-centro" id="m-fim">
+          <div class="fim-marca"><div class="selo" id="selo-fim"><img src="assets/logo.png" alt="" /></div><div class="nome" id="nome-fim">Nortiq</div></div>
+          <div class="fim-frase" id="frase-fim">Gestão inteligente para sua loja.</div>
+          <div class="fim-chamada">
+            <div class="fim-pilula" id="pilula-fim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12Z"/></svg>Comenta <span class="vv">LOJA</span></div>
+            <div class="fim-ou" id="ou-fim">ou chame no WhatsApp</div>
+            <div class="fim-zap" id="zap-fim"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#1f9d55" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2c1.9 1 4.1 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Z"/><path fill="#ffffff" d="M12 9.6c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.7 4.3 6.7 5.8 3.3 1.3 4 1 4.7 1 .7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5l-2.7-1.3c-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.3 1.5-.2.3-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7L12 9.6Z"/></svg>(11) 93472-7720</div>
+          </div>
+        </div>
+      </div>
 
       <!-- Som: a voz do Paulo, a trilha original (a batida entra no Nortiq) e os efeitos -->
       <audio id="voz" src="assets/voz.wav" data-start="0" data-duration="32.2" data-track-index="9" data-volume="1"></audio>
@@ -221,6 +424,28 @@
       <audio id="sfx-notif" src="assets/sfx/notification.mp3" data-start="13.2" data-duration="1.5" data-track-index="15" data-volume="0.16"></audio>
       <audio id="sfx-nortiq" src="assets/sfx/impact-bass-1.mp3" data-start="14.7" data-duration="2.1" data-track-index="16" data-volume="0.14"></audio>
       <audio id="sfx-wipe-nortiq" src="assets/sfx/whoosh.mp3" data-start="14.58" data-duration="0.57" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="sfx-ficha" src="assets/sfx/whoosh.mp3" data-start="15.55" data-duration="0.57" data-track-index="17" data-volume="0.14"></audio>
+      <audio id="sfx-compra" src="assets/sfx/pop.mp3" data-start="17.45" data-duration="0.72" data-track-index="18" data-volume="0.12"></audio>
+      <audio id="sfx-manut" src="assets/sfx/pop.mp3" data-start="18.8" data-duration="0.72" data-track-index="19" data-volume="0.13"></audio>
+      <audio id="sfx-aviso" src="assets/sfx/notification.mp3" data-start="20.14" data-duration="1.5" data-track-index="20" data-volume="0.18"></audio>
+      <audio id="sfx-comunica" src="assets/sfx/whoosh.mp3" data-start="21.18" data-duration="0.57" data-track-index="21" data-volume="0.13"></audio>
+      <audio id="sfx-abrir" src="assets/sfx/click.mp3" data-start="22.46" data-duration="0.36" data-track-index="22" data-volume="0.18"></audio>
+      <audio id="sfx-conversa" src="assets/sfx/whoosh.mp3" data-start="22.66" data-duration="0.57" data-track-index="23" data-volume="0.1"></audio>
+      <audio id="sfx-balao" src="assets/sfx/pop.mp3" data-start="22.96" data-duration="0.72" data-track-index="24" data-volume="0.12"></audio>
+      <audio id="sfx-agenda" src="assets/sfx/whoosh.mp3" data-start="23.94" data-duration="0.57" data-track-index="25" data-volume="0.14"></audio>
+      <audio id="sfx-cai" src="assets/sfx/pop.mp3" data-start="25.58" data-duration="0.72" data-track-index="26" data-volume="0.18"></audio>
+      <audio id="sfx-tecnico" src="assets/sfx/click.mp3" data-start="26.25" data-duration="0.36" data-track-index="27" data-volume="0.1"></audio>
+      <audio id="sfx-cel" src="assets/sfx/whoosh.mp3" data-start="26.78" data-duration="0.57" data-track-index="28" data-volume="0.13"></audio>
+      <audio id="sfx-lembrete" src="assets/sfx/notification.mp3" data-start="27.43" data-duration="1.5" data-track-index="29" data-volume="0.18"></audio>
+      <audio id="sfx-volta" src="assets/sfx/whoosh.mp3" data-start="28.36" data-duration="0.57" data-track-index="30" data-volume="0.15"></audio>
+      <audio id="sfx-redesenha" src="assets/sfx/sparkle.mp3" data-start="28.6" data-duration="1.6" data-track-index="31" data-volume="0.07"></audio>
+      <audio id="sfx-comenta" src="assets/sfx/pop.mp3" data-start="30.27" data-duration="0.72" data-track-index="32" data-volume="0.12"></audio>
+      <audio id="sfx-tecla-1" src="assets/sfx/click.mp3" data-start="30.98" data-duration="0.36" data-track-index="33" data-volume="0.08"></audio>
+      <audio id="sfx-tecla-2" src="assets/sfx/click.mp3" data-start="31.1" data-duration="0.36" data-track-index="34" data-volume="0.08"></audio>
+      <audio id="sfx-publica" src="assets/sfx/click.mp3" data-start="31.32" data-duration="0.36" data-track-index="35" data-volume="0.18"></audio>
+      <audio id="sfx-publicado" src="assets/sfx/pop.mp3" data-start="31.44" data-duration="0.72" data-track-index="36" data-volume="0.12"></audio>
+      <audio id="sfx-painel" src="assets/sfx/whoosh.mp3" data-start="32.03" data-duration="0.57" data-track-index="37" data-volume="0.18"></audio>
+      <audio id="sfx-fim" src="assets/sfx/chime.mp3" data-start="32.38" data-duration="1.9" data-track-index="38" data-volume="0.3"></audio>
     </div>
 
     <script>
@@ -389,6 +614,110 @@
       tl.fromTo("#selo-meio", { opacity: 0, scale: 0.4, rotation: -12 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.8)" }, n0 + 0.05);
       tl.fromTo("#m1", { x: 0, y: 0 }, { x: -120, y: 140, duration: 8, ease: "sine.inOut" }, n0);
       tl.fromTo("#m2", { x: 0, y: 0 }, { x: 140, y: -100, duration: 8, ease: "sine.inOut" }, n0);
+
+      // ---------- 5. Na Nortiq: a ficha de cada cliente ----------
+      const tCada = w("nortiq", "cada"), tComprou = w("nortiq", "comprou"), tManut = w("nortiq", "manutenção");
+      const tSist = w("nortiq", "sistema"), tAvisa = w("nortiq", "avisa"), tMsg = w("nortiq", "mensagem"), tPront = w("nortiq", "prontinha"), tWa = w("nortiq", "whatsapp");
+      const a0 = CENA.agenda.ini, ch0 = CENA.chamada.ini;
+      tl.to("#selo-meio", { y: -300, scale: 0.35, opacity: 0, duration: 0.4, ease: "power3.in" }, tCada - 0.2);
+      titulo("#ti-ficha", tCada, tSist - 0.2);
+      tl.fromTo("#ficha", { opacity: 0, y: 240, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: O }, tCada - 0.1);
+      tl.fromTo("#ficha .li", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: O, stagger: 0.11 }, tCada + 0.15);
+      tl.fromTo("#ficha", { scale: 1 }, { scale: 1.03, duration: tSist - tCada - 0.4, ease: "none", immediateRender: false }, tCada + 0.4);
+      // "com o que comprou": a venda acende
+      tl.to("#h-compra", { backgroundColor: "rgba(232,244,238,1)", boxShadow: "inset 0 0 0 2px rgba(21,115,71,0.45)", duration: 0.25, ease: O }, tComprou - 0.1);
+      tl.fromTo("#h-compra", { scale: 1 }, { scale: 1.04, duration: 0.16, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tComprou - 0.1);
+      // "chegou a época da manutenção": a manutenção entra com o selo dos dias
+      tl.to("#h-compra", { backgroundColor: "rgba(232,244,238,0)", boxShadow: "inset 0 0 0 2px rgba(21,115,71,0)", duration: 0.3 }, tManut - 0.35);
+      tl.fromTo("#h-manut", { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(1.6)" }, tManut - 0.15);
+      tl.fromTo("#h-manut .selo-dias", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.4)" }, tManut + 0.25);
+
+      // "o sistema avisa": o aviso cai por cima e a ficha desce
+      titulo("#ti-avisa", tSist, tMsg - 0.2);
+      tl.to("#ficha", { y: 170, duration: 0.45, ease: "power3.inOut" }, tSist + 0.05);
+      tl.fromTo("#aviso", { opacity: 0, y: -170 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.5)" }, tSist + 0.18);
+      tl.fromTo("#aviso .sino", { rotation: 0 }, { rotation: 16, duration: 0.07, yoyo: true, repeat: 5, ease: "sine.inOut", transformOrigin: "50% 12%", immediateRender: false }, tAvisa);
+
+      // "a mensagem já sai prontinha": o modelo de manutenção já vem escrito
+      const MSG = "Olá Marta, tudo bem? Aqui é Rogério, da Casa do Aquecedor. Está chegando a hora da manutenção do seu aquecedor a gás Rinnai 21 L. Quer agendar uma visita do técnico?";
+      document.getElementById("texto-msg").innerHTML = MSG.split(" ").map((p) => `<span>${p}</span>`).join(" ");
+      document.getElementById("msg-zap").textContent = MSG;
+      const nPal = MSG.split(" ").length;
+      tl.to(["#ficha", "#aviso"], { opacity: 0, x: -280, duration: 0.3, ease: "power3.in", stagger: 0.04 }, tMsg - 0.42);
+      titulo("#ti-pronta", tMsg, a0 - 0.2);
+      tl.fromTo("#comunica", { opacity: 0, x: 320 }, { opacity: 1, x: 0, duration: 0.42, ease: O }, tMsg - 0.07);
+      tl.fromTo("#texto-msg span", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.12, ease: O, stagger: (tPront + 0.25 - tMsg) / nPal }, tMsg + 0.15);
+      // "no WhatsApp": toca em Abrir no WhatsApp e a conversa abre com a mensagem
+      tl.fromTo("#abrir-zap", { scale: 1 }, { scale: 0.96, duration: 0.1, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, tWa - 0.3);
+      tl.fromTo("#abrir-toque", { opacity: 0.9, scale: 0.2 }, { opacity: 0, scale: 2.4, duration: 0.45, ease: "power2.out", immediateRender: false }, tWa - 0.3);
+      tl.to("#comunica", { opacity: 0, scale: 0.94, y: -40, duration: 0.2, ease: "power2.in" }, tWa - 0.16);
+      tl.fromTo("#conversa", { opacity: 0, y: 130 }, { opacity: 1, y: 0, duration: 0.4, ease: O }, tWa + 0.05);
+      tl.fromTo("#balao", { opacity: 0, scale: 0.6, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)", transformOrigin: "100% 100%" }, tWa + 0.2);
+      tl.to("#vistos", { color: "#3a8fd6", duration: 0.2 }, tWa + 0.75);
+
+      // ---------- 6. Agenda: o serviço cai na agenda do técnico ----------
+      const tCai = w("agenda", "cai"), tTec = w("agenda", "técnico"), tLemb = w("agenda", "lembrete"), tCel = w("agenda", "celular");
+      tl.to("#conversa", { opacity: 0, y: -60, duration: 0.3, ease: "power2.in" }, a0 - 0.22);
+      titulo("#ti-agenda", w("agenda", "e"), tLemb - 0.22);
+      tl.fromTo(".tecnico", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(1.8)", stagger: 0.08 }, a0 + 0.05);
+      tl.fromTo("#semana", { opacity: 0, y: 160 }, { opacity: 1, y: 0, duration: 0.5, ease: O }, a0 - 0.05);
+      tl.fromTo("#semana .ev", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)", stagger: 0.07 }, a0 + 0.3);
+      // "já cai na agenda": a manutenção da Marta cai na coluna de quarta, na cor do Bruno
+      tl.fromTo("#ev-marta", { opacity: 0, y: -420, rotation: -6 }, { opacity: 1, y: 0, rotation: 0, duration: 0.5, ease: "bounce.out" }, tCai - 0.25);
+      tl.fromTo("#ev-marta", { boxShadow: "0 0 0 0px rgba(122,90,166,0.55)" }, { boxShadow: "0 0 0 16px rgba(122,90,166,0)", duration: 0.6, ease: "power2.out" }, tCai + 0.2);
+      tl.to("#tec-bruno", { backgroundColor: "#eee8f6", boxShadow: "0 0 0 3px #7a5aa6", duration: 0.2 }, tTec - 0.08);
+      tl.fromTo("#tec-bruno", { scale: 1 }, { scale: 1.12, duration: 0.18, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tTec - 0.08);
+      tl.fromTo("#semana", { scale: 1 }, { scale: 1.03, duration: tLemb - a0 - 0.8, ease: "none", immediateRender: false }, a0 + 0.5);
+      // "com lembrete no celular dele": o celular sobe com o aviso do Google Agenda
+      tl.to(["#semana", ".tecnico"], { opacity: 0, y: -90, duration: 0.25, ease: "power2.in" }, tLemb - 0.38);
+      titulo("#ti-lembrete", tLemb, ch0 - 0.22);
+      tl.fromTo("#cel", { opacity: 0, y: 520 }, { opacity: 1, y: 0, duration: 0.5, ease: O }, tLemb - 0.12);
+      tl.fromTo("#notif", { opacity: 0, y: -60, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.7)" }, tCel - 0.05);
+      tl.fromTo("#cel", { rotation: 0 }, { rotation: 2, duration: 0.06, yoyo: true, repeat: 5, ease: "sine.inOut", immediateRender: false }, tCel + 0.1);
+
+      // ---------- 7. Chamada: a loja do começo volta e o comentário LOJA ----------
+      const tQuer = w("chamada", "quer"), tCom = w("chamada", "comenta"), tLoja = w("chamada", "loja", 1);
+      tl.to("#cel", { opacity: 0, y: 420, duration: 0.35, ease: "power2.in" }, ch0 - 0.25);
+      tl.set("#fundo-escuro", { visibility: "visible" }, ch0 - 0.3);
+      tl.to("#fundo-claro", { clipPath: "circle(0px at 540px 928px)", duration: 0.5, ease: "power3.inOut" }, ch0 - 0.15);
+      tl.fromTo("#quadriculado", { x: 72, y: 144 }, { x: 0, y: 0, duration: DUR - ch0, ease: "none", immediateRender: false }, ch0);
+      titulo("#ti-sua", tQuer, tCom - 0.15);
+      tl.set("#loja", { opacity: 1, scale: 0.84, y: -80 }, ch0);
+      tl.set("#placa", { opacity: 0 }, ch0);
+      const tracos = document.querySelectorAll("#loja .traco path");
+      tl.fromTo(tracos, { strokeDashoffset: (i, el) => parseFloat(el.style.strokeDasharray) }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.inOut", stagger: 0.04, immediateRender: false }, ch0);
+      tl.fromTo("#placa", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", immediateRender: false }, ch0 + 0.55);
+      tl.fromTo("#loja", { scale: 0.84 }, { scale: 0.88, duration: tLoja - ch0, ease: "none", immediateRender: false }, ch0 + 0.6);
+      titulo("#ti-comenta", tCom, null);
+      tl.fromTo("#comp", { opacity: 0, y: 140 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.4)" }, tCom - 0.05);
+      tl.fromTo("#comp-cursor", { opacity: 1 }, { opacity: 0, duration: 0.22, ease: "steps(1)", yoyo: true, repeat: 5, immediateRender: false }, tCom + 0.1);
+      // "LOJA": as letras entram uma a uma e a placa acende
+      const tipo = { n: 0 };
+      const elTexto = document.getElementById("comp-texto");
+      const mostraTexto = () => { elTexto.textContent = "LOJA".slice(0, Math.round(tipo.n)); };
+      tl.to("#comp-vazio", { opacity: 0, duration: 0.05 }, tLoja - 0.04);
+      tl.fromTo(tipo, { n: 0 }, { n: 4, duration: 0.22, ease: "none", onUpdate: mostraTexto }, tLoja - 0.02);
+      tl.to("#comp .publicar", { opacity: 1, duration: 0.12 }, tLoja + 0.05);
+      tl.to("#placa", { color: "#6fd39a", duration: 0.2 }, tLoja);
+      tl.fromTo("#placa", { scale: 1 }, { scale: 1.14, duration: 0.16, yoyo: true, repeat: 1, ease: "sine.out", immediateRender: false }, tLoja);
+      // publica: o comentário sobe e o campo volta vazio
+      tl.fromTo("#comp-toque", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 1.5, duration: 0.4, ease: "power2.out", immediateRender: false }, tLoja + 0.34);
+      tl.fromTo("#postado", { opacity: 0, y: 70, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.6)" }, tLoja + 0.46);
+      tl.to(tipo, { n: 0, duration: 0.01, ease: "none", onUpdate: mostraTexto }, tLoja + 0.46);
+      tl.to("#comp-vazio", { opacity: 1, duration: 0.1 }, tLoja + 0.48);
+      tl.to("#comp .publicar", { opacity: 0.35, duration: 0.1 }, tLoja + 0.48);
+
+      // ---------- Encerramento: o painel azul sobe ----------
+      const tP = CENA.chamada.fim - 0.15;
+      tl.fromTo("#painel-fim", { yPercent: 100 }, { yPercent: 0, duration: 0.48, ease: "power3.inOut" }, tP);
+      tl.fromTo("#brilho-fim", { x: 700, y: 900 }, { x: 300, y: 300, duration: DUR - tP, ease: "sine.inOut" }, tP);
+      tl.fromTo("#selo-fim", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, tP + 0.3);
+      tl.fromTo("#nome-fim", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: O }, tP + 0.38);
+      tl.fromTo("#frase-fim", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: O }, tP + 0.54);
+      tl.fromTo("#pilula-fim", { opacity: 0, y: 20, scale: 0.95 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, tP + 0.83);
+      tl.fromTo(["#ou-fim", "#zap-fim"], { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: O, stagger: 0.08 }, tP + 1.08);
+      tl.fromTo("#m-fim", { scale: 1 }, { scale: 1.025, duration: DUR - tP - 0.28, ease: "none" }, tP + 0.28);
+      tl.set(["#comp", "#postado", "#ti-comenta", "#palco"], { visibility: "hidden" }, tP + 0.5);
 
       // Legendas: o cartão entra, a palavra falada acende e volta
       blocos.forEach((b) => {
