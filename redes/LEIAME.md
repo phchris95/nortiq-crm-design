@@ -7,3 +7,11 @@
 | `nortiq-capa-destaque.png` | Capa do destaque "Sites" no Instagram | 1080 × 1920 |
 
 Feitas com o logo de `assets/logo-original.jpg`, o azul Nortiq e as fontes do padrão de vídeo (`video/ESTILO.md`).
+
+## Carrosséis (`carrosseis/`)
+
+- `carrosseis.html` tem os dois carrosséis, cada lâmina em 1080 × 1350 (4:5):
+  - **5 sinais de que o seu negócio precisa de um site** (`png/sinais-site-1..7.png`);
+  - **O que o Nortiq CRM faz** (`png/nortiq-crm-1..7.png`), com as telas reais do sistema, as mesmas do site nortiqtec.com.br (`img/crm-*.png`).
+- Para gerar de novo, na raiz do repositório: `node redes/carrosseis/fotografar.js`.
+- Mesma identidade dos vídeos e stories: azul Nortiq, Space Grotesk e IBM Plex Sans. Nada importante a menos de 70px das bordas, porque a grade do perfil corta as laterais.
