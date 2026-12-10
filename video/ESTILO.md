@@ -19,6 +19,9 @@ Este é o estilo aprovado em 03/10/2026 para os vídeos de apresentação do Nor
 | `reels-conta-9x16/` | Reels do roteiro 3 ("a conta do dono de loja", 34,6 s) com a voz do Paulo: a conta de quem não volta, a ficha da cliente no CRM, o aviso de manutenção, a mensagem pronta para o WhatsApp, a agenda do técnico, o lembrete no celular e a chamada "comenta LOJA". Os dados são de exemplo (Casa do Aquecedor, Marta Oliveira). `gancho-b.sh` monta a versão com o gancho B, com alguns títulos do meio diferentes, usando o `gancho_b.py` (efeitos e trilha andam junto com a voz). |
 | `reels-preco-9x16/` | Reels do roteiro 5 ("foi mesmo o preço?", 29,4 s) com a voz do Paulo: o relatório do mês do CRM, o que vendeu, o que perdeu e os motivos das perdas, e a chamada "comenta RELATÓRIO". Os valores são de exemplo. `gancho-b.sh` monta a versão com o gancho B, com alguns títulos do meio diferentes, usando o `gancho_b.py` (efeitos e trilha andam junto com a voz). |
 
+| `reels-texto-9x16/` | Três Reels só com texto e música, sem voz (21,1 s cada): "3 sinais de que a sua loja precisa de um sistema" (`sinais`, chamada "comente LOJA"), "o que um bom site precisa ter" (`checklist`) e "um link só" (`link`), os dois de site com o WhatsApp no fim. O `montar.py` gera as três pastas (gancho no painel azul, miolo em cenas claras, encerramento azul; trilha do `trilha_reels.py` com a batida no fim do gancho) e o `renderizar.sh` confere, renderiza e finaliza. |
+| `stories-lancamento-9x16/` | Os 8 stories do lançamento (PNG 1080×1920): véspera, "é hoje", o que a gente faz, o site da Salure, o Nortiq CRM, enquete, caixa de perguntas e WhatsApp. Os espaços vazios são para as figurinhas do Instagram. Gere com `node video/stories-lancamento-9x16/fotografar.js`. |
+
 ## Identidade (não mudar)
 
 - **Cores:**
