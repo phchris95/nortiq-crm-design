@@ -10,8 +10,9 @@ Feitas com o logo de `assets/logo-original.jpg`, o azul Nortiq e as fontes do pa
 
 ## Carrosséis (`carrosseis/`)
 
-- `carrosseis.html` tem os dois carrosséis, cada lâmina em 1080 × 1350 (4:5):
+- `carrosseis.html` tem os carrosséis, cada lâmina em 1080 × 1350 (4:5):
   - **5 sinais de que o seu negócio precisa de um site** (`png/sinais-site-1..7.png`);
   - **O que o Nortiq CRM faz** (`png/nortiq-crm-1..7.png`), com as telas reais do sistema, as mesmas do site nortiqtec.com.br (`img/crm-*.png`).
+  - **Prazer, Nortiq** (`png/prazer-nortiq-1..5.png`), o post de apresentação para fixar no perfil.
 - Para gerar de novo, na raiz do repositório: `node redes/carrosseis/fotografar.js`.
 - Mesma identidade dos vídeos e stories: azul Nortiq, Space Grotesk e IBM Plex Sans. Nada importante a menos de 70px das bordas, porque a grade do perfil corta as laterais.
