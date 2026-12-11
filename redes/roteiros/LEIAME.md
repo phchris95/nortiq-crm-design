@@ -11,7 +11,7 @@ Toda segunda de manhã uma tarefa agendada procura vídeos curtos que viralizara
    - Se a execução automática não puder gastar crédito, use o que as buscas anteriores já trouxeram, sem gastar nada, e avise o Paulo.
 2. **Busca:** Reels e TikToks em português (`descriptionLanguage: ["pt"]`), últimos 30 dias. Alterne o assunto a cada semana:
    - **Site:** donos de pequenos negócios locais no Brasil (salões, nail designers, barbearias, clínicas, confeitarias, prestadores de serviço). Ângulos: site, Google, WhatsApp, agenda cheia, fotos, avaliações, datas especiais.
-   - **CRM:** fale com o **dono de loja** em geral, sem citar um ramo só (decisão do Paulo em 05/12/2026). As lojas de aquecedor e hidráulica ficam para a prospecção direta, que o Paulo faz; o Instagram só abre para outros ramos quando ele decidir. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
+   - **CRM:** fale com o **dono de loja** em geral, sem citar um ramo só (decisão do Paulo em 05/12/2026, repetida em 11/12/2026). O sistema é **"para lojas"** ou **"para a sua loja"**. Não escreva "aquecedor", "aquecedores", "bombas", "pressurizadores", "aquecimento solar" nem "hidráulica" em roteiro, post, carrossel, story, legenda, hashtag ou resposta do direct. As lojas de aquecedor ficam para a prospecção direta, que o Paulo faz; um post para um ramo só sai quando ele pedir. Ângulos: orçamento esquecido, cliente que some, manutenção e garantia, técnico na rua, estoque em planilha.
 3. **Escolha** 2 ou 3 vídeos que tenham muito mais views que a média do perfil e que o Paulo consiga fazer: falando para a câmera, tela gravada ou voz por cima de animação. Não repita os perfis da lista abaixo.
 4. **Roteiros:** escreva dois, cada um com **dois ganchos** (A e B): só a primeira frase muda, o resto do vídeo é igual.
    - Um com o Paulo falando para a câmera.
@@ -50,7 +50,7 @@ O perfil @nort.iq vende os dois serviços abaixo. Mais para frente entram automa
   - resultados de clientes.
 
 ### Nortiq CRM
-- Sistema por assinatura para **lojas de aquecedores e hidráulica**: orçamentos do pedido à instalação, clientes com manutenção e garantia (avisa e deixa a mensagem pronta para o WhatsApp), agenda dos técnicos no Google Agenda, estoque com a planilha que a loja já usa, faturamento, metas e relatórios.
+- Sistema por assinatura **para lojas** (nunca cite um ramo; veja a regra do CRM no passo 2): orçamentos do pedido à instalação, clientes com manutenção e garantia (avisa e deixa a mensagem pronta para o WhatsApp), agenda da equipe no Google Agenda, estoque com a planilha que a loja já usa, faturamento, metas e relatórios.
 - Abre no navegador e no celular, até sem internet. Cada loja vê só os próprios dados.
 - **Como vende:** a pessoa chama no WhatsApp e o Paulo mostra o sistema funcionando. O site é nortiqtec.com.br.
 - O preço não vai no vídeo.

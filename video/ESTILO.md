@@ -32,6 +32,7 @@ Este é o estilo aprovado em 03/10/2026 para os vídeos de apresentação do Nor
 - **Fontes:** Space Grotesk 700 nos títulos e nos números, IBM Plex Sans no resto. As fontes ficam em `assets/fonts` e não vêm da internet.
 - **Logo:** o selo azul com o logo (`assets/logo.png`) e o nome "Nortiq" ao lado.
 - **Telas:** cartões brancos com cantos arredondados e sombra leve, iguais aos do sistema. Use as telas e os dados de exemplo que já existem: Juliana Prado, Marta Oliveira, os técnicos Jefferson, Bruno e Diego. **Nunca mostre uma função que o sistema não tem.**
+- **Público do CRM:** nos textos, o sistema é "para lojas" ou "para a sua loja". Não escreva o ramo (aquecedores, bombas, solar, hidráulica) em título, legenda ou hashtag; os dados de exemplo das telas podem continuar. Post para um ramo só, apenas quando o Paulo pedir (decisão de 05/12 e 11/12/2026).
 - **Visual:** limpo e profissional. Fundo claro com duas manchas suaves de azul, sem exagero futurista.
 
 ## Roteiro: problema → organização → controle → resultado
