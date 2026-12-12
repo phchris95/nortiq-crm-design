@@ -72,7 +72,7 @@
             <span style="display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; border-radius:50%; background:var(--surface-sunken); color:var(--text-muted)"><x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Icon" name="archive" size="{{ 22 }}" hint-size="22px,22px"></x-import></span>
             <div style="display:grid; gap:8px">
               <span style="font:var(--type-title); color:var(--text-strong)">Assinatura encerrada</span>
-              <span style="font:var(--type-body); color:var(--text-body); line-height:1.6">A assinatura da Casa do Aquecedor terminou em 30/09. Os dados da loja continuam guardados até 29/12. Para voltar a usar, fale com a equipe Nortiq.</span>
+              <span style="font:var(--type-body); color:var(--text-body); line-height:1.6">A assinatura da Loja Modelo terminou em 30/09. Os dados da loja continuam guardados até 29/12. Para voltar a usar, fale com a equipe Nortiq.</span>
             </div>
             <sc-if value="{{ encCopiaShow }}" hint-placeholder-val="{{ false }}">
               <div role="status" style="display:flex; gap:10px; align-items:flex-start; padding:12px 14px; border-radius:var(--radius-md); background:var(--status-success-bg); color:var(--status-success-fg); font:var(--type-caption); font-weight:600; line-height:1.5">
@@ -355,7 +355,7 @@
               <span style="font-family:var(--font-display); font-weight:700; font-size:18px; letter-spacing:-0.03em; color:var(--text-strong)">Nortiq</span>
             </div>
             <span style="font-family:var(--font-display); font-weight:700; font-size:20px; color:var(--text-strong)">Olá, Rogério</span>
-            <span style="font:var(--type-body); color:var(--text-body); line-height:1.6">Recebemos um pedido para criar uma nova senha na conta da <span style="font-weight:600">Casa do Aquecedor</span> ({{ loginSlug }}.nortiqtec.com.br). Use o botão abaixo.</span>
+            <span style="font:var(--type-body); color:var(--text-body); line-height:1.6">Recebemos um pedido para criar uma nova senha na conta da <span style="font-weight:600">Loja Modelo</span> ({{ loginSlug }}.nortiqtec.com.br). Use o botão abaixo.</span>
             <div>
               <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Button" size="lg" onClick="{{ rs.abrirLink }}" hint-size="220px,52px">Criar nova senha</x-import>
             </div>
@@ -384,7 +384,7 @@
           <div style="display:grid; gap:16px">
             <div style="display:grid; gap:4px">
               <span style="font:var(--type-title); color:var(--text-strong)">Crie uma nova senha</span>
-              <span style="font:var(--type-caption); color:var(--text-muted)">Casa do Aquecedor · {{ loginSlug }}.nortiqtec.com.br</span>
+              <span style="font:var(--type-caption); color:var(--text-muted)">Loja Modelo · {{ loginSlug }}.nortiqtec.com.br</span>
             </div>
             <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" id="rd-email" label="E-mail de acesso" value="{{ rs.email }}" icon="mail" full-width="{{ true }}" read-only="{{ true }}" hint-size="100%,70px"></x-import>
             <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" id="rd-pw1" label="Nova senha" type="password" value="{{ sn.pw1 }}" onChange="{{ sn.onPw1 }}" icon="lock" auto-complete="new-password" full-width="{{ true }}" hint-size="100%,70px"></x-import>
@@ -1848,12 +1848,12 @@
                     <span style="font:var(--type-caption); color:var(--text-muted)">Aparecem nos orçamentos enviados e nas mensagens para clientes.</span>
                   </div>
                   <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px">
-                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Nome da loja" default-value="Casa do Aquecedor" full-width="{{ true }}" hint-size="100%,70px"></x-import>
-                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Razão social" default-value="R. Tavares Aquecedores e Hidráulica Ltda." full-width="{{ true }}" hint-size="100%,70px"></x-import>
+                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Nome da loja" default-value="Loja Modelo" full-width="{{ true }}" hint-size="100%,70px"></x-import>
+                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Razão social" default-value="R. Tavares Comércio Ltda." full-width="{{ true }}" hint-size="100%,70px"></x-import>
                     <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="CNPJ" default-value="34.218.907/0001-52" full-width="{{ true }}" hint-size="100%,70px"></x-import>
-                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Instagram" default-value="@casadoaquecedor.sjc" icon="instagram" full-width="{{ true }}" hint-size="100%,70px"></x-import>
+                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Instagram" default-value="@lojamodelo.sjc" icon="instagram" full-width="{{ true }}" hint-size="100%,70px"></x-import>
                     <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Endereço da loja" default-value="Av. Andrômeda, 1.520 · Jardim Satélite · São José dos Campos/SP" full-width="{{ true }}" wrapper-style="{{ fullRow }}" hint-size="100%,70px"></x-import>
-                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Endereço de acesso" value="casadoaquecedor" suffix=".nortiqtec.com.br" read-only="{{ true }}" hint="Só a sua equipe entra por aqui" full-width="{{ true }}" wrapper-style="{{ fullRow }}" hint-size="100%,90px"></x-import>
+                    <x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Input" label="Endereço de acesso" value="lojamodelo" suffix=".nortiqtec.com.br" read-only="{{ true }}" hint="Só a sua equipe entra por aqui" full-width="{{ true }}" wrapper-style="{{ fullRow }}" hint-size="100%,90px"></x-import>
                   </div>
                   <div><x-import component-from-global-scope="NortiqDesignSystem_5a3b8e.Button" onClick="{{ saveProfile }}" hint-size="140px,44px">Salvar alterações</x-import></div>
                 </div>
@@ -5058,7 +5058,7 @@ const emptyPf=()=>({nome:'',cat:'Aquecedor a gás',sku:'',custo:'',venda:'',qtd:
 const emptyIm=()=>({step:1,fileName:'',rows:[],map:{},err:'',loading:false,atualizar:true});
 
 // ---------- Relatórios ----------
-const LOJA={nome:'Casa do Aquecedor',razao:'R. Tavares Aquecedores e Hidráulica Ltda.',cnpj:'34.218.907/0001-52',tel:'(12) 99640-2218',email:'rogerio@casadoaquecedor.com.br',endereco:'Av. Andrômeda, 1.520 · Jardim Satélite · São José dos Campos/SP'};
+const LOJA={nome:'Loja Modelo',razao:'R. Tavares Comércio Ltda.',cnpj:'34.218.907/0001-52',tel:'(12) 99640-2218',email:'rogerio@lojamodelo.com.br',endereco:'Av. Andrômeda, 1.520 · Jardim Satélite · São José dos Campos/SP'};
 const RP_SECOES=[
  {id:'resumo',label:'Resumo do período',desc:'Receitas, despesas, sobra e meta do mês'},
  {id:'vendas',label:'Vendas fechadas',desc:'Orçamentos que viraram venda, com valor'},
@@ -5081,7 +5081,7 @@ const TEC_CORES=[{n:1,nome:'Verde-azulado',cor:'var(--tech-1, #1F7A6E)',bg:'var(
 const TECNICOS=[{id:'jefferson',nome:'Jefferson',n:1,cor:TEC_CORES[0].cor,bg:TEC_CORES[0].bg},{id:'alan',nome:'Alan',n:2,cor:TEC_CORES[1].cor,bg:TEC_CORES[1].bg}];
 const LOJA_COR={cor:'var(--agenda-loja, var(--navy-500))',bg:'var(--agenda-loja-bg, var(--navy-100))'};
 const GOOGLE_BG='repeating-linear-gradient(135deg, var(--agenda-google-bg, var(--gray-100)) 0 6px, var(--gray-0) 6px 12px)';
-const GOOGLE_CONTA='rogerio@casadoaquecedor.com.br';
+const GOOGLE_CONTA='rogerio@lojamodelo.com.br';
 const AG_TIPOS=['Visita técnica','Instalação','Manutenção','Retorno ao cliente','Outro'];
 // Atendimentos criados no CRM (fonte da verdade). google:true = já enviado para o Google Agenda.
 const AGENDA0=[
@@ -5246,7 +5246,7 @@ const FIN=[
 const ACCOUNTS=[
  {nome:'Aquece Vale Aquecedores',slug:'aquecevale',cidade:'Taubaté/SP',users:1,desde:'09/2026',status:'Aguardando pagamento',nota:'Cobrança enviada em 21/09',dono:'Sérgio Almeida',email:'sergio@aquecevale.com.br',tel:'(12) 99112-3344',criada:'21/09'},
  {nome:'Hidrotec Jacareí',slug:'hidrotecjacarei',cidade:'Jacareí/SP',users:1,desde:'09/2026',status:'Convite enviado',nota:'Pago em 21/09 · senha ainda não criada',dono:'Patrícia Rocha',email:'patricia@hidrotec.com.br',tel:'(12) 98877-6655',criada:'20/09',pago:'21/09'},
- {nome:'Casa do Aquecedor',slug:'casadoaquecedor',plano:'profissional',cidade:'São José dos Campos/SP',users:3,desde:'03/2025',status:'Em dia',nota:'Pago em 01/09',dono:'Rogério Tavares',email:'rogerio@casadoaquecedor.com.br',tel:'(12) 99640-2218'},
+ {nome:'Loja Modelo',slug:'lojamodelo',plano:'profissional',cidade:'São José dos Campos/SP',users:3,desde:'03/2025',status:'Em dia',nota:'Pago em 01/09',dono:'Rogério Tavares',email:'rogerio@lojamodelo.com.br',tel:'(12) 99640-2218'},
  {nome:'Hidráulica Bom Jesus',slug:'hidraulicabomjesus',cidade:'Campinas/SP',users:1,desde:'07/2025',status:'Em dia',nota:'Pix em 09/09 · registrado',dono:'Antônio Bezerra',email:'antonio@bomjesushidraulica.com.br',tel:'(19) 99731-4410',
   forma:'direto',meio:'Pix',venc:'09',pags:[{id:'p2',mes:'Setembro de 2026',valor:79.9,data:'09/09',meio:'Pix',por:'Administrador Nortiq',obs:'Comprovante recebido no WhatsApp'},{id:'p1',mes:'Agosto de 2026',valor:79.9,data:'08/08',meio:'Pix',por:'Administrador Nortiq',obs:''}]},
  {nome:'Aquece Sul Aquecedores',slug:'aquecesul',plano:'profissional',cidade:'Curitiba/PR',users:4,desde:'11/2024',status:'Em atraso',nota:'12 dias · 2º aviso enviado',dono:'Fernando Lima',email:'fernando@aquecesul.com.br',tel:'(41) 99812-3040',
@@ -5273,7 +5273,7 @@ const AL0=()=>({passo:'entrar',email:ADMIN_EMAIL,senha:'',codigo:'',rec:'',erro:
 const CANAIS_PEDIDO=['WhatsApp','Ligação','E-mail'];
 const CONFIRMA_DONO=['Liguei para o WhatsApp cadastrado da loja','Conferi o CNPJ e o nome do responsável','Outra forma (descrevo na observação)'];
 const ATEND0={
- casadoaquecedor:[{quando:'15/09 às 16:20',por:'Administrador Nortiq',icon:'key-round',titulo:'Link de nova senha enviado para Camila Duarte',sub:'Pedido pelo WhatsApp'}],
+ lojamodelo:[{quando:'15/09 às 16:20',por:'Administrador Nortiq',icon:'key-round',titulo:'Link de nova senha enviado para Camila Duarte',sub:'Pedido pelo WhatsApp'}],
  aquecesul:[{quando:'02/09 às 09:12',por:'Administrador Nortiq',icon:'log-out',titulo:'Paulo Sérgio desconectado de todos os aparelhos',sub:'Pedido por ligação · celular da loja perdido'}]
 };
 // Como a loja paga a assinatura: pelo Asaas (cobrança automática) ou direto com a Nortiq (Pix, transferência, dinheiro...).
@@ -5307,7 +5307,7 @@ const PLANOS=[
 const planoDe=id=>PLANOS.find(p=>p.id===id)||PLANOS[0];
 // Mensalidade de uma conta assinante (Básico, se a conta não diz o plano).
 const precoDe=a=>a&&a.periodo==='anual'?planoDe(a.plano).anual:planoDe(a&&a.plano).mensal;
-// A Casa do Aquecedor está no Profissional, pagando por mês.
+// A Loja Modelo está no Profissional, pagando por mês.
 const PLANO={nome:'Profissional',preco:129.9,itens:PLANOS[1].itens};
 const LOJAS_PAGANTES=128, EM_ATRASO=9;
 // Lojas pagantes por plano e a receita recorrente do mês.
@@ -5359,8 +5359,8 @@ const REC_ADM=(data,forma,obs)=>({data,forma,por:ADM_NORTIQ,obs:obs||''});
 const RECEITAS0=[
  {id:'R-0018',cli:'loja:solarminas',serv:'agente',desc:'Agente de IA no WhatsApp · setembro',valor:350,venc:'2026-09-10',contrato:'CT-003',rec:REC_ADM('2026-09-10','Pix')},
  {id:'R-0017',cli:'cs:cs1',serv:'manutsite',desc:'Hospedagem e manutenção do site · setembro',valor:120,venc:'2026-09-05',contrato:'CT-002',rec:REC_ADM('2026-09-06','Boleto')},
- {id:'R-0016',cli:'loja:casadoaquecedor',serv:'site',desc:'Site da loja',parcela:'1 de 2',valor:900,venc:'2026-09-08',criada:{data:'2026-09-01',por:ADM_NORTIQ},rec:REC_ADM('2026-09-08','Pix','Entrada na assinatura do contrato')},
- {id:'R-0015',cli:'loja:casadoaquecedor',serv:'site',desc:'Site da loja',parcela:'2 de 2',valor:900,venc:'2026-10-08',criada:{data:'2026-09-01',por:ADM_NORTIQ}},
+ {id:'R-0016',cli:'loja:lojamodelo',serv:'site',desc:'Site da loja',parcela:'1 de 2',valor:900,venc:'2026-09-08',criada:{data:'2026-09-01',por:ADM_NORTIQ},rec:REC_ADM('2026-09-08','Pix','Entrada na assinatura do contrato')},
+ {id:'R-0015',cli:'loja:lojamodelo',serv:'site',desc:'Site da loja',parcela:'2 de 2',valor:900,venc:'2026-10-08',criada:{data:'2026-09-01',por:ADM_NORTIQ}},
  {id:'R-0014',cli:'cs:cs2',serv:'automacao',desc:'Automação de orçamentos pelo WhatsApp',valor:1500,venc:'2026-09-15',criada:{data:'2026-08-28',por:ADM_NORTIQ}},
  {id:'R-0013',cli:'cs:cs2',serv:'consultoria',desc:'Diagnóstico dos processos da loja',valor:400,venc:'2026-09-02',criada:{data:'2026-08-20',por:ADM_NORTIQ},
   cancel:{data:'2026-09-03',motivo:'O cliente desistiu antes da primeira reunião',por:ADM_NORTIQ}},
@@ -5370,7 +5370,7 @@ const RECEITAS0=[
  {id:'R-0009',cli:'cs:cs1',serv:'manutsite',desc:'Hospedagem e manutenção do site · agosto',valor:120,venc:'2026-08-05',contrato:'CT-002',rec:REC_ADM('2026-08-05','Boleto')}];
 const LOG0={'orc:ORC-0426':[{body:'Olá Eduardo, segue o orçamento ORC-0426: Lorenzetti LZ 2000DE 20 L com instalação, R$ 2.380 em 6× sem juros.',meta:'18/09 · 11:42 · WhatsApp'}],
  'orc:ORC-0421':[{body:'Olá Ricardo, segue o orçamento do Bosch Therm 4400 F com instalação: R$ 3.690 em 10× sem juros.',meta:'16/09 · 09:10 · WhatsApp'},{body:'Cliente respondeu por ligação pedindo desconto à vista.',meta:'19/09 · 17:25 · anotação'}],
- 'cli:c3':[{body:'Olá, aqui é da Casa do Aquecedor. A limpeza semestral dos coletores foi feita hoje. Qualquer coisa estamos à disposição.',meta:'05/04 · 16:02 · WhatsApp'}]};
+ 'cli:c3':[{body:'Olá, aqui é da Loja Modelo. A limpeza semestral dos coletores foi feita hoje. Qualquer coisa estamos à disposição.',meta:'05/04 · 16:02 · WhatsApp'}]};
 const brl=(v,dec)=>'R$ '+Number(v).toLocaleString('pt-BR',{minimumFractionDigits:dec?2:0,maximumFractionDigits:dec?2:0});
 const fmtTel=t=>t?`(${t.slice(0,2)}) ${t.slice(2,7)}-${t.slice(7)}`:'';
 const first=n=>n.startsWith('Condomínio')?'Marcos':n.startsWith('Restaurante')?'pessoal':n.startsWith('Pousada')?'pessoal':n.split(' ')[0];
@@ -5411,10 +5411,10 @@ const PAG_PERM={orcamentos:'orcamentos.ver',clientes:'clientes.ver',estoque:'est
 const nivelDe=(perms,a)=>{const r=[...a.niveis].reverse().find(n=>n[2].every(x=>perms.includes(x)));return r?r[0]:'';};
 const permsDe=niveis=>[...new Set(AREAS.flatMap(a=>{const n=a.niveis.find(x=>x[0]===niveis[a.id]);return n?n[2]:[];}))];
 const EQUIPE0=[
- {id:'u1',nome:'Rogério Tavares',email:'rogerio@casadoaquecedor.com.br',papel:'dono',status:'ativo',info:'Conectado agora',voce:true,tarefas:5},
- {id:'u2',nome:'Camila Duarte',email:'camila@casadoaquecedor.com.br',papel:'funcionario',setor:'st1',status:'ativo',info:'Último acesso hoje, 08:12',tarefas:3},
- {id:'u3',nome:'Bruno Tavares',email:'bruno@casadoaquecedor.com.br',papel:'funcionario',setor:'st2',status:'convite',info:'Convite enviado em 21/09 · vale até 23/09',tarefas:0},
- {id:'u4',nome:'Marcos Vieira',email:'marcos@casadoaquecedor.com.br',papel:'funcionario',setor:'st3',status:'desativado',info:'Desativado em 02/08',tarefas:0}
+ {id:'u1',nome:'Rogério Tavares',email:'rogerio@lojamodelo.com.br',papel:'dono',status:'ativo',info:'Conectado agora',voce:true,tarefas:5},
+ {id:'u2',nome:'Camila Duarte',email:'camila@lojamodelo.com.br',papel:'funcionario',setor:'st1',status:'ativo',info:'Último acesso hoje, 08:12',tarefas:3},
+ {id:'u3',nome:'Bruno Tavares',email:'bruno@lojamodelo.com.br',papel:'funcionario',setor:'st2',status:'convite',info:'Convite enviado em 21/09 · vale até 23/09',tarefas:0},
+ {id:'u4',nome:'Marcos Vieira',email:'marcos@lojamodelo.com.br',papel:'funcionario',setor:'st3',status:'desativado',info:'Desativado em 02/08',tarefas:0}
 ];
 const SESSOES0=[
  {id:'s1',aparelho:'Chrome no Windows',local:'São José dos Campos/SP',quando:'Agora',atual:true,icon:'monitor'},
@@ -5524,7 +5524,7 @@ class Component extends DCLogic {
       return {agRef:isoOf(n),agSel:isoOf(n),agMsg:''};});
   }
   // ---------- Estados gerais (etapa 8) ----------
-  // Dados da loja: a Casa do Aquecedor com o movimento de setembro, ou a mesma loja recém-criada, sem nada cadastrado.
+  // Dados da loja: a Loja Modelo com o movimento de setembro, ou a mesma loja recém-criada, sem nada cadastrado.
   dadosLoja(nova,func){
     if(nova) return {lojaNova:true,ppOculto:false,ppLoja:false,orcs:[],orcsExcl:[],tasks:[],clis:[],estq:[],movs:[],lanc:[],agEv:[],meta:0,metaRasc:'',metaRascErr:'',
       equipe:EQUIPE0.filter(u=>u.id==='u1'||(func&&u.id==='u2')).map(u=>({...u,tarefas:0})),tecs:[],gIn:false,gcal:false,estUltImp:null,
@@ -5582,7 +5582,7 @@ class Component extends DCLogic {
       pg:{mes,valor:precoDe(a).toFixed(2).replace('.',','),data:'2026-09-22',meio:a.meio||'Pix',obs:'',motivo:'',forma:a.forma==='direto'?'asaas':'direto'}});
   }
   goGateway(acao){
-    const loja=this.state.accs.find(a=>a.slug==='casadoaquecedor');
+    const loja=this.state.accs.find(a=>a.slug==='lojamodelo');
     if(loja&&loja.forma==='direto'&&/^pagar /.test(acao)) return this.setState({pixFor:acao.slice(6),pixCopiada:false});
     if(GATEWAY.linkPagamento){ window.open(GATEWAY.linkPagamento,'_blank','noopener'); }
     else this.setState({gwNote:acao});
@@ -5602,7 +5602,7 @@ class Component extends DCLogic {
   orcTemplates(o){
     const f=first(o.cli), short=o.prod.replace('Aquecedor a gás ','');
     return [
-      {label:'Enviar orçamento',text:`Olá ${f}, tudo bem? Aqui é o Rogério, da Casa do Aquecedor. Segue o orçamento ${o.id}: ${short}, ${brl(o.valor)} com instalação, ${o.pag.toLowerCase()}. Qualquer dúvida, é só me chamar.`},
+      {label:'Enviar orçamento',text:`Olá ${f}, tudo bem? Aqui é o Rogério, da Loja Modelo. Segue o orçamento ${o.id}: ${short}, ${brl(o.valor)} com instalação, ${o.pag.toLowerCase()}. Qualquer dúvida, é só me chamar.`},
       {label:'Retomar conversa',text:`Olá ${f}! Passando para saber se ficou alguma dúvida sobre o orçamento do ${short}. Consigo manter esse valor até sexta-feira.`},
       {label:'Confirmar instalação',text:`Olá ${f}, confirmando a instalação do ${short}${o.inst&&o.inst!=='A definir'?' em '+o.inst.replace(' · ',' às '):''}. O técnico chega no horário combinado. Pode confirmar?`},
       {label:'Pós-venda',text:`Olá ${f}! Como está o ${short}? Se precisar de qualquer ajuste, estamos à disposição. A primeira manutenção é recomendada em 12 meses.`}
@@ -5612,12 +5612,12 @@ class Component extends DCLogic {
     const f=first(c.nome), eq=c.equip.replace('Interesse: ','');
     const t=[];
     if(c.due) t.push({label:c.due.tipo,text:c.due.tipo.startsWith('Fim')
-      ?`Olá ${f}, tudo bem? Aqui é da Casa do Aquecedor. A garantia da instalação do seu ${eq} termina em ${c.due.data}. Quer que o técnico faça uma revisão antes disso?`
-      :`Olá ${f}, tudo bem? Aqui é da Casa do Aquecedor. A ${c.due.tipo.toLowerCase()} do seu ${eq} vence em ${c.due.data}. Quer agendar uma visita do técnico?`});
-    if(!c.equip||c.equip==='—') t.push({label:'Primeiro contato',text:`Olá ${f}, tudo bem? Aqui é o Rogério, da Casa do Aquecedor. Obrigado pelo contato! Posso te ajudar com algum orçamento?`});
-    else if(c.tipo==='lead') t.push({label:'Orçamento',text:`Olá ${f}, tudo bem? Aqui é o Rogério, da Casa do Aquecedor. Vi seu interesse no ${eq}. Posso te mandar um orçamento?`});
+      ?`Olá ${f}, tudo bem? Aqui é da Loja Modelo. A garantia da instalação do seu ${eq} termina em ${c.due.data}. Quer que o técnico faça uma revisão antes disso?`
+      :`Olá ${f}, tudo bem? Aqui é da Loja Modelo. A ${c.due.tipo.toLowerCase()} do seu ${eq} vence em ${c.due.data}. Quer agendar uma visita do técnico?`});
+    if(!c.equip||c.equip==='—') t.push({label:'Primeiro contato',text:`Olá ${f}, tudo bem? Aqui é o Rogério, da Loja Modelo. Obrigado pelo contato! Posso te ajudar com algum orçamento?`});
+    else if(c.tipo==='lead') t.push({label:'Orçamento',text:`Olá ${f}, tudo bem? Aqui é o Rogério, da Loja Modelo. Vi seu interesse no ${eq}. Posso te mandar um orçamento?`});
     else t.push({label:'Pós-venda',text:`Olá ${f}! Como está funcionando o ${eq}? Qualquer coisa, estamos à disposição.`});
-    t.push({label:'Retorno',text:`Olá ${f}, aqui é o Rogério, da Casa do Aquecedor. Posso te ajudar com mais alguma coisa?`});
+    t.push({label:'Retorno',text:`Olá ${f}, aqui é o Rogério, da Loja Modelo. Posso te ajudar com mais alguma coisa?`});
     return t;
   }
   defaultTpl(o){ return {solicitado:0,enviado:1,negociando:1,fechada:2,agendada:2,concluido:3,perdido:1}[o.stage]||0; }
@@ -5642,7 +5642,7 @@ class Component extends DCLogic {
     const semAcesso=func&&!paginasFunc.includes(page);
     const bloqueado=!admin&&assin==='pausado'&&(func||page!=='plano');
     const atrasoTxt=assin==='atraso'?'Venceu em 17/09 · em atraso há 5 dias':'Venceu em 06/09 · em atraso há 16 dias';
-    const lojaDireta=!admin&&((s.accs.find(a=>a.slug==='casadoaquecedor')||{}).forma==='direto');
+    const lojaDireta=!admin&&((s.accs.find(a=>a.slug==='lojamodelo')||{}).forma==='direto');
     const ajustaFaturas=lista=>(assin==='em_dia'?lista:lista.map(f=>f.mes==='Setembro de 2026'?{...f,data:atrasoTxt,status:'Em atraso',tone:'danger',btnLabel:'Pagar',btnVariant:'primary',
       temAcao:true,acao:()=>this.goGateway('pagar a mensalidade de setembro em atraso (R$ 129,90)')}:f))
       .map(f=>!lojaDireta?f:f.status==='Paga'?{...f,data:f.data.replace(/ · (PIX|boleto)$/,'')+' · Pix · confirmada pela Nortiq',temAcao:false}
@@ -5667,7 +5667,7 @@ class Component extends DCLogic {
       bg:on?'var(--navy-50)':'transparent',hoverBg:on?'var(--navy-50)':'var(--surface-hover)',fg:on?'var(--navy-700)':'var(--text-muted)',ic:on?'var(--navy-500)':'var(--text-subtle)',fw:on?600:500,
       hasBadge:!!it.badge&&it.badge!=='0'&&expanded,badgeBg:on?'var(--navy-500)':'var(--gray-200)',badgeFg:on?'#fff':'var(--text-muted)'};})}));
 
-    const TITLES={inicio:['Início','Casa do Aquecedor · 22 de setembro'],orcamentos:['Orçamentos','Do pedido à instalação concluída'],clientes:['Clientes','Histórico de compra, instalação e manutenção'],estoque:['Estoque','Produtos, quantidades e importação por planilha'],
+    const TITLES={inicio:['Início','Loja Modelo · 22 de setembro'],orcamentos:['Orçamentos','Do pedido à instalação concluída'],clientes:['Clientes','Histórico de compra, instalação e manutenção'],estoque:['Estoque','Produtos, quantidades e importação por planilha'],
       tarefas:['Tarefas','Retornos e compromissos'],agenda:['Agenda','Visitas, instalações e retornos da equipe'],faturamento:['Faturamento','Receitas e despesas · 1 a 30 de setembro'],metas:['Metas','Acompanhamento da meta mensal de vendas'],relatorios:['Relatórios','Monte o relatório em PDF da loja'],plano:['Meu plano','Assinatura, faturas e pagamento'],config:['Configurações','Perfil, segurança, equipe e dados da loja'],
       'a-geral':['Visão geral','Administração Nortiq · setembro de 2026'],'a-contas':['Contas assinantes','Cada loja com sua conta isolada'],'a-receitas':['Receitas','Assinaturas do CRM e outros serviços da Nortiq'],'a-avisos':['Notificações','Avisos da equipe Nortiq para as lojas'],'a-planos':['Planos','Básico, Profissional e Pro · mensal ou anual'],'a-mapa':['Mapa de assinantes','Onde estão as lojas, por estado, cidade e país'],'a-prospeccao':['Prospecção','Buscar lojas no Google e acompanhar os leads'],'a-seguranca':['Minha conta','Administração Nortiq · perfil, senha, código do celular e aparelhos']};
 
@@ -5733,20 +5733,20 @@ class Component extends DCLogic {
         canRegistrar:dir&&st==='Em atraso',registrar:()=>{this.setState({accOpen:a.slug,accDlgMsg:''});this.abrirPg(a,'registrar');}};});
     // Meu plano: situação da assinatura da loja e cancelamento
     const cancelVals=(()=>{
-      const loja=s.accs.find(a=>a.slug==='casadoaquecedor')||{status:'Em dia'};
+      const loja=s.accs.find(a=>a.slug==='lojamodelo')||{status:'Em dia'};
       const st=loja.status, pedido=st==='Cancelamento pedido', cancelada=st==='Cancelada', ativa=st==='Em dia'||st==='Em atraso';
-      const upd=patch=>this.setState(x=>({accs:x.accs.map(a=>a.slug==='casadoaquecedor'?{...a,...patch}:a)}));
+      const upd=patch=>this.setState(x=>({accs:x.accs.map(a=>a.slug==='lojamodelo'?{...a,...patch}:a)}));
       const whatsNortiq=txt=>()=>abrirWhats(WA_NORTIQ,txt);
       let banner=null;
       if(pedido) banner={bg:'var(--status-warning-bg)',fg:'var(--status-warning-fg)',icon:'clock',titulo:'Pedido de cancelamento enviado',
         texto:'Recebemos seu pedido em '+(loja.cancel?loja.cancel.data:'22/09')+'. A equipe Nortiq vai confirmar e avisar você por e-mail. Até lá, tudo continua funcionando.',
         acoes:[{label:'Desistir do cancelamento',variant:'primary',icon:'arrow-left',go:()=>{upd({status:'Em dia',nota:'Pago em 01/09',cancel:null});this.setState({mpMsg:'Pronto, seu pedido de cancelamento foi retirado. A assinatura continua normalmente.'});}},
-               {label:'Falar pelo WhatsApp',variant:'secondary',icon:'message-circle',go:whatsNortiq('Olá! Sou da Casa do Aquecedor e quero falar sobre o cancelamento da assinatura.')}]};
+               {label:'Falar pelo WhatsApp',variant:'secondary',icon:'message-circle',go:whatsNortiq('Olá! Sou da Loja Modelo e quero falar sobre o cancelamento da assinatura.')}]};
       else if(cancelada) banner={bg:'var(--surface-sunken)',fg:'var(--text-strong)',icon:'info',titulo:'Assinatura cancelada',
         texto:'Você pode usar o sistema até '+ACESSO_ATE+', fim do período já pago. Não haverá novas cobranças. Seus dados ficam guardados até '+DADOS_ATE+', caso você queira voltar.',
         acoes:[{label:'Exportar dados',variant:'secondary',icon:'download',go:()=>this.setState({page:'config',cfgTab:'conta',drawer:null})},
                CANCELAMENTO_AUTOMATICO?{label:'Reativar assinatura',variant:'primary',icon:'arrow-left',go:()=>{upd({status:'Em dia',nota:'Reativada em 22/09',cancel:null});this.setState({mpMsg:'Assinatura reativada. Que bom ter você de volta!'});}}
-                                     :{label:'Quero reativar',variant:'primary',icon:'message-circle',go:whatsNortiq('Olá! Sou da Casa do Aquecedor e quero reativar a assinatura do Nortiq.')}]};
+                                     :{label:'Quero reativar',variant:'primary',icon:'message-circle',go:whatsNortiq('Olá! Sou da Loja Modelo e quero reativar a assinatura do Nortiq.')}]};
       else if(s.mpMsg) banner={bg:'var(--status-success-bg)',fg:'var(--status-success-fg)',icon:'circle-check',titulo:s.mpMsg,texto:'',acoes:[]};
       const cf=s.cf;
       const setCf=k=>e=>{const v=e.target.value;this.setState(x=>({cf:{...x.cf,[k]:v},cfErr:''}));};
@@ -5760,7 +5760,7 @@ class Component extends DCLogic {
         cfInfo:[{icon:'download',txt:'Antes de sair, se quiser, baixe uma cópia dos dados em Configurações, Dados da loja.'},{icon:'calendar',txt:'Seu acesso continua até '+ACESSO_ATE+', fim do período já pago.'},{icon:'receipt',txt:'A fatura de outubro não será cobrada.'},{icon:'shield-check',txt:'Seus dados ficam guardados por '+DIAS_DADOS+' dias depois disso, caso você queira voltar.'},
           ...(CANCELAMENTO_AUTOMATICO?[]:[{icon:'mail',txt:'A equipe Nortiq confirma o cancelamento e avisa você por e-mail.'}])],
         cfConfirmarTxt:CANCELAMENTO_AUTOMATICO?'Cancelar assinatura':'Pedir cancelamento',
-        cfWhats:whatsNortiq('Olá! Sou da Casa do Aquecedor e estou pensando em cancelar a assinatura. Podemos conversar?'),
+        cfWhats:whatsNortiq('Olá! Sou da Loja Modelo e estou pensando em cancelar a assinatura. Podemos conversar?'),
         cfConfirmar:()=>{
           if(!cf.motivo) return this.setState({cfErr:'Escolha o motivo para continuar.'});
           const info={motivo:cf.motivo,detalhe:String(cf.detalhe||'').trim(),data:'22/09'};
@@ -5818,11 +5818,11 @@ class Component extends DCLogic {
           if(av.para==='escolher'&&!alvo.length) err.lojas='Escolha pelo menos uma loja.';
           if(Object.keys(err).length) return this.setState({avErr:err,avMsg:''});
           const paraTxt=av.para==='todas'?'Todas as lojas':av.para==='atraso'?(nAlvo===1?'1 loja em atraso':nAlvo+' lojas em atraso'):(nAlvo===1?alvo[0].nome:nAlvo+' lojas escolhidas');
-          const chegaNaDemo=av.para==='todas'||alvo.some(a=>a.slug==='casadoaquecedor');
+          const chegaNaDemo=av.para==='todas'||alvo.some(a=>a.slug==='lojamodelo');
           const novo={id:'n'+Date.now(),tipo:'nortiq',titulo:av.titulo.trim(),texto:av.msg.trim(),quando:'agora',lida:false,go:av.link||null};
           this.setState(x=>({avisos:[{titulo:av.titulo.trim(),tipo:av.tipo,para:paraTxt,total:nAlvo,lidas:0,quando:'hoje às 10:30',email:av.email},...x.avisos],
             notifs:chegaNaDemo?[novo,...x.notifs]:x.notifs,av:emptyAv(),avErr:{},
-            avMsg:'Notificação enviada para '+nAlvo+(nAlvo===1?' loja':' lojas')+(av.email?' e também por e-mail.':'.')+(chegaNaDemo?' Entre como Casa do Aquecedor para ver no sino.':'')}));
+            avMsg:'Notificação enviada para '+nAlvo+(nAlvo===1?' loja':' lojas')+(av.email?' e também por e-mail.':'.')+(chegaNaDemo?' Entre como Loja Modelo para ver no sino.':'')}));
         }
       };
     })();
@@ -6131,7 +6131,7 @@ class Component extends DCLogic {
         showAcc:!!a&&!s.pgFor&&!s.atFor,ac,closeAcc:()=>this.setState({accOpen:null,accDlgMsg:'',accAba:'resumo'}),
         showMail:!!m,ml,closeMail:()=>this.setState({mailFor:null}),
         sn,
-        loginSlug:lf?lf.slug:'casadoaquecedor',loginEmail:lf?lf.email:'rogerio@casadoaquecedor.com.br',loginNotice:s.loginNotice,loginNoticeShow:!!s.loginNotice
+        loginSlug:lf?lf.slug:'lojamodelo',loginEmail:lf?lf.email:'rogerio@lojamodelo.com.br',loginNotice:s.loginNotice,loginNoticeShow:!!s.loginNotice
       };
     })();
 
@@ -6675,11 +6675,11 @@ class Component extends DCLogic {
     // Atendimento (painel Nortiq): quem tem acesso à loja e ações para ajudar a entrar
     const supVals=(()=>{
       const a=s.accOpen&&s.accs.find(x=>x.slug===s.accOpen);
-      const equipeDe=c=>c.slug==='casadoaquecedor'?s.equipe
+      const equipeDe=c=>c.slug==='lojamodelo'?s.equipe
         :(c.equipe||[{id:c.slug+'-d',nome:c.dono||'Responsável da loja',email:c.email||('contato@'+c.slug+'.com.br'),papel:'dono',
           status:c.status==='Aguardando pagamento'?'aguardando':c.status==='Convite enviado'?'convite':'ativo',
           info:c.status==='Aguardando pagamento'?'O convite sai quando o pagamento for confirmado':c.status==='Convite enviado'?'Convite enviado · senha ainda não criada':'Último acesso esta semana'}]);
-      const setEquipe=(c,fn)=>this.setState(x=>c.slug==='casadoaquecedor'?{equipe:fn(x.equipe)}
+      const setEquipe=(c,fn)=>this.setState(x=>c.slug==='lojamodelo'?{equipe:fn(x.equipe)}
         :{accs:x.accs.map(y=>y.slug===c.slug?{...y,equipe:fn(equipeDe(y))}:y)});
       const abrir=(acao,u)=>()=>this.setState({atFor:{slug:a.slug,uid:u?u.id:null,acao},at:{canal:'WhatsApp',obs:'',email:'',nome:'',conf:''},atErr:{}});
       const abas=[{id:'resumo',label:'Resumo'},{id:'acesso',label:'Acesso e suporte'},{id:'hist',label:'Atendimentos'},{id:'serv',label:'Serviços'}];
@@ -6781,17 +6781,17 @@ class Component extends DCLogic {
         pixCopiarTxt:s.pixCopiada?'Chave copiada':'Copiar chave',
         pixCopiar:()=>{try{navigator.clipboard&&navigator.clipboard.writeText(PIX_NORTIQ.chave).catch(()=>{});}catch(e){} this.setState({pixCopiada:true});},
         pixPassos:[{n:'1',txt:'Abra o app do seu banco e pague com a chave Pix acima.'},{n:'2',txt:'Envie o comprovante pelo WhatsApp da Nortiq.'},{n:'3',txt:'A equipe confirma o recebimento e a fatura aparece como paga aqui, normalmente no mesmo dia útil.'}],
-        pixWhats:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Casa do Aquecedor e acabei de pagar '+(s.pixFor||'a mensalidade')+' pelo Pix. Segue o comprovante.'),
+        pixWhats:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Loja Modelo e acabei de pagar '+(s.pixFor||'a mensalidade')+' pelo Pix. Segue o comprovante.'),
         pixFechar:()=>this.setState({pixFor:null,pixCopiada:false}),
         expItens:['Clientes e equipamentos','Orçamentos e etapas','Agenda e tarefas','Estoque e movimentações','Faturamento','Metas','Equipe (sem senhas)'],
         expPreparando:s.expSt==='preparando',expPronto:s.expSt==='pronto',expBaixadoShow:s.expSt==='pronto'&&s.expBaixado,
         expBtnTxt:s.expSt==='preparando'?'Preparando…':s.expSt==='pronto'?'Exportar de novo':'Exportar dados',
-        expArquivo:'casadoaquecedor-dados-2026-09-22.zip · 2,4 MB',
-        expPrazo:'Gerado hoje às 10:14. O link vale até 29/09 e também foi enviado para rogerio@casadoaquecedor.com.br.',
+        expArquivo:'lojamodelo-dados-2026-09-22.zip · 2,4 MB',
+        expPrazo:'Gerado hoje às 10:14. O link vale até 29/09 e também foi enviado para rogerio@lojamodelo.com.br.',
         expPedir:pedirExp,expBaixar:()=>this.setState({expBaixado:true}),
-        cobrDemo:(s.accs.find(a=>a.slug==='casadoaquecedor')||{}).forma||'asaas',
+        cobrDemo:(s.accs.find(a=>a.slug==='lojamodelo')||{}).forma||'asaas',
         cobrDemoOptions:[{value:'asaas',label:'Pelo Asaas (automática)'},{value:'direto',label:'Direto com a Nortiq (Pix)'}],
-        onCobrDemo:e=>{const v=e.target.value;this.setState(x=>({accs:x.accs.map(a=>a.slug==='casadoaquecedor'?{...a,forma:v,meio:v==='direto'?'Pix':'',venc:'01'}:a)}));},
+        onCobrDemo:e=>{const v=e.target.value;this.setState(x=>({accs:x.accs.map(a=>a.slug==='lojamodelo'?{...a,forma:v,meio:v==='direto'?'Pix':'',venc:'01'}:a)}));},
         encCopiaShow:!!s.encCopia,encCopiaPode:!s.encCopia,encCopiaPedir:()=>this.setState({encCopia:true})
       };
     })();
@@ -7206,8 +7206,8 @@ class Component extends DCLogic {
     const etapa1Vals=(()=>{
       const t=x=>String(x||'').trim();
       const primeiro=n=>String(n||'').split(' ')[0];
-      const eu=func?{nome:'Camila Duarte',funcao:'Vendedora',email:'camila@casadoaquecedor.com.br',tel:'(12) 98812-4470',ini:'CD',papel:'Funcionária',emailDica:'Quem troca é o dono da loja'}
-                   :{nome:'Rogério Tavares',funcao:'Proprietário',email:'rogerio@casadoaquecedor.com.br',tel:'(12) 99640-2218',ini:'RT',papel:'Dono',emailDica:'É com ele que você entra no sistema'};
+      const eu=func?{nome:'Camila Duarte',funcao:'Vendedora',email:'camila@lojamodelo.com.br',tel:'(12) 98812-4470',ini:'CD',papel:'Funcionária',emailDica:'Quem troca é o dono da loja'}
+                   :{nome:'Rogério Tavares',funcao:'Proprietário',email:'rogerio@lojamodelo.com.br',tel:'(12) 99640-2218',ini:'RT',papel:'Dono',emailDica:'É com ele que você entra no sistema'};
 
       // ---------- equipe ----------
       const eq=s.equipe.map(u=>({...u,tarefas:s.tasks.filter(t=>!t.done&&t.resp===u.id).length}));
@@ -7321,17 +7321,17 @@ class Component extends DCLogic {
         foraNota:func?'Esta parte faz parte do plano Profissional. Quem troca de plano é o dono da loja.':'Esta parte faz parte do plano Profissional (até 8 pessoas, com Metas e Relatórios em PDF). A troca vale na hora e a diferença entra na próxima cobrança.',isConfig:admin?page==='a-seguranca':page==='config'&&!bloqueado,isPlano:!admin&&page==='plano'&&!bloqueado&&!semAcesso,
         isSemAcesso:semAcesso&&!bloqueado,isPausado:bloqueado,pausadoDono:bloqueado&&!func,pausadoFunc:bloqueado&&func,
         pageTitle:bloqueado?'Acesso pausado':semAcesso&&page==='plano'?'Área do dono':(TITLES[page]||[''])[0],
-        pageSub:bloqueado?'Casa do Aquecedor · assinatura em atraso':semAcesso?'Casa do Aquecedor':(page==='config'&&func?'Seu perfil e a segurança da conta':page==='estoque'&&func?'Produtos e quantidades · só consulta':(TITLES[page]||['',''])[1]),
+        pageSub:bloqueado?'Loja Modelo · assinatura em atraso':semAcesso?'Loja Modelo':(page==='config'&&func?'Seu perfil e a segurança da conta':page==='estoque'&&func?'Produtos e quantidades · só consulta':(TITLES[page]||['',''])[1]),
         mpBadge:assin==='em_dia'?cancelVals.mpBadge:'Em atraso',mpBadgeTone:assin==='em_dia'?cancelVals.mpBadgeTone:'danger',
         mpProxLinha:assin==='em_dia'?cancelVals.mpProxLinha:'Mensalidade de setembro em atraso: '+brl(PLANO.preco,true),
         mpPagarTxt:assin==='em_dia'?'Pagar fatura de outubro':'Pagar mensalidade em atraso',
         payOpen:assin==='em_dia'?()=>this.goGateway('pagar a fatura de outubro (R$ 129,90)'):()=>this.goGateway('pagar a mensalidade de setembro em atraso (R$ 129,90)'),
         faixaShow:faixa,faixa:{...fx,bg:TONS[fx.tone][0],fg:TONS[fx.tone][1],temBotao:!func},
         pagarAtraso:()=>this.goGateway('pagar a mensalidade em atraso (R$ 129,90)'),irPlano:go('plano'),
-        falarNortiq:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Casa do Aquecedor e quero falar sobre o pagamento da assinatura.'),
+        falarNortiq:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Loja Modelo e quero falar sobre o pagamento da assinatura.'),
         voltarInicio:go('inicio'),
-        falarReativar:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Casa do Aquecedor e quero reativar a assinatura do Nortiq.'),
-        pausadoTitulo:func?'O acesso da loja está pausado':'O acesso da Casa do Aquecedor está pausado',
+        falarReativar:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Loja Modelo e quero reativar a assinatura do Nortiq.'),
+        pausadoTitulo:func?'O acesso da loja está pausado':'O acesso da Loja Modelo está pausado',
         pausadoTexto:func?'Há uma pendência no pagamento da assinatura. Os dados estão guardados. Fale com o dono da loja: assim que ele resolver, tudo volta a funcionar.'
                          :'A mensalidade de setembro venceu em 06/09, há 16 dias. Os dados da loja estão guardados e nada foi apagado. Assim que o pagamento for confirmado, tudo volta a funcionar na hora.',
         // configurações
@@ -7432,7 +7432,7 @@ class Component extends DCLogic {
         sairMenu:()=>this.setState(admin?{view:'alogin',al:{...AL0(),aviso:'Você saiu da administração.'},alDemo:'normal',userMenu:false,drawer:null,menuOpen:false}:{view:'login',userMenu:false,drawer:null,menuOpen:false}),
         menuMinhaConta:true,
         // login e protótipo
-        loginEmail:s.loginFor?((s.accs.find(a=>a.slug===s.loginFor)||{}).email||('contato@'+s.loginFor+'.com.br')):(s.papel==='funcionario'?'camila@casadoaquecedor.com.br':'rogerio@casadoaquecedor.com.br'),
+        loginEmail:s.loginFor?((s.accs.find(a=>a.slug===s.loginFor)||{}).email||('contato@'+s.loginFor+'.com.br')):(s.papel==='funcionario'?'camila@lojamodelo.com.br':'rogerio@lojamodelo.com.br'),
         loginDemo:ld,loginDemoOptions:LOGIN_DEMOS,assinDemo:s.assin,assinDemoOptions:ASSIN_DEMOS,papelDemo:s.papel,papelDemoOptions:PAPEL_DEMOS,
         onLoginDemo:e=>{const v=e.target.value;this.setState({loginDemo:v,siteErr:v==='naoencontrada'?'Não encontramos a loja "casadoaquecedr". Confira o endereço e tente de novo.':'',siteSlug:v==='naoencontrada'?'casadoaquecedr':''});},
         onAssinDemo:e=>this.setState({assin:e.target.value}),onPapelDemo:e=>this.setState({papel:e.target.value,loginFor:null}),
@@ -7456,7 +7456,7 @@ class Component extends DCLogic {
       const irLogin=(extra)=>this.setState({view:'login',rsEnviado:false,rsEnviando:false,rsMail:false,rsVencido:false,rsSalvando:false,rsErr:'',pw1:'',pw2:'',pwTry:false,...(extra||{})});
       return {
         isEsqueci:view==='esqueci',isRedefinir:view==='redefinir',
-        goEsqueci:e=>{e&&e.preventDefault&&e.preventDefault();this.setState(x=>({view:'esqueci',rsEmail:x.rsEmail||(x.loginFor&&(x.accs.find(a=>a.slug===x.loginFor)||{}).email)||'rogerio@casadoaquecedor.com.br',rsErr:'',rsEnviado:false,rsEnviando:false,rsMail:false,loginNotice:''}));},
+        goEsqueci:e=>{e&&e.preventDefault&&e.preventDefault();this.setState(x=>({view:'esqueci',rsEmail:x.rsEmail||(x.loginFor&&(x.accs.find(a=>a.slug===x.loginFor)||{}).email)||'rogerio@lojamodelo.com.br',rsErr:'',rsEnviado:false,rsEnviando:false,rsMail:false,loginNotice:''}));},
         rs:{
           email:s.rsEmail,emailErr:s.rsErr,enviando:s.rsEnviando,enviarTxt:s.rsEnviando?'Enviando':'Enviar link',
           pedindo:!s.rsEnviado,enviado:s.rsEnviado,mailOpen:s.rsMail,
@@ -7841,19 +7841,19 @@ class Component extends DCLogic {
         skShow:carregando,skCards:[1,2,3,4].map(i=>({i})),skLinhas:[['62%','38%'],['48%','30%'],['70%','44%'],['55%','34%'],['66%','40%']].map(([w1,w2],i)=>({w1,w2,borda:i?'1px solid var(--border-subtle)':'none'})),
         erroTelaShow:erroTela,erroTelaNome:NOMES[page]||'esta tela',erroTelaCodigo:codigoErro,
         telaDeNovo:()=>this.irPara(page,null,true),
-        falarNortiqErro:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Casa do Aquecedor. Não consegui abrir '+(NOMES[page]||'uma tela')+' no Nortiq. Código do erro: '+codigoErro+'.'),
-        naoEncShow:naoEnc,naoEncEndereco:'casadoaquecedor.nortiqtec.com.br/orcamentos/ORC-9999',irOrcamentos:go('orcamentos'),
+        falarNortiqErro:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Loja Modelo. Não consegui abrir '+(NOMES[page]||'uma tela')+' no Nortiq. Código do erro: '+codigoErro+'.'),
+        naoEncShow:naoEnc,naoEncEndereco:'lojamodelo.nortiqtec.com.br/orcamentos/ORC-9999',irOrcamentos:go('orcamentos'),
         ...(nova&&!s.gIn&&!s.gcal?{gSyncSub:'Ainda não conectada. Ligue uma das opções abaixo para conectar a conta Google da loja.'}:{}),
-        pageTitle:naoEnc?'Página não encontrada':e1.pageTitle,pageSub:naoEnc?'Casa do Aquecedor':e1.pageSub,
+        pageTitle:naoEnc?'Página não encontrada':e1.pageTitle,pageSub:naoEnc?'Loja Modelo':e1.pageSub,
         vazioShow:troca,vazioCompShow:!!vz&&!!vz.compacto,vazio:vz||{botoes:[]},
         metaVazia,metaRasc:s.metaRasc,metaRascErr:s.metaRascErr,onMetaRasc:e=>this.setState({metaRasc:e.target.value,metaRascErr:''}),
         salvarPrimeiraMeta:()=>{ const v=numBR(s.metaRasc); if(!(isFinite(v)&&v>0)) return this.setState({metaRascErr:'Informe um valor maior que zero.'}); this.setState({meta:Math.round(v),metaRasc:'',metaRascErr:''}); },
         metaHistVazio:nova,
         ...(nova?{metaHist:[],metaSources:[{label:'Vendas e serviços',sub:receita>0?'lançamentos de setembro':'nenhuma venda registrada ainda',value:brl(receita)}]}:{}),
         inicioNovo,passos,ppFeitosTxt:nFeitos+' de '+PASSOS.length,ppFeitosN:nFeitos,ppTotalN:PASSOS.length,
-        ppTexto:func?'A loja está começando no Nortiq. Estes são os primeiros passos que você já pode dar.':'Boas-vindas ao Nortiq! Siga os primeiros passos para deixar a Casa do Aquecedor pronta para o dia a dia.',
+        ppTexto:func?'A loja está começando no Nortiq. Estes são os primeiros passos que você já pode dar.':'Boas-vindas ao Nortiq! Siga os primeiros passos para deixar a Loja Modelo pronta para o dia a dia.',
         ppOcultar:e=>{e&&e.preventDefault&&e.preventDefault();this.setState({ppOculto:true});},
-        ppAjuda:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Casa do Aquecedor e estou começando no Nortiq. Podem me ajudar a importar os produtos e cadastrar a equipe?'),
+        ppAjuda:()=>abrirWhats(WA_NORTIQ,'Olá! Sou da Loja Modelo e estou começando no Nortiq. Podem me ajudar a importar os produtos e cadastrar a equipe?'),
         ppLista:[{icon:'file-text',txt:'Orçamentos abertos e o valor em negociação'},{icon:'wallet',txt:'Receita do mês e quanto falta para a meta'},{icon:'calendar-check',txt:'Instalações da semana'},{icon:'wrench',txt:'Manutenções e garantias vencendo'},{icon:'list-checks',txt:'Retornos de hoje'}],
         hojeResumo:'Terça-feira, 22 de setembro. '+(n===0?'Nenhum retorno para hoje.':n===1?'Você tem 1 retorno para hoje.':'Você tem '+n+' retornos para hoje.'),
         kpis:nova?(e1.kpis||[]).map(k=>k.label==='Conversão do mês'?{...k,value:s.orcs.length?Math.round(fech/s.orcs.length*100)+'%':'—',delta:undefined,foot:s.orcs.length?fech+' de '+s.orcs.length+' orçamentos':'sem orçamentos no mês'}
@@ -7892,8 +7892,8 @@ class Component extends DCLogic {
       openMenu:()=>this.setState({menuOpen:true}),closeMenu:()=>this.setState({menuOpen:false}),
       barY:mobile&&s.barHidden?'-100%':'0',searchW:mobile?'100%':'320px',cardHeadPad:mobile?'14px 16px':'16px 20px',mainPad:mobile?'76px 16px 24px':'24px',onMainScroll:e=>this.onMainScroll(e),
       userName:admin?s.adminNome:'Rogério Tavares',userInitials:admin?iniciais(s.adminNome):'RT',
-      brandSub:admin?'Administração':'Casa do Aquecedor',navGroups,
-      accountName:admin?'Equipe Nortiq':'Casa do Aquecedor',accountSub:admin?'Acesso administrativo':'Plano '+planoLoja.nome,accountIcon:admin?'shield':'store',
+      brandSub:admin?'Administração':'Loja Modelo',navGroups,
+      accountName:admin?'Equipe Nortiq':'Loja Modelo',accountSub:admin?'Acesso administrativo':'Plano '+planoLoja.nome,accountIcon:admin?'shield':'store',
       toggleSide:()=>this.setState({collapsed:expanded}),toggleLabel:expanded?'Recolher menu':'Expandir menu',toggleIcon:expanded?'panel-left-close':'panel-left-open',
       logout:()=>this.setState(admin?{view:'alogin',al:{...AL0(),aviso:'Você saiu da administração.'},alDemo:'normal',drawer:null,menuOpen:false,userMenu:false}:{view:'login',drawer:null,menuOpen:false}),
       loginLoja:()=>this.setState({view:'loja',page:'inicio',loginNotice:'',loginFor:null}),loginAdmin:e=>{e&&e.preventDefault&&e.preventDefault();this.setState({view:'admin',apage:'a-geral'});},
@@ -7917,13 +7917,13 @@ class Component extends DCLogic {
         ...(s.clis.some(c=>c.excluido)&&!(s.papel==='funcionario')?[{id:'excluidos',label:'Excluídos',count:s.clis.filter(c=>c.excluido).length}]:[])])(s.clis.filter(c=>!c.excluido)),
       cliF:s.cliF,onCliF:id=>this.setState({cliF:id}),cliQ:s.cliQ,onCliQ:e=>this.setState({cliQ:e.target.value}),cliRows,cliEmpty:cliRows.length===0,
       taskTabs:[{id:'pend',label:'Pendentes',count:pend.length},{id:'done',label:'Concluídas',count:s.tasks.length-pend.length}],taskF:s.taskF,onTaskF:id=>this.setState({taskF:id}),taskGroups,taskEmpty:taskGroups.length===0,
-      gcal:s.gcal,toggleGcal:v=>this.setState({gcal:v}),gcalSub:s.gcal?'Conectada · rogerio@casadoaquecedor.com.br':'Desconectada',
+      gcal:s.gcal,toggleGcal:v=>this.setState({gcal:v}),gcalSub:s.gcal?'Conectada · rogerio@lojamodelo.com.br':'Desconectada',
       cfgTabs:[{id:'perfil',label:'Perfil'},{id:'conta',label:'Dados da loja'}],cfgTab:s.cfgTab,onCfgTab:id=>this.setState({cfgTab:id,profileSaved:false}),
       cfgPerfil:s.cfgTab==='perfil',cfgConta:s.cfgTab==='conta',fullRow:{gridColumn:'1 / -1'},
       saveProfile:()=>this.setState({profileSaved:true}),profileSaved:s.profileSaved,
       rowPadX:mobile?'16px':'20px',
       myInvoices:ajustaFaturas([
-        ((s.accs.find(a=>a.slug==='casadoaquecedor')||{}).status==='Cancelada'?{mes:'Outubro de 2026',data:'Não será cobrada · assinatura cancelada',status:'Cancelada',tone:'neutral',temAcao:false}
+        ((s.accs.find(a=>a.slug==='lojamodelo')||{}).status==='Cancelada'?{mes:'Outubro de 2026',data:'Não será cobrada · assinatura cancelada',status:'Cancelada',tone:'neutral',temAcao:false}
           :{mes:'Outubro de 2026',data:'Vence 01/10 · PIX ou boleto',status:'Em aberto',tone:'info',btnLabel:'Pagar',btnVariant:'primary',temAcao:true,acao:()=>this.goGateway('pagar a fatura de outubro (R$ 129,90)')}),
         {mes:'Setembro de 2026',data:'Paga em 01/09 · PIX',status:'Paga',tone:'success',btnLabel:'Recibo',btnVariant:'secondary',temAcao:true,acao:()=>this.goGateway('ver o recibo de setembro')},
         {mes:'Agosto de 2026',data:'Paga em 01/08 · PIX',status:'Paga',tone:'success',btnLabel:'Recibo',btnVariant:'secondary',temAcao:true,acao:()=>this.goGateway('ver o recibo de agosto')},

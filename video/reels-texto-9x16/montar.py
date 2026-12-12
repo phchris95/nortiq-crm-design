@@ -280,7 +280,7 @@ def sinais():
               <div class="revisao" id="revisao"><i></i><div><div class="a">Revisão anual</div><div class="b">Manutenção do aquecedor</div></div><span class="dias">em 5 dias</span></div>
               <div class="botao-zap" id="botao-zap">{ICO["zap"]}Avisar no WhatsApp</div>
             </div>
-            <div class="balao" id="balao" data-layout-allow-overlap><div class="msg">Olá, Marta! Aqui é da Casa do Aquecedor. Já faz 1 ano da instalação. Vamos marcar a revisão?</div><div class="hora">09:12 {ICO["lido"]}</div></div>
+            <div class="balao" id="balao" data-layout-allow-overlap><div class="msg">Olá, Marta! Aqui é da Loja Modelo. Já faz 1 ano da instalação. Vamos marcar a revisão?</div><div class="hora">09:12 {ICO["lido"]}</div></div>
           </div></div>
           <div class="solucao" id="sol-2"><span class="ok">{ICO["check"]}</span><div><b>No Nortiq,</b> o sistema avisa e a mensagem já vem pronta para o WhatsApp.</div></div>
         </div>"""
