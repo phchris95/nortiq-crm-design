@@ -14,6 +14,7 @@ Este é o estilo aprovado em 03/10/2026 para os vídeos de apresentação do Nor
 | `portfolio-salure-9x16/` | Vídeo de site entregue para cliente (Salure), com a gravação do site numa janela de navegador. |
 | `portfolio-salure-curto-9x16/` | A versão curta desse vídeo (13,3 s), para Reels curto e destaques. |
 | `captura/` | Gravador de sites quadro a quadro (computador e celular), para os vídeos de portfólio. |
+| `modelo-serralheria-9x16/` e `modelo-engenharia-9x16/` | Reels dos sites modelo (empresas fictícias, 22,8 s cada), feitos em 12/12/2026 para mostrar a profissionais da área como pode ser o site deles. A gravação de cada site sai do `gravar.cjs` da pasta. |
 | `natal-salure-9x16/` | Vídeo do tema de Natal no site da Salure (22,8 s): o site decorado na janela, as cortesias da Nortiq (datas especiais por 6 meses a partir da compra, domínio e hospedagem no 1º ano) e o WhatsApp. A gravação sai do `gravar.cjs`. |
 | `reels-vitrine-9x16/` | Reels do roteiro 2 ("vitrine", 36,8 s) com a voz do Paulo: o problema (status e Instagram) em fundo azul, o site da Salure num celular desenhado, o botão do WhatsApp, o Natal, a madrugada e a chamada "comenta VITRINE". `voz.py` corta a gravação e gera as legendas; `gravar.cjs` grava o site; a trilha sai do `trilha/trilha_reels.py`. A conversa do WhatsApp mostra a mensagem que o botão do site manda de verdade, e o preço do site não aparece. |
 | `reels-conta-9x16/` | Reels do roteiro 3 ("a conta do dono de loja", 34,6 s) com a voz do Paulo: a conta de quem não volta, a ficha da cliente no CRM, o aviso de manutenção, a mensagem pronta para o WhatsApp, a agenda do técnico, o lembrete no celular e a chamada "comenta LOJA". Os dados são de exemplo (Casa do Aquecedor, Marta Oliveira). `gancho-b.sh` monta a versão com o gancho B, com alguns títulos do meio diferentes, usando o `gancho_b.py` (efeitos e trilha andam junto com a voz). |
@@ -101,6 +102,20 @@ Para mostrar no Instagram um site feito para um cliente. O primeiro é o da Salu
 - **Versão curta (Reels curto e destaques):** `portfolio-salure-curto-9x16/`, 13,3 s em 6 compassos. Mostra a página inicial e, depois da cortina do próprio site, o Monte sua unha; o encerramento entra em 11,111 s. Trilha em `trilha/trilha_portfolio_curto.py`.
 - **Renderizar:** dentro da pasta, `$HF check` e `$HF render -o renders/nortiq-<pasta>.mp4`, depois `bash video/finalizar.sh` para `finais/`.
 - **Trilha de outra duração:** o fim da música começa 1,1 s antes do fim (`DUR - 1.1`); não deixe um tempo fixo, senão a música abaixa antes da hora.
+
+## Vídeo de site modelo (empresa fictícia)
+
+Para falar com profissionais de um ramo (serralheria, engenharia...) mostrando um site modelo feito pela Nortiq com uma empresa inventada (`previas/`). Os primeiros são `modelo-serralheria-9x16/` e `modelo-engenharia-9x16/`, de 12/12/2026.
+
+- **Mesmo modelo e mesmos tempos do vídeo de portfólio**, com a mesma trilha. O que muda:
+  - a assinatura diz "Site modelo" (ponto azul, e não o verde de "no ar");
+  - o título fala com o profissional: "Serralheria: *seu site pode ser assim.*";
+  - a frase de apoio começa com "Um exemplo com empresa fictícia." e diz o que o cliente faz no site;
+  - a barra do navegador não mostra endereço, porque o site modelo não tem domínio: mostra "Site modelo · serralheria";
+  - o rodapé diz "Criado pela Nortiq · empresa fictícia, só de exemplo";
+  - o nome da empresa inventada não aparece nos textos do vídeo (só no próprio site gravado, que tem a faixa "Site modelo feito pela Nortiq · empresa fictícia");
+  - o fim chama o profissional: "Sua serralheria também pode ter um site assim." e o WhatsApp da Nortiq.
+- **Gravação:** o site modelo não tem cursor próprio, então o `gravar.cjs` põe uma setinha que segue o mouse. Os botões de WhatsApp não são clicados (abririam outra página): o mouse só passa por cima. Texto de formulário é digitado letra por letra com ações `js`.
 
 ## Como montar um vídeo novo
 
