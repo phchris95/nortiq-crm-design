@@ -40,7 +40,7 @@ Este é o estilo aprovado em 03/10/2026 para os vídeos de apresentação do Nor
 
 | Tempo | Cena | Texto (título com o final em azul, depois a frase de apoio) | Tela |
 |---|---|---|---|
-| 0 a 2,2 s | Abertura (painel azul) | **Nortiq**. "**Gestão inteligente** para lojas de aquecedores e hidráulica." + os módulos | Logo, frase, módulos e uma prévia da tela de Orçamentos subindo por baixo |
+| 0 a 2,2 s | Abertura (painel azul) | **Nortiq**. "**Gestão inteligente** para lojas." + os módulos | Logo, frase, módulos e uma prévia da tela de Orçamentos subindo por baixo |
 | 2,2 a 5,6 s | Orçamentos | "Do orçamento à instalação, *tudo em um só lugar.*" Apoio: "Sem papel, planilha ou conversa perdida: cada orçamento na sua etapa." | Funil; a Juliana passa de Enviado para Negociando e para Venda fechada, com os totais contando |
 | 5,6 a 8,9 s | Clientes | "Não perca o cliente *depois da venda.*" Apoio: "O histórico de cada cliente organizado, e o aviso da manutenção pronto no WhatsApp." | Ficha da Marta: equipamento, histórico, revisão em 5 dias, depois "Avisar no WhatsApp" e a mensagem |
 | 8,9 a 11,1 s | Agenda | "Organize sua agenda. *Cada técnico sabe onde ir.*" Apoio: "Saiba exatamente o que precisa ser feito, com lembrete no celular." | Semana com os técnicos e o lembrete do Google Agenda no celular |
