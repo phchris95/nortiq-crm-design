@@ -1,0 +1,541 @@
+<title>Roteiros da semana</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* VOICE work: roteiro de gravação para o dono da Nortiq ler no celular ou no tablet
+   IDEA o roteiro técnico de vídeo em duas colunas (na tela | você fala), com a régua de tempo do corte
+   PICTURE a régua de tempo de cada vídeo em escala real, uma faixa por cena
+   COLOUR identidade Nortiq: fundo #f7f8fa, azul #0e2a47 e tons, verde do WhatsApp #157347
+   TYPE Space Grotesk 700 nos títulos e números + IBM Plex Sans no texto
+   LAYOUT faixa azul com título e números; cada roteiro com régua e tabela; no celular as colunas empilham */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f8fa,#0b1520);--card:light-dark(#ffffff,#122133);--ink:light-dark(#0a1826,#e6edf5);--mute:light-dark(#4b5563,#a3b2c4);
+--azul:light-dark(#0e2a47,#8faac8);--faixa:#0e2a47;--faixa-ink:#ffffff;--faixa-mute:#b9c9dc;
+--t1:#0e2a47;--t2:#1c4770;--t3:#38689b;--t4:#5b86b5;--t5:#8faac8;--t6:#b7c9de;
+--linha:light-dark(#dce4ee,#24364b);--verde:light-dark(#157347,#4cc38a);--realce:light-dark(#eef3f9,#16283d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:grid;gap:28px}
+.topo{background:var(--faixa);color:var(--faixa-ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.topo .wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+.topo h1{font-size:clamp(34px,5vw,52px)}
+.topo p{color:var(--faixa-mute);margin:12px 0 0;max-width:60ch}
+.numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid #38689b;padding-top:14px}
+.numeros .num{font-size:30px;display:block;white-space:nowrap}
+.numeros span{color:var(--faixa-mute);font-size:13px;line-height:1.35;display:block}
+.roteiro{display:grid;gap:18px}
+.cab{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.cab h2{font-size:clamp(28px,3.4vw,38px)}
+.cab .sub{color:var(--mute);margin:6px 0 0;max-width:62ch}
+.btn{font:600 15px/1 "IBM Plex Sans",system-ui,sans-serif;border:1px solid var(--azul);background:var(--azul);color:var(--bg);border-radius:10px;padding:12px 16px;min-height:44px;cursor:pointer}
+.btn.claro{background:transparent;color:var(--azul)}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible{outline:3px solid var(--t5);outline-offset:2px}
+.regua{display:grid;gap:6px}
+.faixas{display:flex;height:58px;border-radius:12px;overflow:hidden;gap:2px;background:var(--linha)}
+.faixas a{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#fff;text-decoration:none;font-size:13px;line-height:1.2;overflow:hidden}
+.faixas b{font:700 15px "Space Grotesk",system-ui,sans-serif;white-space:nowrap}
+.faixas small{white-space:nowrap;opacity:.85}
+.faixas a:nth-child(1){background:var(--t1)}.faixas a:nth-child(2){background:var(--t2)}.faixas a:nth-child(3){background:var(--t3)}
+.faixas a:nth-child(4){background:var(--t4)}.faixas a:nth-child(5){background:var(--t5);color:#0a1826}.faixas a:nth-child(6){background:var(--t6);color:#0a1826}
+.escala{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.tabela{background:var(--card);border:1px solid var(--linha);border-radius:14px;overflow:hidden}
+.linha{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.35fr);border-top:1px solid var(--linha)}
+.linha:first-child{border-top:0}
+.linha>div{padding:16px 18px}
+.linha.th>div{font-size:13px;font-weight:600;color:var(--mute);padding-block:10px;background:var(--realce)}
+.tempo .num{font-size:22px;display:block;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tempo span{font-size:13px;color:var(--mute)}
+.tela{color:var(--mute);font-size:15px}
+.tela .txt{display:inline-block;margin-top:8px;font:700 13px/1.3 "Space Grotesk",system-ui,sans-serif;background:var(--realce);color:var(--azul);padding:5px 8px;border-radius:6px}
+.fala{font-size:19px;line-height:1.45;font-weight:500}
+.legenda{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.legenda pre{margin:0;white-space:pre-wrap;font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+.legenda h3{font-size:18px;margin-bottom:8px}
+.nota{font-size:15px;color:var(--mute);margin:0}
+.nota b{color:var(--ink)}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bloco{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:18px 20px;display:grid;gap:10px;align-content:start}
+.bloco h3{font-size:20px}
+.bloco ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.dado{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mute)}
+.dado b{font:700 17px "Space Grotesk",system-ui,sans-serif;color:var(--ink);white-space:nowrap}
+a{color:var(--azul)}
+hr{border:0;border-top:1px solid var(--linha);margin:0}
+.secao h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.prompter{position:fixed;inset:0;z-index:10;background:#0a1826;color:#fff;display:grid;grid-template-rows:auto 1fr auto;padding:calc(16px + env(safe-area-inset-top,0px)) max(5vw,16px) calc(16px + env(safe-area-inset-bottom,0px))}
+.prompter[hidden]{display:none}
+.prompter .p-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#b9c9dc;font-size:15px}
+.prompter .p-texto{align-self:center;font:600 clamp(28px,5.4vw,54px)/1.3 "IBM Plex Sans",system-ui,sans-serif;max-width:26ch;margin:0 auto;text-wrap:pretty}
+.prompter .p-tela{color:#8faac8;font-size:16px;text-align:center;margin-top:18px}
+.prompter .p-botoes{display:flex;gap:12px;justify-content:center}
+.prompter .btn{background:#fff;color:#0a1826;border-color:#fff}
+.prompter .btn.claro{background:transparent;color:#fff}
+@media(max-width:860px){.topo .wrap{grid-template-columns:1fr}.duas{grid-template-columns:1fr}}
+@media(max-width:700px){.faixas small{display:none}.faixas a{padding:0 6px;align-items:center}.faixas .nome{display:none}}
+@media(max-width:640px){.linha{grid-template-columns:1fr}.linha.th{display:none}.linha>div{padding:12px 16px 0}.linha>div:last-child{padding-bottom:16px}.tempo{display:flex;gap:10px;align-items:baseline}.legenda{grid-template-columns:1fr}.numeros .num{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){.faixas a{transition:filter .2s}.faixas a:hover{filter:brightness(1.15)}}
+</style>
+
+<header class="band topo">
+  <div class="wrap">
+    <div>
+      <h1>Roteiros da semana</h1>
+      <p>Semana de 07/12/2026. Entraram os roteiros 4 e 5, do Nortiq CRM, falando com o dono de loja. Os roteiros 1 a 3 continuam aqui porque ainda não foram gravados. Em 09/12, as falas dos 5 foram reescritas no jeito de conversa. Pode trocar qualquer palavra pelo seu jeito de falar: o que importa é a ideia e a palavra do comentário no final. Você grava, eu monto e edito no padrão Nortiq, e só posto depois do seu "sim".</p>
+    </div>
+    <div class="numeros">
+      <div><b class="num">5</b><span>roteiros prontos para gravar</span></div>
+      <div><b class="num">0</b><span>créditos da vidIQ gastos nesta semana (sobram 42 até 1/1)</span></div>
+      <div><b class="num">seg</b><span>roteiros novos toda segunda de manhã</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="roteiro1">
+  <div class="wrap roteiro" data-roteiro="Roteiro 1 · O teste do Google">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 1 · O teste do Google</h2>
+        <p class="sub">35 segundos. Você falando para a câmera, com a gravação do site da Salure no meio. Inspirado no vídeo de <a href="https://www.tiktok.com/@oto.alvarenga/video/7691278073597054209">@oto.alvarenga</a>: 41,3 mil visualizações, 139 vezes a média dele.</p>
+      </div>
+      <button class="btn" data-ler="roteiro1" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 1">
+      <div class="faixas">
+        <a href="#r1-1" style="flex:3"><b>1</b><small class="nome">Gancho</small></a>
+        <a href="#r1-2" style="flex:7"><b>2<span class="nome"> Problema</span></b><small>3 a 10 s</small></a>
+        <a href="#r1-3" style="flex:10"><b>3<span class="nome"> Prova: a Salure</span></b><small>10 a 20 s</small></a>
+        <a href="#r1-4" style="flex:10"><b>4<span class="nome"> Oferta</span></b><small>20 a 30 s</small></a>
+        <a href="#r1-5" style="flex:5"><b>5<span class="nome"> Chamada</span></b><small>30 a 35 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>10 s</span><span>20 s</span><span>30 s</span><span>35 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r1-1"><div class="tempo"><b class="num">0–3 s</b><span>Gancho A</span></div><div class="tela">Você olhando para a câmera, com o celular na mão mostrando a busca do Google.<br><span class="txt">FAZ ESSE TESTE AGORA</span></div><div class="fala">Faz um teste aí: pesquisa o nome do seu negócio no Google.</div></div>
+      <div class="linha" id="r1-1b"><div class="tempo"><b class="num">0–3 s</b><span>Gancho B</span></div><div class="tela">O mesmo enquadramento, para o Reels de teste.<br><span class="txt">O QUE APARECE NO GOOGLE?</span></div><div class="fala">Se alguém procurar o seu negócio no Google hoje, o que aparece?</div></div>
+      <div class="linha" id="r1-2"><div class="tempo"><b class="num">3–10 s</b><span>Problema</span></div><div class="tela">Você falando. O texto troca no meio da frase.<br><span class="txt">SÓ O INSTAGRAM?</span> <span class="txt">OU NADA?</span></div><div class="fala">Só o Instagram? Ou nem aparece? Aí a cliente nova acaba indo pro concorrente.</div></div>
+      <div class="linha" id="r1-3"><div class="tempo"><b class="num">10–20 s</b><span>Prova</span></div><div class="tela">A gravação do site da Salure no celular (eu gravo): trabalhos, serviços, o botão do WhatsApp e a decoração de Natal.<br><span class="txt">SITE + WHATSAPP EM 1 TOQUE</span></div><div class="fala">Olha a Salure, cliente minha. Tá tudo ali: os trabalhos, os serviços e o botão do WhatsApp. No Natal o site até ganhou decoração.</div></div>
+      <div class="linha" id="r1-4"><div class="tempo"><b class="num">20–30 s</b><span>Oferta</span></div><div class="tela">Você falando, com dois cartões entrando na tela (eu monto).<br><span class="txt">1º ANO DE DOMÍNIO E HOSPEDAGEM POR NOSSA CONTA</span> <span class="txt">DATAS ESPECIAIS DECORADAS NOS 6 PRIMEIROS MESES</span></div><div class="fala">Eu faço o site do seu negócio. No primeiro ano, domínio e hospedagem são por minha conta. E nos primeiros seis meses, a decoração das datas especiais eu faço de presente.</div></div>
+      <div class="linha" id="r1-5"><div class="tempo"><b class="num">30–35 s</b><span>Chamada</span></div><div class="tela">Você apontando para baixo. Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA "SITE"</span></div><div class="fala">Comenta SITE aqui embaixo que eu te explico como funciona.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg1">Faz o teste: pesquisa o nome do seu negócio no Google. O que aparece?
+
+Se aparece só o Instagram, ou nada, a cliente nova pode acabar marcando com o concorrente.
+
+Na Nortiq eu faço o site do seu negócio, com os seus trabalhos, os seus serviços e o botão do WhatsApp.
+✨ Decoração das datas especiais de graça nos 6 primeiros meses depois da compra do site
+🌐 Domínio e hospedagem por nossa conta no primeiro ano
+
+Comenta SITE que eu te mando como funciona 👇
+
+#criacaodesites #sitesprofissionais #pequenosnegocios #empreendedorismo #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg1" type="button">Copiar</button>
+    </div>
+    <p class="nota"><b>Quem comentar "SITE"</b> precisa receber uma mensagem no direct. No começo dá para responder na mão. Se passar de uns 20 por dia, a gente vê um jeito de automatizar.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band" id="roteiro2">
+  <div class="wrap roteiro" data-roteiro="Roteiro 2 · Só divulga no status?">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 2 · Só divulga no status?</h2>
+        <p class="sub">44 segundos. Só a sua voz, por cima de uma animação que eu monto: o celular vai ganhando peça por peça até virar uma vitrine. Inspirado no vídeo de <a href="https://www.instagram.com/reel/Df4q_aXvti1/">@eupauloleme</a>: 32,5 mil visualizações, 12,5 vezes a média dele.</p>
+      </div>
+      <button class="btn" data-ler="roteiro2" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 2">
+      <div class="faixas">
+        <a href="#r2-1" style="flex:5"><b>1<span class="nome"> Gancho</span></b><small>0 a 5 s</small></a>
+        <a href="#r2-2" style="flex:8"><b>2<span class="nome"> Instagram</span></b><small>5 a 13 s</small></a>
+        <a href="#r2-3" style="flex:8"><b>3<span class="nome"> O site</span></b><small>13 a 21 s</small></a>
+        <a href="#r2-4" style="flex:7"><b>4<span class="nome"> O botão</span></b><small>21 a 28 s</small></a>
+        <a href="#r2-5" style="flex:7"><b>5<span class="nome"> Datas</span></b><small>28 a 35 s</small></a>
+        <a href="#r2-6" style="flex:9"><b>6<span class="nome"> Final</span></b><small>35 a 44 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>11 s</span><span>22 s</span><span>33 s</span><span>44 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r2-1"><div class="tempo"><b class="num">0–5 s</b><span>Gancho A</span></div><div class="tela">Celular com um status de promoção postado e a agenda da semana vazia (exemplo ilustrativo).<br><span class="txt">SÓ NO STATUS?</span></div><div class="fala">Olha, se você só divulga no status do WhatsApp, quem vê é só quem já te conhece.</div></div>
+      <div class="linha" id="r2-1b"><div class="tempo"><b class="num">0–5 s</b><span>Gancho B</span></div><div class="tela">A mesma animação, para o Reels de teste.<br><span class="txt">NINGUÉM MARCOU?</span></div><div class="fala">Postou promoção no status e ninguém marcou? É porque só quem já te conhece vê.</div></div>
+      <div class="linha" id="r2-2"><div class="tempo"><b class="num">5–13 s</b><span>Instagram</span></div><div class="tela">Um perfil de Instagram com fotos. Chega a mensagem "quanto é?", o relógio corre e a conversa fica sem resposta.<br><span class="txt">QUANTO É?</span></div><div class="fala">Aí você vai pro Instagram, né? A cliente chega perguntando “quanto é?”, você demora pra responder… e ela já marcou com outra.</div></div>
+      <div class="linha" id="r2-3"><div class="tempo"><b class="num">13–21 s</b><span>O site</span></div><div class="tela">O site da Salure montando peça por peça: fotos dos trabalhos, depois a lista de serviços.<br><span class="txt">ESSE É O SITE</span></div><div class="fala">Agora olha isso aqui: um site com os seus trabalhos e os seus serviços, tudo num lugar só. A cliente já chega sabendo o que quer.</div></div>
+      <div class="linha" id="r2-4"><div class="tempo"><b class="num">21–28 s</b><span>O botão</span></div><div class="tela">O botão verde do WhatsApp aparece, é tocado e abre a conversa.<br><span class="txt">1 TOQUE NO WHATSAPP</span></div><div class="fala">E tem o botão do WhatsApp em todo canto. Gostou? Clicou, já tá falando com você.</div></div>
+      <div class="linha" id="r2-5"><div class="tempo"><b class="num">28–35 s</b><span>Datas</span></div><div class="tela">O mesmo site ganha a decoração de Natal.<br><span class="txt">DATAS ESPECIAIS</span></div><div class="fala">E no Natal, por exemplo, o site entra no clima também.</div></div>
+      <div class="linha" id="r2-6"><div class="tempo"><b class="num">35–44 s</b><span>Final</span></div><div class="tela">A agenda da semana se enchendo. Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA "VITRINE"</span></div><div class="fala">É tipo uma vitrine que trabalha até de madrugada. Quer uma assim? Comenta VITRINE aqui que eu te mostro.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg2">Só divulga no status do WhatsApp? Então só vê quem já tem o seu número.
+
+Um site junta os seus trabalhos, os seus serviços e o botão do WhatsApp num lugar só, e a cliente nova chega sabendo o que quer.
+
+Na Nortiq:
+✨ Decoração das datas especiais de graça nos 6 primeiros meses depois da compra do site
+🌐 Domínio e hospedagem por nossa conta no primeiro ano
+
+Comenta VITRINE que eu te mostro como fica 👇
+
+#criacaodesites #sitesprofissionais #pequenosnegocios #naildesigner #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg2" type="button">Copiar</button>
+    </div>
+    <p class="nota"><b>Quem comentar "VITRINE"</b> recebe uma mensagem no direct, como no "SITE" do roteiro 1. Palavras diferentes mostram qual vídeo trouxe cada pessoa.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band" id="roteiro3">
+  <div class="wrap roteiro" data-roteiro="Roteiro 3 · A conta do dono de loja">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 3 · A conta do dono de loja</h2>
+        <p class="sub">42 segundos, para o Nortiq CRM. Só a sua voz, por cima de uma animação em linhas brancas que eu monto, com a tela do sistema no meio. Inspirado no vídeo de <a href="https://www.instagram.com/reel/DfiKrqajx99">@polvoapp.com.br</a>: 199 mil visualizações, 92 vezes a média, num perfil de 2,9 mil seguidores.</p>
+      </div>
+      <button class="btn" data-ler="roteiro3" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 3">
+      <div class="faixas">
+        <a href="#r3-1" style="flex:4"><b>1</b><small class="nome">Gancho</small></a>
+        <a href="#r3-2" style="flex:7"><b>2<span class="nome"> A conta</span></b><small>4 a 11 s</small></a>
+        <a href="#r3-3" style="flex:8"><b>3<span class="nome"> O problema</span></b><small>11 a 19 s</small></a>
+        <a href="#r3-4" style="flex:11"><b>4<span class="nome"> O Nortiq</span></b><small>19 a 30 s</small></a>
+        <a href="#r3-5" style="flex:5"><b>5<span class="nome"> Agenda</span></b><small>30 a 35 s</small></a>
+        <a href="#r3-6" style="flex:7"><b>6<span class="nome"> Chamada</span></b><small>35 a 42 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>10 s</span><span>21 s</span><span>31 s</span><span>42 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r3-1"><div class="tempo"><b class="num">0–4 s</b><span>Gancho A</span></div><div class="tela">Uma loja desenhada em linhas brancas, no fundo azul-escuro da Nortiq.<br><span class="txt">A CONTA DO DONO DE LOJA</span></div><div class="fala">Ó, dono de loja, faz essa conta aqui comigo.</div></div>
+      <div class="linha" id="r3-1b"><div class="tempo"><b class="num">0–4 s</b><span>Gancho B</span></div><div class="tela">A mesma animação, para o Reels de teste.<br><span class="txt">O CLIENTE SUMIU?</span></div><div class="fala">Cliente comprou uma vez e nunca mais voltou? Faz essa conta comigo.</div></div>
+      <div class="linha" id="r3-2"><div class="tempo"><b class="num">4–11 s</b><span>A conta</span></div><div class="tela">Um contador sobe até 100 clientes. Depois, só alguns deles acendem.<br><span class="txt">QUANTOS VOLTARAM?</span></div><div class="fala">Quantos clientes compraram com você esse ano? Sei lá, uns cem. Quantos voltaram?</div></div>
+      <div class="linha" id="r3-3"><div class="tempo"><b class="num">11–19 s</b><span>O problema</span></div><div class="tela">Um caderno, uma planilha e uma conversa de WhatsApp lá embaixo, com as datas se apagando.<br><span class="txt">NINGUÉM LEMBROU</span></div><div class="fala">Pois é. E não é que eles sumiram, viu? É que ninguém lembrou deles. A data ficou lá no caderno, perdida no WhatsApp…</div></div>
+      <div class="linha" id="r3-4"><div class="tempo"><b class="num">19–30 s</b><span>O Nortiq</span></div><div class="tela">A tela do Nortiq com dados de exemplo (eu gravo): a ficha do cliente com o que ele comprou, o aviso da manutenção e o botão da mensagem pronta abrindo o WhatsApp.<br><span class="txt">O NORTIQ AVISA</span></div><div class="fala">No Nortiq, cada cliente tem a fichinha com o que comprou. Chegou a época da manutenção, o sistema te avisa. E a mensagem já vem prontinha pro WhatsApp.</div></div>
+      <div class="linha" id="r3-5"><div class="tempo"><b class="num">30–35 s</b><span>Agenda</span></div><div class="tela">A agenda da semana com as visitas marcadas, cada técnico de uma cor.<br><span class="txt">NA AGENDA DO TÉCNICO</span></div><div class="fala">E se tem serviço na rua, já cai na agenda do técnico, com lembrete no celular dele.</div></div>
+      <div class="linha" id="r3-6"><div class="tempo"><b class="num">35–42 s</b><span>Chamada</span></div><div class="tela">Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA "LOJA"</span></div><div class="fala">Quer ver isso funcionando na sua loja? Comenta LOJA que eu te mostro.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg3">Dono de loja, faz a conta: quantos clientes voltaram pra manutenção ou pra comprar de novo com você este ano? 🔧
+
+O cliente não some porque quer. Ele some porque ninguém lembrou dele.
+
+No Nortiq, a ficha guarda o que cada cliente comprou. Quando a manutenção ou a garantia está chegando, o sistema avisa e deixa a mensagem pronta pro WhatsApp. E se tem serviço na rua, a visita já entra na agenda do técnico.
+
+Comenta LOJA que eu te mostro funcionando 👇
+
+#donodeloja #lojista #pequenosnegocios #gestaodeloja #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg3" type="button">Copiar</button>
+    </div>
+    <p class="nota"><b>Quem comentar "LOJA"</b> recebe uma mensagem no direct chamando para ver o sistema pelo WhatsApp. Aí você mostra a Loja Teste funcionando, como diz o site da Nortiq.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band" id="roteiro4">
+  <div class="wrap roteiro" data-roteiro="Roteiro 4 · O orçamento esquecido">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 4 · O orçamento esquecido</h2>
+        <p class="sub">38 segundos, para o Nortiq CRM. Você falando para a câmera, com o celular mostrando a Loja Teste. Formato inspirado no vídeo de <a href="https://www.instagram.com/reel/DfnQMnaJNxg">@ideivan_lima</a>: 82 mil visualizações, 32 vezes a média dele, falando com donos de loja e apontando para a tela do celular.</p>
+      </div>
+      <button class="btn" data-ler="roteiro4" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 4">
+      <div class="faixas">
+        <a href="#r4-1" style="flex:4"><b>1</b><small class="nome">Gancho</small></a>
+        <a href="#r4-2" style="flex:8"><b>2<span class="nome"> Problema</span></b><small>4 a 12 s</small></a>
+        <a href="#r4-3" style="flex:10"><b>3<span class="nome"> O Nortiq</span></b><small>12 a 22 s</small></a>
+        <a href="#r4-4" style="flex:10"><b>4<span class="nome"> Retorno</span></b><small>22 a 32 s</small></a>
+        <a href="#r4-5" style="flex:6"><b>5<span class="nome"> Chamada</span></b><small>32 a 38 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>10 s</span><span>19 s</span><span>29 s</span><span>38 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r4-1"><div class="tempo"><b class="num">0–4 s</b><span>Gancho A</span></div><div class="tela">Você olhando para a câmera, com o celular na mão.<br><span class="txt">O ORÇAMENTO ESQUECIDO</span></div><div class="fala">Dono de loja, quantos orçamentos você mandou e esqueceu esse mês?</div></div>
+      <div class="linha" id="r4-1b"><div class="tempo"><b class="num">0–4 s</b><span>Gancho B</span></div><div class="tela">O mesmo enquadramento, para o Reels de teste.<br><span class="txt">“VOU PENSAR”</span></div><div class="fala">O cliente falou “vou pensar”… e aí, você chamou ele de novo?</div></div>
+      <div class="linha" id="r4-2"><div class="tempo"><b class="num">4–12 s</b><span>Problema</span></div><div class="tela">Você falando. Atrás, balões de WhatsApp subindo (eu monto).<br><span class="txt">A CONVERSA DESCEU</span></div><div class="fala">Você manda o preço, ele fala que vai pensar, chega um monte de conversa… e ninguém lembra de chamar ele de novo.</div></div>
+      <div class="linha" id="r4-3"><div class="tempo"><b class="num">12–22 s</b><span>O Nortiq</span></div><div class="tela">A tela do Nortiq com dados de exemplo (eu gravo): os orçamentos andando pelas etapas e o total em negociação.<br><span class="txt">QUANTO AINDA TÁ PRA FECHAR</span></div><div class="fala">No Nortiq, cada orçamento fica numa etapa. E você vê quanto dinheiro ainda tá pra fechar.</div></div>
+      <div class="linha" id="r4-4"><div class="tempo"><b class="num">22–32 s</b><span>Retorno</span></div><div class="tela">Você apontando para o celular. Na tela, a objeção anotada e o retorno nas tarefas do dia.<br><span class="txt">ACHOU CARO?</span> <span class="txt">RETORNO NA LISTA DO DIA</span></div><div class="fala">Achou caro? Foi ver em outra loja? Você anota. E o retorno aparece nas suas tarefas do dia.</div></div>
+      <div class="linha" id="r4-5"><div class="tempo"><b class="num">32–38 s</b><span>Chamada</span></div><div class="tela">Você apontando para baixo. Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA “ORÇAMENTO”</span></div><div class="fala">Quer ver isso com os orçamentos da sua loja? Comenta ORÇAMENTO que eu te mostro.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg4">Dono de loja: quantos orçamentos você mandou esse mês e ninguém voltou pra chamar o cliente? 📋
+
+O cliente diz "vou pensar", a conversa desce no WhatsApp e o orçamento fica esquecido.
+
+No Nortiq, cada orçamento anda por etapas, do pedido até a venda concluída. Você vê quanto está em negociação, anota o motivo de cada "vou pensar" e o retorno fica nas tarefas do dia.
+
+Comenta ORÇAMENTO que eu te mostro funcionando 👇
+
+#donodeloja #lojista #pequenosnegocios #gestaodeloja #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg4" type="button">Copiar</button>
+    </div>
+    <p class="nota"><b>Quem comentar "ORÇAMENTO"</b> recebe uma mensagem no direct chamando para o WhatsApp. Lá você mostra os orçamentos da Loja Teste.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band" id="roteiro5">
+  <div class="wrap roteiro" data-roteiro="Roteiro 5 · Foi mesmo o preço?">
+    <div class="cab">
+      <div>
+        <h2>Roteiro 5 · Foi mesmo o preço?</h2>
+        <p class="sub">35 segundos, para o Nortiq CRM. Só a sua voz, por cima de uma animação em linhas brancas que eu monto, com a tela do sistema no meio. Tema inspirado no vídeo de <a href="https://www.instagram.com/reel/DeDHjgOP4rg">@irmaosfiorio</a>: 3,6 milhões de visualizações num perfil de 768 seguidores, sobre o preço da concorrência.</p>
+      </div>
+      <button class="btn" data-ler="roteiro5" type="button">Ler gravando</button>
+    </div>
+    <div class="regua" aria-label="Régua de tempo do roteiro 5">
+      <div class="faixas">
+        <a href="#r5-1" style="flex:4"><b>1</b><small class="nome">Gancho</small></a>
+        <a href="#r5-2" style="flex:8"><b>2<span class="nome"> O palpite</span></b><small>4 a 12 s</small></a>
+        <a href="#r5-3" style="flex:8"><b>3<span class="nome"> O motivo</span></b><small>12 a 20 s</small></a>
+        <a href="#r5-4" style="flex:9"><b>4<span class="nome"> Relatório</span></b><small>20 a 29 s</small></a>
+        <a href="#r5-5" style="flex:6"><b>5<span class="nome"> Chamada</span></b><small>29 a 35 s</small></a>
+      </div>
+      <div class="escala"><span>0 s</span><span>9 s</span><span>18 s</span><span>26 s</span><span>35 s</span></div>
+    </div>
+    <div class="tabela">
+      <div class="linha th"><div>Cena</div><div>Na tela</div><div>Você fala</div></div>
+      <div class="linha" id="r5-1"><div class="tempo"><b class="num">0–4 s</b><span>Gancho A</span></div><div class="tela">Uma etiqueta de preço desenhada em linhas brancas, no fundo azul-escuro da Nortiq.<br><span class="txt">FOI MESMO O PREÇO?</span></div><div class="fala">Perdeu venda esse mês? Foi mesmo por causa do preço?</div></div>
+      <div class="linha" id="r5-1b"><div class="tempo"><b class="num">0–4 s</b><span>Gancho B</span></div><div class="tela">A mesma animação, para o Reels de teste.<br><span class="txt">ACHOU CARO?</span></div><div class="fala">Todo cliente que some achou caro? Será mesmo?</div></div>
+      <div class="linha" id="r5-2"><div class="tempo"><b class="num">4–12 s</b><span>O palpite</span></div><div class="tela">Balões de conversa caem um por um: “tá caro”, “vou ver em outra loja”, “depois te falo”.<br><span class="txt">É SÓ CHUTE</span></div><div class="fala">Todo dono de loja acha que é o preço, né? Mas se ninguém anota o motivo, é chute.</div></div>
+      <div class="linha" id="r5-3"><div class="tempo"><b class="num">12–20 s</b><span>O motivo</span></div><div class="tela">A tela do Nortiq com dados de exemplo (eu gravo): o orçamento perdido com o motivo marcado.<br><span class="txt">O MOTIVO FICA ANOTADO</span></div><div class="fala">No Nortiq, quando a venda não fecha, você anota o porquê: achou caro, foi pra outra loja, seja lá o que for.</div></div>
+      <div class="linha" id="r5-4"><div class="tempo"><b class="num">20–29 s</b><span>Relatório</span></div><div class="tela">O relatório em PDF da loja de exemplo, com as vendas, o funil e as perdas do mês.<br><span class="txt">VENDAS, FUNIL E PERDAS</span></div><div class="fala">Aí no fim do mês, o relatório te mostra o que vendeu e o que perdeu. E você decide olhando o número, não no achismo.</div></div>
+      <div class="linha" id="r5-5"><div class="tempo"><b class="num">29–35 s</b><span>Chamada</span></div><div class="tela">Fecha no cartão da Nortiq com o WhatsApp.<br><span class="txt">COMENTA “RELATÓRIO”</span></div><div class="fala">Quer ver um relatório de exemplo? Comenta RELATÓRIO que eu te mostro.</div></div>
+    </div>
+    <div class="legenda">
+      <div>
+        <h3>Legenda sugerida</h3>
+        <pre id="leg5">Você perdeu venda esse mês. Foi mesmo pelo preço? 🤔
+
+Sem anotar o motivo, é só palpite.
+
+No Nortiq, quando a venda não fecha, o motivo fica anotado. E no fim do mês o relatório em PDF mostra as vendas, o funil e as perdas da loja.
+
+Comenta RELATÓRIO que eu te mostro um de exemplo 👇
+
+#donodeloja #lojista #pequenosnegocios #gestaodeloja #nortiq</pre>
+      </div>
+      <button class="btn claro" data-copiar="leg5" type="button">Copiar</button>
+    </div>
+    <p class="nota"><b>Quem comentar "RELATÓRIO"</b> recebe uma mensagem no direct chamando para o WhatsApp. Lá você mostra o relatório da Loja Teste, que só tem dados de exemplo.</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="band secao">
+  <div class="wrap">
+    <div>
+      <h2>Por que esses vídeos deram certo</h2>
+      <p class="nota">A vidIQ procurou Reels e TikToks em português, desde setembro, que tiveram muito mais visualizações que o normal do próprio perfil. Estes dois foram assistidos cena por cena.</p>
+    </div>
+    <div class="duas">
+      <div class="bloco">
+        <h3>@oto.alvarenga · ferramenta grátis</h3>
+        <div class="dado"><span><b>41,3 mil</b> views</span><span><b>139×</b> a média</span><span><b>37 s</b></span></div>
+        <ul>
+          <li><b>Gancho em 3 segundos:</b> "Isso aqui eu cobrava dos meus clientes. Agora tá de graça." Já começa falando, sem "oi, eu sou".</li>
+          <li><b>Prova na tela:</b> mostra a ferramenta funcionando, com a nota de 0 a 100.</li>
+          <li><b>Ritmo:</b> troca de imagem a cada 3 a 5 segundos, e as palavras principais aparecem grandes na tela.</li>
+          <li><b>Final:</b> "Comenta RAIO-X que eu te mando o link." Pedir uma palavra no comentário gera conversa e o Instagram entrega mais.</li>
+        </ul>
+      </div>
+      <div class="bloco">
+        <h3>@eupauloleme · manicure no status</h3>
+        <div class="dado"><span><b>32,5 mil</b> views</span><span><b>12,5×</b> a média</span><span><b>76 s</b></span></div>
+        <ul>
+          <li><b>Gancho:</b> fala direto com a dona do negócio sobre um erro que ela comete: "Se você só divulgar no status, não vai ter agenda cheia."</li>
+          <li><b>Estrutura em corrente:</b> "Mas..." (o problema) e "Então você..." (a solução), uma peça de cada vez.</li>
+          <li><b>Nome em cada peça:</b> "Esse é o perfil", "Esse é o botão". Fica fácil de lembrar.</li>
+          <li><b>Final:</b> uma pergunta com duas respostas para comentar e "manda para a sua manicure", que faz o vídeo ser compartilhado.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="margin-top:28px">Busca do CRM (04/12)</h3>
+    <p class="nota">Uma busca só, de 5 créditos, por vídeos de quem vende sistema para donos de loja. Estes dois não foram assistidos cena por cena: a análise vem da própria busca.</p>
+    <div class="duas">
+      <div class="bloco">
+        <h3>@polvoapp.com.br · a conta do lava-jato</h3>
+        <div class="dado"><span><b>199 mil</b> views</span><span><b>92×</b> a média</span><span><b>2,9 mil</b> seguidores</span></div>
+        <ul>
+          <li><b>Gancho com o ramo no nome:</b> "Dono de lava-jato, faz essa conta comigo." Quem é do ramo para na hora.</li>
+          <li><b>A conta:</b> quantos carros lavou, quantos voltaram. O número mostra o problema sem precisar dizer "você está perdendo dinheiro".</li>
+          <li><b>Animação em linhas brancas</b> no fundo escuro, e só depois o sistema resolvendo.</li>
+          <li><b>Perfil pequeno:</b> prova que um vídeo bem feito para um ramo só viraliza mesmo sem seguidores.</li>
+        </ul>
+      </div>
+      <div class="bloco">
+        <h3>@nuncacai · o fiado</h3>
+        <div class="dado"><span><b>254 mil</b> views</span><span><b>44×</b> a média</span><span><b>29 mil</b> seguidores</span></div>
+        <ul>
+          <li><b>Gancho com uma dor do dono:</b> "O fiado tá falindo a loja?"</li>
+          <li><b>Desenho animado simples</b>, sem rosto: um personagem passa pelo problema.</li>
+          <li><b>Depois, a solução em passos</b>, com o aplicativo resolvendo cada um.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota">Também na busca do CRM: <a href="https://www.instagram.com/reel/DeDHjgOP4rg">@irmaosfiorio</a> (3,6 milhões de views com 768 seguidores, "Você cobre o valor da concorrência? Eu não"), <a href="https://www.instagram.com/reel/DfzdLdyRf2p">@felipejunior01_</a> (83 mil, o dono andando pela loja) e <a href="https://www.instagram.com/reel/DfnQMnaJNxg">@ideivan_lima</a> (82 mil, "Ideia para donos de loja" e "Comenta IDEIAS"). Os dois últimos viraram os roteiros 4 e 5.</p>
+    <p class="nota">Também apareceram na busca: <a href="https://www.instagram.com/reel/DgY3kw6xblD">@brunoluissmkt</a> (193,5 mil views, estratégia para lotar a agenda de salão, "Comente AGENDA") e <a href="https://www.tiktok.com/@cielobr_oficial/video/7689546320209693972">@cielobr_oficial</a> (661 mil, "a realidade de ser sua própria chefe"). Pedir uma palavra no comentário apareceu em 3 dos 5 melhores do Instagram.</p>
+    <h3 style="margin-top:28px">Semana de 07/12: de onde vieram os roteiros 4 e 5</h3>
+    <p class="nota">Nenhum crédito gasto: os dois vídeos já tinham aparecido na busca do CRM de 04/12. Não foram assistidos cena por cena; a análise vem da própria busca.</p>
+    <div class="duas">
+      <div class="bloco">
+        <h3>@ideivan_lima · ideia para donos de loja</h3>
+        <div class="dado"><span><b>82,1 mil</b> views</span><span><b>32×</b> a média</span><span><b>22,5 mil</b> seguidores</span></div>
+        <ul>
+          <li><b>Gancho chamando o público pelo nome:</b> "Ideia incrível para donos de loja", com ele apontando para o celular.</li>
+          <li><b>A ideia aparece na tela do celular</b>, passo a passo, e depois o resultado.</li>
+          <li><b>Fecha pedindo uma palavra</b> no comentário ("Comenta IDEIAS").</li>
+        </ul>
+      </div>
+      <div class="bloco">
+        <h3>@irmaosfiorio · o preço da concorrência</h3>
+        <div class="dado"><span><b>3,6 milhões</b> de views</span><span><b>2.792×</b> a média</span><span><b>768</b> seguidores</span></div>
+        <ul>
+          <li><b>A frase que todo dono escuta</b> escrita na tela: "Você cobre o valor da concorrência?"</li>
+          <li><b>Vídeo parado do dia a dia</b>, só com música: quem segura o vídeo é a frase, não a produção.</li>
+          <li><b>Perfil minúsculo:</b> o assunto certo viralizou mesmo sem seguidores.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section class="band secao">
+  <div class="wrap">
+    <h2>Como gravar e me mandar</h2>
+    <div class="duas">
+      <div class="bloco">
+        <h3>Roteiros 1 e 4: você falando</h3>
+        <ul>
+          <li>Celular em pé, na altura dos olhos, apoiado em algo firme.</li>
+          <li>De frente para uma janela, de dia. Nada de luz forte atrás de você.</li>
+          <li>Fundo simples e arrumado, lugar quieto.</li>
+          <li>Grave cada cena separada, duas vezes. Espere 1 segundo antes e depois de falar.</li>
+          <li>Olhe para a lente, não para a tela. Leia a frase no tablet ou no computador com o botão "Ler gravando", e fale olhando para a lente.</li>
+        </ul>
+      </div>
+      <div class="bloco">
+        <h3>Roteiros 2, 3 e 5: só a voz</h3>
+        <ul>
+          <li>Use o gravador de voz do celular, a um palmo da boca.</li>
+          <li>Num cômodo com cortina, sofá ou roupas, que abafam o eco. Dentro do carro parado também funciona.</li>
+          <li>Leia cena por cena, com calma, como se estivesse explicando para uma cliente.</li>
+          <li>Errou? Pare, respire e repita a frase inteira. Eu corto na edição.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota"><b>Dois começos:</b> cada roteiro tem o gancho A e o gancho B. Grave os dois; o resto do vídeo é igual. Se o Instagram já tiver liberado os Reels de teste para o @nort.iq, a gente posta as duas versões só para quem não segue, e a que for melhor vai para os seus seguidores. Se ainda não tiver, posto a versão A como sempre. Nos dois casos, só agendo com o seu "sim".</p>
+    <p class="nota"><b>Para me mandar:</b> suba os arquivos numa pasta do Google Drive, deixe o link como "qualquer pessoa com o link" e cole o link aqui no chat. Depois que eu baixar, você pode voltar a pasta para "restrito".</p>
+  </div>
+</section>
+</main>
+
+<div class="prompter" id="prompter" hidden role="dialog" aria-modal="true" aria-label="Leitura para gravar">
+  <div class="p-topo"><span id="p-pos"></span><button class="btn claro" id="p-fechar" type="button">Fechar</button></div>
+  <div style="align-self:center"><p class="p-texto" id="p-texto"></p><p class="p-tela" id="p-tela"></p></div>
+  <div class="p-botoes"><button class="btn claro" id="p-ant" type="button">Anterior</button><button class="btn" id="p-prox" type="button">Próxima</button></div>
+</div>
+
+<script>
+{
+  const prompter = document.getElementById('prompter');
+  const texto = document.getElementById('p-texto');
+  const tela = document.getElementById('p-tela');
+  const pos = document.getElementById('p-pos');
+  let cenas = [];
+  let atual = 0;
+  let nomeRoteiro = '';
+
+  const mostrar = () => {
+    const c = cenas[atual];
+    texto.textContent = c.fala;
+    tela.textContent = c.tempo + ' · ' + c.nome;
+    pos.textContent = nomeRoteiro + ' · cena ' + (atual + 1) + ' de ' + cenas.length;
+    document.getElementById('p-ant').disabled = atual === 0;
+    document.getElementById('p-prox').textContent = atual === cenas.length - 1 ? 'Recomeçar' : 'Próxima';
+  };
+  const andar = (passo) => {
+    if (!cenas.length) return;
+    if (passo > 0 && atual === cenas.length - 1) atual = 0;
+    else atual = Math.max(0, Math.min(cenas.length - 1, atual + passo));
+    mostrar();
+  };
+  const fechar = () => { prompter.hidden = true; document.body.style.overflow = ''; };
+
+  document.querySelectorAll('[data-ler]').forEach((botao) => {
+    botao.addEventListener('click', () => {
+      const secao = document.getElementById(botao.dataset.ler);
+      nomeRoteiro = secao.querySelector('[data-roteiro]').dataset.roteiro.split(' · ')[0];
+      cenas = [...secao.querySelectorAll('.linha:not(.th)')].map((linha) => ({
+        fala: linha.querySelector('.fala').textContent.trim(),
+        tempo: linha.querySelector('.tempo .num').textContent.trim(),
+        nome: linha.querySelector('.tempo span').textContent.trim()
+      }));
+      atual = 0;
+      prompter.hidden = false;
+      document.body.style.overflow = 'hidden';
+      mostrar();
+      document.getElementById('p-prox').focus();
+    });
+  });
+  document.getElementById('p-ant').addEventListener('click', () => andar(-1));
+  document.getElementById('p-prox').addEventListener('click', () => andar(1));
+  document.getElementById('p-fechar').addEventListener('click', fechar);
+  document.addEventListener('keydown', (e) => {
+    if (prompter.hidden) return;
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); andar(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); andar(-1); }
+    if (e.key === 'Escape') fechar();
+  });
+
+  document.querySelectorAll('[data-copiar]').forEach((botao) => {
+    botao.addEventListener('click', () => {
+      const alvo = document.getElementById(botao.dataset.copiar);
+      const pronto = () => { botao.textContent = 'Copiado'; setTimeout(() => { botao.textContent = 'Copiar'; }, 1800); };
+      const selecionar = () => {
+        const r = document.createRange();
+        r.selectNodeContents(alvo);
+        const s = window.getSelection();
+        s.removeAllRanges();
+        s.addRange(r);
+        botao.textContent = 'Selecionado';
+      };
+      try {
+        navigator.clipboard.writeText(alvo.textContent).then(pronto, selecionar);
+      } catch (erro) {
+        selecionar();
+      }
+    });
+  });
+}
+</script>

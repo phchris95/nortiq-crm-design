@@ -1,0 +1,268 @@
+<title>Prévia Nail Designer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE occasion: o site de verdade de uma nail designer, com uma faixa da Nortiq por cima
+   IDEA a cartela de pontinhas de unha que todo estúdio tem no balcão
+   PICTURE fileira de pontinhas desenhadas, cada uma com um trabalho, subindo da borda do topo
+   COLOUR fundo nude claro, vinho de esmalte no topo e no fim, rosa forte para o que importa
+   TYPE Gloock no nome e nos títulos + Figtree no texto
+   LAYOUT laptop: nome e botões em cima, pontinhas na largura toda; celular: o mesmo em coluna */
+:root{color-scheme:light dark;--bg:light-dark(#fff5f2,#170a10);--ink:light-dark(#2b0f19,#f7e4e0);--muted:light-dark(#76535d,#cba9b2);--line:light-dark(#ecd2cb,#3b1e29);--card:light-dark(#ffffff,#22111a);--accent:light-dark(#c2255c,#ff7aa2);--vinho:#5e0d28;--vinho-ink:#fde9e4;--vinho-muted:#e9b9c0;--nortiq:#0e2a47;--wa:#1d8f4e}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Gloock,Georgia,"Times New Roman",serif;font-weight:400;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin-inline:auto}
+.band{padding-block:clamp(40px,6vw,80px)}
+.ribbon{background:var(--nortiq);color:#fff;font-size:14px;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 9px);padding-bottom:9px}
+.ribbon .wrap{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:center}
+.ribbon b{font-weight:600}
+.ribbon a{color:#fff;font-weight:600;white-space:nowrap}
+.hero{background:var(--vinho);color:var(--vinho-ink);padding-top:20px}
+.nav{display:flex;align-items:center;gap:20px;justify-content:space-between}
+.marca{font-family:Gloock,Georgia,serif;font-size:22px;text-decoration:none}
+.links{display:flex;gap:22px;font-size:15px}
+.links a{text-decoration:none;color:var(--vinho-muted)}
+.links a:hover{color:var(--vinho-ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}
+.btn.claro{background:var(--vinho-ink);color:var(--vinho)}
+.btn.linha{border:1.5px solid var(--vinho-muted);color:var(--vinho-ink)}
+.btn.rosa{background:var(--accent);color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.topo{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-block:clamp(36px,6vw,72px) 28px}
+.topo h1{font-size:clamp(46px,7.4vw,92px)}
+.ramo{font-size:15px;color:var(--vinho-muted);margin-bottom:14px}
+.frase{font-size:clamp(17px,1.6vw,20px);color:var(--vinho-ink);max-width:34ch}
+.lado{display:grid;gap:18px;justify-items:start}
+.nota{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--vinho-muted)}
+.nota b{font-size:22px;color:var(--vinho-ink);font-weight:700}
+.estrelas{color:#f4b740;letter-spacing:2px}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.pontas{position:relative;height:clamp(170px,22vw,290px)}
+.pontas svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sec-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:28px}
+.sec-cab h2{font-size:clamp(34px,4.4vw,52px)}
+.sec-cab p{color:var(--muted);max-width:46ch}
+.precos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.preco{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding-block:18px;border-bottom:1px solid var(--line)}
+.preco h3{font-family:Figtree,system-ui,sans-serif;font-size:18px;font-weight:600;letter-spacing:0;line-height:1.3}
+.preco p{grid-column:1;color:var(--muted);font-size:15px}
+.preco .valor{grid-column:2;grid-row:1/span 2;align-self:center;text-align:right;font-size:18px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.preco .valor small{display:block;font-size:13px;font-weight:500;color:var(--muted)}
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.galeria figure{margin:0;display:grid;gap:10px}
+.galeria .foto{aspect-ratio:5/4;border-radius:18px;overflow:hidden;max-width:100%}
+.galeria svg{width:100%;height:100%;display:block}
+.galeria figcaption{font-weight:600}
+.avaliacoes{display:grid;grid-template-columns:minmax(0,.8fr) repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.resumo{display:grid;align-content:start;gap:6px}
+.resumo .grande{font-family:Gloock,Georgia,serif;font-size:72px;line-height:1}
+.resumo p{color:var(--muted)}
+.cartao{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:12px;align-content:start}
+.cartao .quem{font-size:14px;color:var(--muted)}
+.aviso{margin-top:18px;font-size:14px;color:var(--muted)}
+.onde{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
+.onde .end{font-size:20px;margin-block:10px 20px;max-width:30ch}
+.horas{width:100%;border-collapse:collapse;font-size:16px}
+.horas td{padding:14px 0;border-bottom:1px solid var(--line)}
+.horas td:last-child{text-align:right;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.horas tr.fechado td:last-child{color:var(--muted);font-weight:500}
+.contatos{display:grid;gap:8px;font-size:16px}
+.contatos span{color:var(--muted)}
+.fim{background:var(--vinho);color:var(--vinho-ink);text-align:left}
+.fim .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.fim h2{font-size:clamp(34px,4.6vw,56px);max-width:16ch}
+.fim p{color:var(--vinho-muted);margin-top:10px}
+footer{font-size:14px;color:var(--muted);padding-block:28px calc(28px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.flutua{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;border-radius:999px;min-height:52px;padding:0 20px;display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:5}
+.flutua svg{width:22px;height:22px}
+@media(max-width:820px){.links{display:none}.topo{grid-template-columns:1fr}.avaliacoes{grid-template-columns:1fr}.resumo{grid-template-columns:auto 1fr;align-items:center;column-gap:16px}.resumo .grande{grid-row:span 2}}
+@media(max-width:720px){.precos{grid-template-columns:1fr}.galeria{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.onde{grid-template-columns:1fr}}
+@media(max-width:420px){.nav .btn{padding:0 14px;min-height:40px;font-size:15px}.marca{font-size:20px}}
+</style>
+
+<div class="ribbon gut"><div class="wrap"><span><b>Prévia feita pela Nortiq</b> · exemplo com dados fictícios</span><span>Gostou? <a href="https://wa.me/5511934727720">(11) 93472-7720</a></span></div></div>
+
+<header class="hero">
+  <div class="gut"><div class="wrap">
+    <nav class="nav" aria-label="Menu">
+      <a class="marca" id="marca" href="#topo"></a>
+      <div class="links"><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#avaliacoes">Avaliações</a><a href="#onde">Onde estamos</a></div>
+      <a class="btn claro" data-wa href="#">Agendar</a>
+    </nav>
+    <div class="topo" id="topo">
+      <div><p class="ramo" id="ramo"></p><h1 id="nome"></h1></div>
+      <div class="lado">
+        <p class="frase" id="frase"></p>
+        <p class="nota"><b id="nota"></b><span class="estrelas" aria-hidden="true">★★★★★</span><span id="qtd"></span></p>
+        <div class="acoes"><a class="btn claro" data-wa href="#">Agendar pelo WhatsApp</a><a class="btn linha" href="#servicos">Ver serviços</a></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="pontas" id="pontas" role="img" aria-label="Pontinhas de unha com os trabalhos do estúdio"></div>
+</header>
+
+<main>
+  <section class="band gut" id="servicos"><div class="wrap">
+    <div class="sec-cab"><h2>Serviços</h2><p>Valores de referência. O valor final depende do formato, do comprimento e da arte.</p></div>
+    <div class="precos" id="precos"></div>
+  </div></section>
+
+  <section class="band gut" id="trabalhos" style="padding-top:0"><div class="wrap">
+    <div class="sec-cab"><h2>Trabalhos</h2><p id="insta-txt"></p></div>
+    <div class="galeria" id="galeria"></div>
+  </div></section>
+
+  <section class="band gut" id="avaliacoes" style="padding-top:0"><div class="wrap">
+    <div class="sec-cab"><h2>Quem já veio</h2></div>
+    <div class="avaliacoes">
+      <div class="resumo"><span class="grande" id="nota2"></span><span class="estrelas" aria-hidden="true">★★★★★</span><p id="qtd2"></p></div>
+      <div id="cartoes" style="display:contents"></div>
+    </div>
+    <p class="aviso">Textos de exemplo. Na prévia de cada cliente entram as avaliações do Google dela.</p>
+  </div></section>
+
+  <section class="band gut" id="onde" style="padding-top:0"><div class="wrap onde">
+    <div>
+      <h2 style="font-size:clamp(34px,4.4vw,52px)">Onde estamos</h2>
+      <p class="end" id="endereco"></p>
+      <div class="acoes"><a class="btn rosa" id="mapa" href="#">Abrir no Google Maps</a></div>
+      <div class="contatos" style="margin-top:24px">
+        <p><span>WhatsApp </span><a data-wa href="#" id="wa-txt"></a></p>
+        <p><span>Instagram </span><a id="insta" href="#"></a></p>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size:26px;margin-bottom:6px">Horários</h3>
+      <table class="horas"><tbody id="horas"></tbody></table>
+    </div>
+  </div></section>
+
+  <section class="band gut fim"><div class="wrap">
+    <div><h2>Escolha a arte e garanta o seu horário</h2><p>Atendimento com hora marcada. Responde rápido pelo WhatsApp.</p></div>
+    <a class="btn claro" data-wa href="#">Agendar pelo WhatsApp</a>
+  </div></section>
+</main>
+
+<footer class="gut"><div class="wrap"><span id="rodape"></span><span>Site feito pela <a href="https://nortiqtec.com.br">Nortiq</a></span></div></footer>
+
+<a class="flutua" data-wa href="#" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>Agendar</a>
+
+<script>
+{
+  // Troque só este bloco para montar a prévia de cada cliente.
+  const DADOS = {
+    nome: 'Ateliê Camélia',
+    ramo: 'Nail designer em Vila Mariana, São Paulo',
+    frase: 'Fibra, gel e nail art feitos com calma, do jeito que você imaginou.',
+    whatsapp: '5511900000000',
+    whatsappTexto: '(11) 90000-0000',
+    mensagem: 'Olá! Vi o site e quero agendar um horário.',
+    instagram: 'ateliecamelia.exemplo',
+    nota: 4.9,
+    avaliacoes: 87,
+    endereco: 'Rua Exemplo, 120, sala 4, Vila Mariana, São Paulo',
+    horarios: [['Terça a sexta', '9h às 19h'], ['Sábado', '8h às 17h'], ['Domingo e segunda', 'Fechado']],
+    servicos: [
+      ['Alongamento em fibra de vidro', 'Formato e comprimento à sua escolha', 'R$ 160'],
+      ['Manutenção do alongamento', 'A cada 15 a 21 dias', 'R$ 110'],
+      ['Esmaltação em gel', 'Brilho que dura mais que o esmalte comum', 'R$ 70'],
+      ['Banho de gel', 'Sobre a unha natural', 'R$ 120'],
+      ['Nail art', 'Por unha', 'R$ 8', 'a partir de'],
+      ['Pé e mão', 'Cutilagem e esmaltação comum', 'R$ 55']
+    ],
+    trabalhos: [['francesa', 'Francesinha clássica'], ['glitter', 'Glitter dourado'], ['flores', 'Flores delicadas'], ['cromado', 'Cromado rosé'], ['cereja', 'Vermelho cereja'], ['poa', 'Poá preto e branco']],
+    depoimentos: [
+      ['Atendimento caprichado, pontual, e a fibra durou certinho até a manutenção.', 'Cliente no Google'],
+      ['A nail art ficou igualzinha à foto que eu levei. Ambiente muito tranquilo.', 'Cliente no Google'],
+      ['Faço a manutenção aqui há meses e nunca descolou. Recomendo demais.', 'Cliente no Google']
+    ]
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = (n) => n.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const wa = 'https://wa.me/' + DADOS.whatsapp + '?text=' + encodeURIComponent(DADOS.mensagem);
+
+  $('marca').textContent = DADOS.nome;
+  $('nome').textContent = DADOS.nome;
+  $('ramo').textContent = DADOS.ramo;
+  $('frase').textContent = DADOS.frase;
+  $('nota').textContent = num(DADOS.nota);
+  $('nota2').textContent = num(DADOS.nota);
+  $('qtd').textContent = DADOS.avaliacoes + ' avaliações no Google';
+  $('qtd2').textContent = 'Nota média em ' + DADOS.avaliacoes + ' avaliações no Google';
+  $('endereco').textContent = DADOS.endereco;
+  $('mapa').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(DADOS.nome + ', ' + DADOS.endereco);
+  $('wa-txt').textContent = DADOS.whatsappTexto;
+  $('insta').textContent = '@' + DADOS.instagram;
+  $('insta').href = 'https://www.instagram.com/' + encodeURIComponent(DADOS.instagram) + '/';
+  $('insta-txt').textContent = 'Alguns dos trabalhos recentes. Tem muito mais no Instagram @' + DADOS.instagram + '.';
+  $('rodape').textContent = DADOS.nome + ' · ' + DADOS.endereco;
+  document.querySelectorAll('[data-wa]').forEach((a) => { a.href = wa; });
+
+  $('precos').innerHTML = DADOS.servicos.map(([n, d, v, pre]) =>
+    '<div class="preco"><h3>' + esc(n) + '</h3><p>' + esc(d) + '</p><span class="valor">' + (pre ? '<small>' + esc(pre) + '</small>' : '') + esc(v) + '</span></div>').join('');
+
+  $('horas').innerHTML = DADOS.horarios.map(([d, h]) =>
+    '<tr' + (/fechado/i.test(h) ? ' class="fechado"' : '') + '><td>' + esc(d) + '</td><td>' + esc(h) + '</td></tr>').join('');
+
+  $('cartoes').innerHTML = DADOS.depoimentos.map(([t, q]) =>
+    '<figure class="cartao" style="margin:0"><span class="estrelas" aria-hidden="true">★★★★★</span><blockquote style="margin:0">' + esc(t) + '</blockquote><figcaption class="quem">' + esc(q) + '</figcaption></figure>').join('');
+
+  // Pontinhas de unha: formato amendoado, com brilho, subindo da borda de baixo
+  const amendoa = (x, y, w, h) => 'M' + (x + w / 2) + ' ' + y + 'C' + (x + w * .8) + ' ' + (y + h * .05) + ' ' + (x + w) + ' ' + (y + h * .28) + ' ' + (x + w) + ' ' + (y + h * .5) + 'V' + (y + h) + 'H' + x + 'V' + (y + h * .5) + 'C' + x + ' ' + (y + h * .28) + ' ' + (x + w * .2) + ' ' + (y + h * .05) + ' ' + (x + w / 2) + ' ' + y + 'Z';
+  let semente = 7;
+  const acaso = () => (semente = semente * 16807 % 2147483647) / 2147483647;
+  const defs = (p) => '<defs>' +
+    '<linearGradient id="' + p + 'ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d68a"/><stop offset="1" stop-color="#b8862b"/></linearGradient>' +
+    '<linearGradient id="' + p + 'cromo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9dbe5"/><stop offset=".45" stop-color="#c79bb0"/><stop offset=".6" stop-color="#fff4f8"/><stop offset="1" stop-color="#a97f95"/></linearGradient>' +
+    '<linearGradient id="' + p + 'cereja" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d81e4a"/><stop offset="1" stop-color="#8f0f2f"/></linearGradient></defs>';
+  const ponta = (p, i, tipo, x, y, w, h) => {
+    const d = amendoa(x, y, w, h), id = p + 'c' + i;
+    const base = { francesa: '#f2c6b8', glitter: 'url(#' + p + 'ouro)', flores: '#f7d3d8', cromado: 'url(#' + p + 'cromo)', cereja: 'url(#' + p + 'cereja)', poa: '#1f1a1d' }[tipo] || '#f2c6b8';
+    let arte = '';
+    if (tipo === 'francesa') arte = '<path d="M' + x + ' ' + (y + h * .44) + 'Q' + (x + w / 2) + ' ' + (y + h * .2) + ' ' + (x + w) + ' ' + (y + h * .44) + 'V' + y + 'H' + x + 'Z" fill="#fffaf6"/>';
+    if (tipo === 'glitter') for (let k = 0; k < 46; k++) arte += '<circle cx="' + (x + acaso() * w) + '" cy="' + (y + acaso() * h) + '" r="' + (w * (.012 + acaso() * .03)) + '" fill="' + (acaso() > .5 ? '#fff6d8' : '#8a5f12') + '" opacity=".85"/>';
+    if (tipo === 'flores') [[.5, .3], [.3, .58], [.68, .72]].forEach(([fx, fy]) => {
+      const cx = x + w * fx, cy = y + h * fy, r = w * .1;
+      for (let k = 0; k < 5; k++) { const a = k * 1.2566; arte += '<circle cx="' + (cx + Math.cos(a) * r) + '" cy="' + (cy + Math.sin(a) * r) + '" r="' + r * .75 + '" fill="#fff"/>'; }
+      arte += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r * .55 + '" fill="#f1b53c"/>';
+    });
+    if (tipo === 'poa') for (let fy = .12; fy < 1; fy += .14) for (let fx = (Math.round(fy * 50) % 2 ? .22 : .5); fx < 1; fx += .56) arte += '<circle cx="' + (x + w * fx) + '" cy="' + (y + h * fy) + '" r="' + w * .07 + '" fill="#fff"/>';
+    const brilho = '<path d="M' + (x + w * .26) + ' ' + (y + h * .66) + 'Q' + (x + w * .24) + ' ' + (y + h * .28) + ' ' + (x + w * .44) + ' ' + (y + h * .1) + '" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="' + w * .08 + '" stroke-linecap="round"/>';
+    return '<clipPath id="' + id + '"><path d="' + d + '"/></clipPath><g clip-path="url(#' + id + ')"><path d="' + d + '" fill="' + base + '"/>' + arte + brilho + '</g><path d="' + d + '" fill="none" stroke="#000" stroke-opacity=".14"/>';
+  };
+  const tipos = DADOS.trabalhos.map((t) => t[0]);
+
+  const caixa = $('pontas');
+  const desenhar = () => {
+    const W = caixa.clientWidth, H = caixa.clientHeight;
+    const w = H * .4, vao = w * .34, n = Math.max(3, Math.floor((W + vao) / (w + vao)));
+    const x0 = (W - (n * w + (n - 1) * vao)) / 2;
+    semente = 7;
+    let s = '';
+    for (let i = 0; i < n; i++) { const h = H * (i % 2 ? .8 : .95); s += ponta('h', i, tipos[i % tipos.length], x0 + i * (w + vao), H - h, w, h + 2); }
+    caixa.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true">' + defs('h') + s + '</svg>';
+  };
+  const ro = new ResizeObserver(desenhar);
+  ro.observe(caixa);
+
+  const fundos = ['#f6e3dc', '#efe3c9', '#f3e1ea', '#e7e2ee', '#f5dada', '#e6e6e6'];
+  $('galeria').innerHTML = DADOS.trabalhos.map(([tipo, titulo], g) => {
+    semente = 11 + g;
+    const p = 'g' + g + '_';
+    let s = '';
+    [[-1, .78], [0, .92], [1, .78]].forEach(([dx, hh], i) => { const w = 62, h = 240 * hh; s += ponta(p, i, tipo, 150 - w / 2 + dx * 86, 240 - h, w, h + 2); });
+    return '<figure><div class="foto" style="background:' + fundos[g % fundos.length] + '"><svg viewBox="0 0 300 240" role="img" aria-label="' + esc(titulo) + '">' + defs(p) + s + '</svg></div><figcaption>' + esc(titulo) + '</figcaption></figure>';
+  }).join('');
+}
+</script>
