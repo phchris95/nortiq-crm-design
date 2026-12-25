@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<title>Natal 2026 · Nortiq</title>
+<style>
+@font-face { font-family: "Space Grotesk"; src: url("../carrosseis/assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Space Grotesk"; src: url("../carrosseis/assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../carrosseis/assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "IBM Plex Sans"; src: url("../carrosseis/assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #222; }
+.lamina {
+  position: relative; width: 1080px; height: 1350px; overflow: hidden; color: #fff;
+  font-family: "IBM Plex Sans", sans-serif;
+  background:
+    radial-gradient(900px 700px at 78% 30%, rgba(56,104,155,0.45), transparent 70%),
+    radial-gradient(700px 600px at 10% 100%, rgba(28,71,112,0.55), transparent 70%),
+    linear-gradient(160deg, #0f2f52 0%, #0e2a47 45%, #081a2e 100%);
+}
+/* neve: pontos pequenos e discretos */
+.neve { position: absolute; inset: 0; }
+.neve i { position: absolute; border-radius: 50%; background: #dce4ee; }
+.selo { width: 120px; height: 120px; border-radius: 32px; background: #1c4770; box-shadow: 0 0 0 2px rgba(220,228,238,0.25), 0 18px 36px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; }
+.selo img { width: 90px; height: 90px; }
+.topo { position: absolute; left: 80px; top: 82px; }
+/* árvore feita de "picos" empilhados, como o logo */
+.arvore { position: absolute; right: 70px; top: 150px; width: 470px; height: 640px; }
+.etiqueta { position: absolute; left: 80px; top: 700px; display: inline-flex; padding: 12px 22px; border-radius: 40px; border: 2px solid rgba(220,228,238,0.25); background: rgba(220,228,238,0.08); font: 600 26px "IBM Plex Sans", sans-serif; letter-spacing: 0.18em; color: #dce4ee; }
+h1 { position: absolute; left: 76px; top: 770px; font: 700 150px/0.98 "Space Grotesk", sans-serif; letter-spacing: -0.035em; }
+h1 span { display: block; color: #8faac8; }
+.texto { position: absolute; left: 80px; top: 1090px; width: 860px; font: 400 36px/1.45 "IBM Plex Sans", sans-serif; color: #dce4ee; }
+.rodape { position: absolute; left: 80px; right: 84px; bottom: 64px; display: flex; align-items: center; justify-content: space-between; }
+.conta { display: flex; align-items: center; gap: 16px; font: 700 30px "Space Grotesk", sans-serif; }
+.conta .mini { width: 50px; height: 50px; border-radius: 13px; background: #1c4770; display: flex; align-items: center; justify-content: center; }
+.conta .mini img { width: 38px; height: 38px; }
+.site { font: 500 28px "Space Grotesk", sans-serif; color: #8faac8; letter-spacing: 0.02em; }
+</style>
+</head>
+<body>
+<div class="lamina" id="natal">
+  <div class="neve" id="neve"></div>
+  <div class="topo"><div class="selo"><img src="logo.png" alt="" /></div></div>
+
+  <svg class="arvore" viewBox="0 0 470 640" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <radialGradient id="brilho" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#ffe7a8" stop-opacity="0.85" />
+        <stop offset="1" stop-color="#ffe7a8" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <!-- estrela -->
+    <circle cx="235" cy="62" r="70" fill="url(#brilho)" />
+    <path d="M235 22 L246 50 L276 52 L253 71 L261 100 L235 84 L209 100 L217 71 L194 52 L224 50 Z" fill="#ffe7a8" />
+    <!-- picos empilhados (do menor para o maior) -->
+    <g stroke="#dce4ee" stroke-width="7">
+      <path d="M235 118 L170 210 M235 118 L300 210" />
+      <path d="M235 160 L140 290 M235 160 L330 290" opacity="0.92" />
+      <path d="M235 210 L110 375 M235 210 L360 375" opacity="0.84" />
+      <path d="M235 262 L80 465 M235 262 L390 465" opacity="0.76" />
+      <path d="M235 318 L48 560 M235 318 L422 560" opacity="0.68" />
+    </g>
+    <g stroke="#8faac8" stroke-width="5" opacity="0.8">
+      <path d="M235 140 L235 580" />
+    </g>
+    <!-- luzinhas -->
+    <g>
+      <circle cx="196" cy="228" r="9" fill="#ffe7a8" />
+      <circle cx="281" cy="262" r="9" fill="#8faac8" />
+      <circle cx="160" cy="332" r="9" fill="#8faac8" />
+      <circle cx="318" cy="350" r="9" fill="#ffe7a8" />
+      <circle cx="122" cy="428" r="9" fill="#ffe7a8" />
+      <circle cx="350" cy="446" r="9" fill="#8faac8" />
+      <circle cx="96" cy="520" r="9" fill="#8faac8" />
+      <circle cx="380" cy="532" r="9" fill="#ffe7a8" />
+    </g>
+    <!-- base -->
+    <path d="M205 590 L265 590 L258 630 L212 630 Z" fill="#1c4770" stroke="#8faac8" stroke-width="4" />
+  </svg>
+
+  <div class="etiqueta">25 DE DEZEMBRO</div>
+  <h1>Feliz<span>Natal.</span></h1>
+  <p class="texto">Obrigado por caminhar com a gente em 2026. Que o seu Natal seja de paz, família e descanso.</p>
+
+  <div class="rodape">
+    <div class="conta"><div class="mini"><img src="logo.png" alt="" /></div>@nort.iq</div>
+    <div class="site">nortiqtec.com.br</div>
+  </div>
+</div>
+<script>
+// Neve fixa (sempre a mesma), discreta, longe do texto principal.
+const n = document.getElementById('neve');
+let s = 7;
+const r = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+for (let i = 0; i < 70; i++) {
+  const d = document.createElement('i');
+  const t = 2 + r() * 5;
+  d.style.width = d.style.height = t + 'px';
+  const x = r() * 1080, y = r() * 1350;
+  if (y > 680 && y < 1300 && x < 1000) continue;   // nada de neve em cima do texto
+  d.style.left = x + 'px';
+  d.style.top = y + 'px';
+  d.style.opacity = (0.12 + r() * 0.35).toFixed(2);
+  n.appendChild(d);
+}
+</script>
+</body>
+</html>

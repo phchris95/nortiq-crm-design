@@ -16,3 +16,8 @@ Feitas com o logo de `assets/logo-original.jpg`, o azul Nortiq e as fontes do pa
   - **Prazer, Nortiq** (`png/prazer-nortiq-1..5.png`), o post de apresentação para fixar no perfil.
 - Para gerar de novo, na raiz do repositório: `node redes/carrosseis/fotografar.js`.
 - Mesma identidade dos vídeos e stories: azul Nortiq, Space Grotesk e IBM Plex Sans. Nada importante a menos de 70px das bordas, porque a grade do perfil corta as laterais.
+
+## Natal (`natal/`)
+
+- `natal-2026.html` gera `nortiq-natal-2026.png` (1080 × 1350, post de Natal de 2026 do @nort.iq): a árvore é feita de "picos" empilhados, como o logo, com a estrela e as luzinhas em dourado claro.
+- Para gerar de novo, na raiz do repositório: `node redes/natal/fotografar.js` (com `CHROMIUM=/caminho/do/chromium` se o Playwright não achar o navegador).
